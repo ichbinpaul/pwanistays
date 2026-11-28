@@ -2,7 +2,7 @@
   "version": 1,
   "status": "source_export_only",
   "meta_connected": false,
-  "generated_at": "2026-11-24T02:55:18+00:00",
+  "generated_at": "2026-11-28T15:35:17+00:00",
   "properties": [
     {
       "id": "067f53e8-cac5-4556-a4ed-775ba8425583",
@@ -313,6 +313,89 @@
       ],
       "seo_summary": "A one-bedroom Shanzu apartment with an ensuite bedroom, kitchenette, AC, Wi-Fi and drinking water provided. Ask for current rates and availability.",
       "slug": "cozy-1br-shanzu"
+    },
+    {
+      "id": "156578dc-8510-4209-9106-a23dcc518d1f",
+      "title": "Charming 1 Bedroom Apartment – Bamburi, Mombasa",
+      "location": "Bamburi",
+      "unit_type": "1br",
+      "beds": null,
+      "amenities": [
+        "🛏️ Comfortable queen-sized bed",
+        "🛋️ Cozy living area",
+        "🌐 High-speed Wi-Fi",
+        "📺 Smart TV with Netflix",
+        "🍳 Fully equipped kitchen",
+        "🧊 Fridge & microwave",
+        "🌅 Private balcony",
+        "🚿 Hot shower",
+        "🚗 Secure parking",
+        "🔒 24/7 security",
+        "🧹 Housekeeping every 2 days",
+        "🏖️ Just 5 minutes from the beach",
+        "👥 Perfect for couples, solo travelers & relaxing coastal getaways."
+      ],
+      "url": "https://pwanistays.com/stays/charming-1br-bamburi-156578/",
+      "description": "Charming 1 Bedroom Apartment – Bamburi, Mombasa. Holiday accommodation in Bamburi. View photos and property details; contact PwaniStays for current rates and availability.",
+      "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/156578dc-8510-4209-9106-a23dcc518d1f/01.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/156578dc-8510-4209-9106-a23dcc518d1f/02.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/156578dc-8510-4209-9106-a23dcc518d1f/03.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/156578dc-8510-4209-9106-a23dcc518d1f/04.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/156578dc-8510-4209-9106-a23dcc518d1f/05.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/156578dc-8510-4209-9106-a23dcc518d1f/06.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/156578dc-8510-4209-9106-a23dcc518d1f/07.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/156578dc-8510-4209-9106-a23dcc518d1f/08.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/156578dc-8510-4209-9106-a23dcc518d1f/09.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/156578dc-8510-4209-9106-a23dcc518d1f/10.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/156578dc-8510-4209-9106-a23dcc518d1f/11.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/156578dc-8510-4209-9106-a23dcc518d1f/12.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/156578dc-8510-4209-9106-a23dcc518d1f/13.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/156578dc-8510-4209-9106-a23dcc518d1f/14.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/156578dc-8510-4209-9106-a23dcc518d1f/15.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/156578dc-8510-4209-9106-a23dcc518d1f/16.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/156578dc-8510-4209-9106-a23dcc518d1f/17.jpeg"
+      ],
+      "slug": "charming-1br-bamburi-156578"
+    },
+    {
+      "id": "168d3289-7fdf-4b87-8797-428862d0dcb9",
+      "title": "Charming Studio Apartment – Bofa Road, Kilifi",
+      "location": "Kilifi",
+      "unit_type": "studio",
+      "beds": null,
+      "amenities": [
+        "🛏️ Comfortable sleeping area",
+        "🛋️ Cozy living space",
+        "🍳 Fully equipped kitchen",
+        "🌐 Wi-Fi",
+        "📺 TV",
+        "🚿 Hot shower",
+        "🚗 Secure parking",
+        "🔒 Secure environment",
+        "🌿 Quiet and peaceful surroundings",
+        "👥 Perfect for couples, solo travelers & extended stays."
+      ],
+      "url": "https://pwanistays.com/stays/charming-studio-bofa-road-kilifi/",
+      "description": "Charming Studio Apartment – Bofa Road, Kilifi. Holiday accommodation in Kilifi. View photos and property details; contact PwaniStays for current rates and availability.",
+      "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/01.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/02.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/03.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/04.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/05.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/06.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/07.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/08.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/09.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/10.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/11.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/12.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/13.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/14.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/15.jpeg"
+      ],
+      "slug": "charming-studio-bofa-road-kilifi"
     },
     {
       "id": "17b44b3e-ca29-4c46-ae03-76e30d078ae8",
@@ -673,6 +756,35 @@
       "slug": "luxury-villa-with-studio-diani"
     },
     {
+      "id": "2224e04d-691a-4eeb-a35b-89e51f56aea3",
+      "title": "Cozy Studio Apartment – Nyali, Mombasa",
+      "location": "Nyali",
+      "unit_type": "studio",
+      "beds": null,
+      "amenities": [
+        "🛏️ Comfortable sleeping area",
+        "🛋️ Cozy living space",
+        "🌬️ Ceiling fan",
+        "🍳 Fully equipped kitchenette",
+        "🌐 Wi-Fi",
+        "📺 Smart TV",
+        "🚿 Hot shower",
+        "🚗 Secure parking",
+        "🔒 Secure environment",
+        "🌿 Quiet and relaxing surroundings",
+        "👥 Ideal for couples, solo travelers & business stays."
+      ],
+      "url": "https://pwanistays.com/stays/cozy-studio-nyali-2224e0/",
+      "description": "Cozy Studio Apartment – Nyali, Mombasa. Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
+      "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/2224e04d-691a-4eeb-a35b-89e51f56aea3/01.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/2224e04d-691a-4eeb-a35b-89e51f56aea3/02.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/2224e04d-691a-4eeb-a35b-89e51f56aea3/03.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/2224e04d-691a-4eeb-a35b-89e51f56aea3/04.jpeg"
+      ],
+      "slug": "cozy-studio-nyali-2224e0"
+    },
+    {
       "id": "233f5f0b-5a10-4a35-a0da-9d88e1c6cbaf",
       "title": "Elegant 3 Bedroom Coastal Escape – Aqua Gardens, Nyali",
       "location": "Nyali",
@@ -996,6 +1108,35 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/2f4578c5-e189-47dc-ad03-4a21e7c347b3/_pwani_v6_9a1258c708336e42/010.jpg"
       ],
       "slug": "stylish-2br-villa-diani"
+    },
+    {
+      "id": "31468393-a2e1-4b95-af53-fad215516419",
+      "title": "Cozy Studio Apartment – Shanzu, Mombasa",
+      "location": "Shanzu",
+      "unit_type": "studio",
+      "beds": null,
+      "amenities": [
+        "🛏️ Comfortable sleeping area",
+        "🛋️ Cozy living space",
+        "🏊 Swimming pool",
+        "🍹 Minibar",
+        "🍳 Kitchenette",
+        "🌐 Wi-Fi",
+        "📺 TV",
+        "🚿 Hot shower",
+        "🚗 Parking",
+        "🌴 Relaxing coastal atmosphere"
+      ],
+      "url": "https://pwanistays.com/stays/cozy-studio-shanzu/",
+      "description": "Cozy Studio Apartment – Shanzu, Mombasa. Holiday accommodation in Shanzu. View photos and property details; contact PwaniStays for current rates and availability.",
+      "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/31468393-a2e1-4b95-af53-fad215516419/01.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/31468393-a2e1-4b95-af53-fad215516419/02.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/31468393-a2e1-4b95-af53-fad215516419/03.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/31468393-a2e1-4b95-af53-fad215516419/04.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/31468393-a2e1-4b95-af53-fad215516419/05.jpeg"
+      ],
+      "slug": "cozy-studio-shanzu"
     },
     {
       "id": "331679ff-a1cd-4872-b2ae-3910944ea373",
@@ -1490,6 +1631,42 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/415f67f4-9267-44ff-a579-a0831c12c947/_pwani_v6_d8e9c00cb553e030/026.jpg"
       ],
       "slug": "stylish-2br-5th-avenue-nyali"
+    },
+    {
+      "id": "45a708bc-19fa-4171-abde-43c20c81eac7",
+      "title": "Charming Studio Retreat – Shanzu, Mombasa",
+      "location": "Shanzu",
+      "unit_type": "studio",
+      "beds": null,
+      "amenities": [
+        "🏊 Swimming pool",
+        "🍹 Minibar",
+        "🛏️ Comfortable sleeping space",
+        "🛋️ Relaxing living area",
+        "🍳 Kitchenette",
+        "🌐 Wi-Fi",
+        "📺 TV",
+        "🚿 Hot shower",
+        "🚗 Parking",
+        "🌿 Peaceful surroundings"
+      ],
+      "url": "https://pwanistays.com/stays/charming-studio-retreat-shanzu/",
+      "description": "Charming Studio Retreat – Shanzu, Mombasa. Holiday accommodation in Shanzu. View photos and property details; contact PwaniStays for current rates and availability.",
+      "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/45a708bc-19fa-4171-abde-43c20c81eac7/01.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/45a708bc-19fa-4171-abde-43c20c81eac7/02.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/45a708bc-19fa-4171-abde-43c20c81eac7/03.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/45a708bc-19fa-4171-abde-43c20c81eac7/04.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/45a708bc-19fa-4171-abde-43c20c81eac7/05.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/45a708bc-19fa-4171-abde-43c20c81eac7/06.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/45a708bc-19fa-4171-abde-43c20c81eac7/07.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/45a708bc-19fa-4171-abde-43c20c81eac7/08.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/45a708bc-19fa-4171-abde-43c20c81eac7/09.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/45a708bc-19fa-4171-abde-43c20c81eac7/10.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/45a708bc-19fa-4171-abde-43c20c81eac7/11.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/45a708bc-19fa-4171-abde-43c20c81eac7/12.jpeg"
+      ],
+      "slug": "charming-studio-retreat-shanzu"
     },
     {
       "id": "4664953e-d22b-417b-97c4-1ed1724a8a11",
@@ -2182,6 +2359,40 @@
       "slug": "comfortable-stay-1br-kilifi"
     },
     {
+      "id": "689e6056-a674-4403-afaf-fbbb8ec17d90",
+      "title": "Elegant 2 Bedroom Beachfront Apartment",
+      "location": "Shanzu",
+      "unit_type": "2br",
+      "beds": null,
+      "amenities": [
+        "🏖️ Direct beachfront access",
+        "🌅 Beautiful sea views",
+        "🏊 Swimming pool",
+        "🛏️ 2 comfortable bedrooms",
+        "❄️ Air conditioning in every room",
+        "🌬️ Ceiling fans",
+        "🛋️ Cozy living area",
+        "🍽️ Dining area",
+        "🍳 Fully equipped kitchen",
+        "🌐 High-speed Wi-Fi",
+        "📺 Smart TV",
+        "🚿 Hot showers",
+        "🧺 Washing machine",
+        "👶 Baby cot",
+        "🚗 Secure parking",
+        "🔒 Secure environment",
+        "🌴 Peaceful beachfront setting",
+        "👥 Perfect for families, couples, friends & memorable beachfront getaways."
+      ],
+      "url": "https://pwanistays.com/stays/elegant-2br-beachfront-shanzu/",
+      "description": "Elegant 2 Bedroom Beachfront Apartment. Holiday accommodation in Shanzu. View photos and property details; contact PwaniStays for current rates and availability.",
+      "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/689e6056-a674-4403-afaf-fbbb8ec17d90/24.jpg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/689e6056-a674-4403-afaf-fbbb8ec17d90/25.jpg"
+      ],
+      "slug": "elegant-2br-beachfront-shanzu"
+    },
+    {
       "id": "68bb46c2-db0c-4b60-8740-771b9c1da27b",
       "title": "Luxurious Beachfront 3 Bedroom Apartment – Nyali",
       "location": "Nyali",
@@ -2450,6 +2661,46 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/6fbfcbfe-fa5e-4ca4-97ba-1ce20e342dc4/_pwani_v6_e955263bcb67dedc/004.jpg"
       ],
       "slug": "charming-1br-bamburi"
+    },
+    {
+      "id": "70fd6df5-47da-42ca-b3b5-5995bfc5a380",
+      "title": "Charming 1 Bedroom Apartment – Buxton Point, Mombasa",
+      "location": "Mombasa",
+      "unit_type": "1br",
+      "beds": null,
+      "amenities": [
+        "🛏️ Comfortable and well-furnished bedroom",
+        "🛋️ Cozy living area",
+        "🏊 Swimming pool",
+        "🏋️ Gym (available at an additional fee)",
+        "🌬️ Ceiling fan",
+        "🍳 Fully equipped kitchenette",
+        "🌐 High-speed Wi-Fi",
+        "📺 Smart TV",
+        "🚿 Hot shower",
+        "🚗 Secure parking",
+        "🔒 24/7 security",
+        "🛍️ Close to shopping malls & essential amenities",
+        "🚕 Easy access to public transport",
+        "🌿 Quiet, clean and centrally located environment",
+        "👥 Perfect for couples, solo travelers & business stays."
+      ],
+      "url": "https://pwanistays.com/stays/charming-buxton-1br-mombasa/",
+      "description": "Charming 1 Bedroom Apartment – Buxton Point, Mombasa. Holiday accommodation in Mombasa. View photos and property details; contact PwaniStays for current rates and availability.",
+      "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/70fd6df5-47da-42ca-b3b5-5995bfc5a380/01.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/70fd6df5-47da-42ca-b3b5-5995bfc5a380/02.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/70fd6df5-47da-42ca-b3b5-5995bfc5a380/03.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/70fd6df5-47da-42ca-b3b5-5995bfc5a380/04.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/70fd6df5-47da-42ca-b3b5-5995bfc5a380/05.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/70fd6df5-47da-42ca-b3b5-5995bfc5a380/06.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/70fd6df5-47da-42ca-b3b5-5995bfc5a380/07.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/70fd6df5-47da-42ca-b3b5-5995bfc5a380/08.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/70fd6df5-47da-42ca-b3b5-5995bfc5a380/09.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/70fd6df5-47da-42ca-b3b5-5995bfc5a380/10.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/70fd6df5-47da-42ca-b3b5-5995bfc5a380/11.jpeg"
+      ],
+      "slug": "charming-buxton-1br-mombasa"
     },
     {
       "id": "711cc2b2-ed9d-4286-82cd-a28381ccd8b9",
@@ -4041,6 +4292,43 @@
       "slug": "luxurious-seaview-4br-nyali"
     },
     {
+      "id": "b0ed5751-5d1a-4c1b-a271-bdcec18a393a",
+      "title": "Cozy 1 Bedroom Apartment with Rooftop Pool – Mtwapa",
+      "location": "Mtwapa",
+      "unit_type": "1br",
+      "beds": null,
+      "amenities": [
+        "🏊 Rooftop swimming pool",
+        "🛏️ Comfortable bedroom",
+        "🛋️ Cozy living area",
+        "🍳 Fully equipped kitchen",
+        "🌐 Wi-Fi",
+        "📺 Smart TV",
+        "🚿 Hot shower",
+        "🚗 Secure parking",
+        "🔒 Secure environment",
+        "🌿 Peaceful and relaxing atmosphere",
+        "📍 Prime Location:",
+        "🍽️ 2-minute walk to a restaurant",
+        "🛍️ 6-minute walk to Mtwapa Mall (Quickmart Supermarket)",
+        "🍕 3-minute drive to Naivas, Chicken Inn & Pizza Inn",
+        "🏖️ 7-minute drive to the beach",
+        "👥 Perfect for couples, solo travelers & relaxing coastal getaways."
+      ],
+      "url": "https://pwanistays.com/stays/cozy-with-rooftop-1br-mtwapa/",
+      "description": "Cozy 1 Bedroom Apartment with Rooftop Pool – Mtwapa. Holiday accommodation in Mtwapa. View photos and property details; contact PwaniStays for current rates and availability.",
+      "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b0ed5751-5d1a-4c1b-a271-bdcec18a393a/01.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b0ed5751-5d1a-4c1b-a271-bdcec18a393a/02.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b0ed5751-5d1a-4c1b-a271-bdcec18a393a/03.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b0ed5751-5d1a-4c1b-a271-bdcec18a393a/04.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b0ed5751-5d1a-4c1b-a271-bdcec18a393a/05.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b0ed5751-5d1a-4c1b-a271-bdcec18a393a/06.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b0ed5751-5d1a-4c1b-a271-bdcec18a393a/07.jpeg"
+      ],
+      "slug": "cozy-with-rooftop-1br-mtwapa"
+    },
+    {
       "id": "b1ec2c41-7f0d-4eb5-bd21-3f721e507935",
       "title": "Elegant 2 Bedroom Apartment – Nyali (3rd Avenue)",
       "location": "Nyali",
@@ -4213,6 +4501,45 @@
       "slug": "luxurious-3rd-avenue-1br-nyali"
     },
     {
+      "id": "bd48382c-250e-40ad-b9b5-91da3ba015d4",
+      "title": "Elegant 1 Bedroom Coastal Retreat – Bamburi, Mombasa",
+      "location": "Bamburi",
+      "unit_type": "1br",
+      "beds": null,
+      "amenities": [
+        "🛏️ Comfortable queen-sized bed",
+        "🛋️ Spacious and cozy living area",
+        "🌐 High-speed Wi-Fi",
+        "📺 Smart TV with Netflix",
+        "🍳 Fully equipped kitchen",
+        "🧊 Fridge & microwave",
+        "🌅 Private balcony",
+        "🚿 Hot shower",
+        "🚗 Secure parking",
+        "🔒 24/7 security",
+        "🧹 Housekeeping every 2 days",
+        "🏖️ Just 5 minutes from the beach",
+        "👥 Ideal for couples, solo travelers & extended stays."
+      ],
+      "url": "https://pwanistays.com/stays/elegant-coastal-1br-bamburi/",
+      "description": "Elegant 1 Bedroom Coastal Retreat – Bamburi, Mombasa. Holiday accommodation in Bamburi. View photos and property details; contact PwaniStays for current rates and availability.",
+      "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/bd48382c-250e-40ad-b9b5-91da3ba015d4/01.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/bd48382c-250e-40ad-b9b5-91da3ba015d4/02.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/bd48382c-250e-40ad-b9b5-91da3ba015d4/03.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/bd48382c-250e-40ad-b9b5-91da3ba015d4/04.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/bd48382c-250e-40ad-b9b5-91da3ba015d4/05.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/bd48382c-250e-40ad-b9b5-91da3ba015d4/06.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/bd48382c-250e-40ad-b9b5-91da3ba015d4/07.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/bd48382c-250e-40ad-b9b5-91da3ba015d4/08.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/bd48382c-250e-40ad-b9b5-91da3ba015d4/09.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/bd48382c-250e-40ad-b9b5-91da3ba015d4/10.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/bd48382c-250e-40ad-b9b5-91da3ba015d4/11.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/bd48382c-250e-40ad-b9b5-91da3ba015d4/12.jpeg"
+      ],
+      "slug": "elegant-coastal-1br-bamburi"
+    },
+    {
       "id": "c144a5d8-ef62-4ace-a580-686f3f7da4b6",
       "title": "Luxurious 1 Bedroom Fully Furnished Apartment – Nyali",
       "location": "Nyali",
@@ -4344,6 +4671,40 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c44203e8-be5c-408d-ade6-0ce457a529ae/_pwani_v6_21c96a24a81819a7/013.jpg"
       ],
       "slug": "luxury-5br-private-villa-diani"
+    },
+    {
+      "id": "c67198f8-d8c8-4254-a236-e0d45b7acee9",
+      "title": "Stylish & Comfortable Studio Stay – Bofa Road, Kilifi",
+      "location": "Kilifi",
+      "unit_type": "studio",
+      "beds": null,
+      "amenities": [
+        "🛏️ Cozy and comfortable sleeping space",
+        "🛋️ Relaxing living area",
+        "🍳 Well-equipped kitchen",
+        "🌐 Wi-Fi connectivity",
+        "📺 TV for entertainment",
+        "🚿 Hot shower",
+        "🚗 Secure parking space",
+        "🔒 Safe and secure environment",
+        "🌴 Serene coastal atmosphere",
+        "👥 Ideal for solo travelers, couples & short coastal getaways."
+      ],
+      "url": "https://pwanistays.com/stays/stylish-studio-kilifi/",
+      "description": "Stylish & Comfortable Studio Stay – Bofa Road, Kilifi. Holiday accommodation in Kilifi. View photos and property details; contact PwaniStays for current rates and availability.",
+      "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c67198f8-d8c8-4254-a236-e0d45b7acee9/01.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c67198f8-d8c8-4254-a236-e0d45b7acee9/02.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c67198f8-d8c8-4254-a236-e0d45b7acee9/03.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c67198f8-d8c8-4254-a236-e0d45b7acee9/04.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c67198f8-d8c8-4254-a236-e0d45b7acee9/05.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c67198f8-d8c8-4254-a236-e0d45b7acee9/06.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c67198f8-d8c8-4254-a236-e0d45b7acee9/07.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c67198f8-d8c8-4254-a236-e0d45b7acee9/08.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c67198f8-d8c8-4254-a236-e0d45b7acee9/09.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c67198f8-d8c8-4254-a236-e0d45b7acee9/10.jpeg"
+      ],
+      "slug": "stylish-studio-kilifi"
     },
     {
       "id": "c6f6564f-c2e4-44af-95aa-f326825c22c0",
@@ -5578,6 +5939,45 @@
       "slug": "modern-coastal-1br-shanzu"
     },
     {
+      "id": "f5e1d9c2-f84f-4c40-b73a-7e5861d71280",
+      "title": "Lovely 1 Bedroom Getaway – Bamburi, Mombasa",
+      "location": "Bamburi",
+      "unit_type": "1br",
+      "beds": null,
+      "amenities": [
+        "🛏️ Cozy bedroom with a queen-sized bed",
+        "🛋️ Comfortable living space",
+        "🌐 Fast and reliable Wi-Fi",
+        "📺 Smart TV with Netflix",
+        "🍳 Well-equipped kitchen",
+        "🧊 Fridge & microwave",
+        "🌅 Private balcony",
+        "🚿 Hot shower",
+        "🚗 Ample secure parking",
+        "🔒 24/7 security",
+        "🧹 Housekeeping every 2 days",
+        "🌊 Only 5 minutes from the beach",
+        "👥 Perfect for couples, solo travelers & peaceful coastal stays."
+      ],
+      "url": "https://pwanistays.com/stays/lovely-1br-getaway-bamburi/",
+      "description": "Lovely 1 Bedroom Getaway – Bamburi, Mombasa. Holiday accommodation in Bamburi. View photos and property details; contact PwaniStays for current rates and availability.",
+      "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f5e1d9c2-f84f-4c40-b73a-7e5861d71280/01.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f5e1d9c2-f84f-4c40-b73a-7e5861d71280/02.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f5e1d9c2-f84f-4c40-b73a-7e5861d71280/03.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f5e1d9c2-f84f-4c40-b73a-7e5861d71280/04.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f5e1d9c2-f84f-4c40-b73a-7e5861d71280/05.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f5e1d9c2-f84f-4c40-b73a-7e5861d71280/06.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f5e1d9c2-f84f-4c40-b73a-7e5861d71280/07.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f5e1d9c2-f84f-4c40-b73a-7e5861d71280/08.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f5e1d9c2-f84f-4c40-b73a-7e5861d71280/09.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f5e1d9c2-f84f-4c40-b73a-7e5861d71280/10.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f5e1d9c2-f84f-4c40-b73a-7e5861d71280/11.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f5e1d9c2-f84f-4c40-b73a-7e5861d71280/12.jpeg"
+      ],
+      "slug": "lovely-1br-getaway-bamburi"
+    },
+    {
       "id": "f6478be3-65ff-4c71-95da-d48116efb2c4",
       "title": "Luxurious 3 Bedroom Beachfront Escape – Jumeirah Palms Resort, Nyali",
       "location": "Nyali",
@@ -5676,6 +6076,55 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f85d6c35-703e-452b-8e28-457ebed96f16/_pwani_v6_6b7d7d6af92bea78/009.jpg"
       ],
       "slug": "exquisite-2br-coral-sands-nyali"
+    },
+    {
+      "id": "fa8265eb-133c-47f0-bcd3-ae05f10c6e57",
+      "title": "Charming 2 Bedroom Private House – Diani",
+      "location": "Diani",
+      "unit_type": "2br",
+      "beds": null,
+      "amenities": [
+        "🏡 Private compound",
+        "🛏️ 2 comfortable bedrooms",
+        "🏊 Swimming pool",
+        "🌬️ Ceiling fans",
+        "🛋️ Spacious and cozy living area",
+        "🍳 Fully equipped kitchen",
+        "🌐 Wi-Fi",
+        "📺 Smart TV",
+        "🧺 Washing machine",
+        "🚗 Secure parking",
+        "🔒 Safe and secure environment",
+        "🌿 Quiet and serene surroundings",
+        "👥 Perfect for families, couples, friends & peaceful coastal getaways."
+      ],
+      "url": "https://pwanistays.com/stays/charming-2br-private-house-diani/",
+      "description": "Charming 2 Bedroom Private House – Diani. Holiday accommodation in Diani. View photos and property details; contact PwaniStays for current rates and availability.",
+      "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/fa8265eb-133c-47f0-bcd3-ae05f10c6e57/01.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/fa8265eb-133c-47f0-bcd3-ae05f10c6e57/02.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/fa8265eb-133c-47f0-bcd3-ae05f10c6e57/03.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/fa8265eb-133c-47f0-bcd3-ae05f10c6e57/04.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/fa8265eb-133c-47f0-bcd3-ae05f10c6e57/05.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/fa8265eb-133c-47f0-bcd3-ae05f10c6e57/06.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/fa8265eb-133c-47f0-bcd3-ae05f10c6e57/07.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/fa8265eb-133c-47f0-bcd3-ae05f10c6e57/08.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/fa8265eb-133c-47f0-bcd3-ae05f10c6e57/09.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/fa8265eb-133c-47f0-bcd3-ae05f10c6e57/10.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/fa8265eb-133c-47f0-bcd3-ae05f10c6e57/11.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/fa8265eb-133c-47f0-bcd3-ae05f10c6e57/12.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/fa8265eb-133c-47f0-bcd3-ae05f10c6e57/13.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/fa8265eb-133c-47f0-bcd3-ae05f10c6e57/14.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/fa8265eb-133c-47f0-bcd3-ae05f10c6e57/15.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/fa8265eb-133c-47f0-bcd3-ae05f10c6e57/16.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/fa8265eb-133c-47f0-bcd3-ae05f10c6e57/17.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/fa8265eb-133c-47f0-bcd3-ae05f10c6e57/18.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/fa8265eb-133c-47f0-bcd3-ae05f10c6e57/19.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/fa8265eb-133c-47f0-bcd3-ae05f10c6e57/20.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/fa8265eb-133c-47f0-bcd3-ae05f10c6e57/21.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/fa8265eb-133c-47f0-bcd3-ae05f10c6e57/22.jpeg"
+      ],
+      "slug": "charming-2br-private-house-diani"
     },
     {
       "id": "fb4470ad-5436-4b7b-8e7a-ac79d319bceb",

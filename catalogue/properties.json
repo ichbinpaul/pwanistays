@@ -2,7 +2,7 @@
   "version": 1,
   "status": "source_export_only",
   "meta_connected": false,
-  "generated_at": "2026-11-28T15:35:17+00:00",
+  "generated_at": "2026-11-28T22:48:59+00:00",
   "properties": [
     {
       "id": "067f53e8-cac5-4556-a4ed-775ba8425583",
@@ -1857,7 +1857,7 @@
     },
     {
       "id": "52981154-8bfd-43c7-8aad-5a2ad336adf2",
-      "title": "2 Bedroom Fully Furnished Apartment – Mtwapa",
+      "title": "Mtwapa 2-Bedroom Apartment with Balcony Seating",
       "location": "Mtwapa",
       "unit_type": "2br",
       "beds": null,
@@ -1878,7 +1878,7 @@
         "Perfect for budget-friendly coastal stays! 🏖️"
       ],
       "url": "https://pwanistays.com/stays/2br-mtwapa/",
-      "description": "2 Bedroom Fully Furnished Apartment – Mtwapa. Holiday accommodation in Mtwapa. View photos and property details; contact PwaniStays for current rates and availability.",
+      "description": "Two chairs fit on the screened balcony, which looks out toward greenery. Inside, the dining table sits next to a grey sofa, so guests can share a meal and use the sitting area in the same room.\n\nThe listing includes a rooftop swimming pool, an en-suite bathroom off the main bedroom and a separate shared bathroom. Check the balcony and pool photos when comparing this apartment with other Mtwapa stays.",
       "images": [
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/52981154-8bfd-43c7-8aad-5a2ad336adf2/_pwani_v6_12f78d708f8fa21f/001.jpg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/52981154-8bfd-43c7-8aad-5a2ad336adf2/_pwani_v6_12f78d708f8fa21f/002.jpg",
@@ -1894,6 +1894,7 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/52981154-8bfd-43c7-8aad-5a2ad336adf2/_pwani_v6_12f78d708f8fa21f/012.jpg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/52981154-8bfd-43c7-8aad-5a2ad336adf2/_pwani_v6_12f78d708f8fa21f/013.jpg"
       ],
+      "seo_summary": "A furnished Mtwapa 2-bedroom with a screened balcony and chairs, an open living and dining area, and a rooftop swimming pool.",
       "slug": "2br-mtwapa"
     },
     {
@@ -3496,7 +3497,7 @@
     },
     {
       "id": "9c27a981-8cb4-4167-85e8-ed15181fed87",
-      "title": "Fully Furnished Modern 1 Bedroom Apartment – Nyali",
+      "title": "Nyali 1-Bedroom Apartment with Balcony Seating",
       "location": "Nyali",
       "unit_type": "1br",
       "beds": null,
@@ -3512,7 +3513,7 @@
         "🌊 2 mins walk to the beach"
       ],
       "url": "https://pwanistays.com/stays/modern-1br-nyali/",
-      "description": "Fully Furnished Modern 1 Bedroom Apartment – Nyali. Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
+      "description": "The balcony has a small table and chairs facing the planted courtyard. Inside, a breakfast counter separates the kitchen from the sitting area. A separate bedroom and a bathroom with a glass shower enclosure are shown in the gallery.\n\nThe listing includes a swimming pool, air conditioning and secure parking. Browse the balcony and courtyard photos to get a feel for this particular apartment before sending your dates.",
       "images": [
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/9c27a981-8cb4-4167-85e8-ed15181fed87/_pwani_v6_3a34ac6d8e9e7285/001.jpg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/9c27a981-8cb4-4167-85e8-ed15181fed87/_pwani_v6_3a34ac6d8e9e7285/002.jpg",
@@ -3536,6 +3537,7 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/9c27a981-8cb4-4167-85e8-ed15181fed87/_pwani_v6_3a34ac6d8e9e7285/020.jpg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/9c27a981-8cb4-4167-85e8-ed15181fed87/_pwani_v6_3a34ac6d8e9e7285/021.jpg"
       ],
+      "seo_summary": "A furnished Nyali 1-bedroom with balcony seating facing the courtyard, a kitchen with a breakfast counter, and access to a swimming pool.",
       "slug": "modern-1br-nyali"
     },
     {
@@ -5282,7 +5284,7 @@
     },
     {
       "id": "d9a71ab4-7d6d-4df6-8f66-68097323a7fa",
-      "title": "Fully Furnished Modern 1 Bedroom Apartment – Nyali",
+      "title": "Nyali 1-Bedroom Apartment with an Open-Plan Lounge",
       "location": "Nyali",
       "unit_type": "1br",
       "beds": null,
@@ -5298,7 +5300,7 @@
         "🌊 2 mins walk to the beach"
       ],
       "url": "https://pwanistays.com/stays/modern-1br-nyali-d9a71a/",
-      "description": "Fully Furnished Modern 1 Bedroom Apartment – Nyali. Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
+      "description": "The open-plan living area has teal sofas facing the TV, with a dining table beside the kitchen. The bedroom is separate and has a dark upholstered headboard and wardrobe.\n\nThe apartment includes air conditioning, Wi-Fi and swimming pool access. If you plan to cook or eat in, the gallery shows how the lounge, dining table and kitchen fit together.",
       "images": [
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d9a71ab4-7d6d-4df6-8f66-68097323a7fa/_pwani_v6_d3cb840365c8ed58/001.jpg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d9a71ab4-7d6d-4df6-8f66-68097323a7fa/_pwani_v6_d3cb840365c8ed58/002.jpg",
@@ -5319,11 +5321,12 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d9a71ab4-7d6d-4df6-8f66-68097323a7fa/_pwani_v6_d3cb840365c8ed58/017.jpg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d9a71ab4-7d6d-4df6-8f66-68097323a7fa/_pwani_v6_d3cb840365c8ed58/018.jpg"
       ],
+      "seo_summary": "A Nyali 1-bedroom with an open-plan lounge, teal sofas, a dining table next to the kitchen, and swimming pool access.",
       "slug": "modern-1br-nyali-d9a71a"
     },
     {
       "id": "db3e294c-0c39-4034-8728-0836c79f2748",
-      "title": "2 Bedroom Fully Furnished Apartment – Mtwapa",
+      "title": "Mtwapa 2-Bedroom Apartment with Four-Poster Beds",
       "location": "Mtwapa",
       "unit_type": "2br",
       "beds": null,
@@ -5344,7 +5347,7 @@
         "Perfect for budget-friendly coastal stays! 🏖️"
       ],
       "url": "https://pwanistays.com/stays/2br-mtwapa-db3e29/",
-      "description": "2 Bedroom Fully Furnished Apartment – Mtwapa. Holiday accommodation in Mtwapa. View photos and property details; contact PwaniStays for current rates and availability.",
+      "description": "The gallery shows wooden four-poster beds, a dark sofa and a substantial timber dining table. The dining area opens onto the sitting room, with the kitchen alongside.\n\nThe listing includes a rooftop swimming pool and two bathrooms, one en suite and one shared. If the bedroom layout matters for your group, use the gallery to compare the rooms before requesting a quote.",
       "images": [
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/db3e294c-0c39-4034-8728-0836c79f2748/_pwani_v6_05ac554f36ba3599/001.jpg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/db3e294c-0c39-4034-8728-0836c79f2748/_pwani_v6_05ac554f36ba3599/002.jpg",
@@ -5359,6 +5362,7 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/db3e294c-0c39-4034-8728-0836c79f2748/_pwani_v6_05ac554f36ba3599/011.jpg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/db3e294c-0c39-4034-8728-0836c79f2748/_pwani_v6_05ac554f36ba3599/012.jpg"
       ],
+      "seo_summary": "A Mtwapa 2-bedroom with wooden four-poster beds, a dining table beside the sitting area, and access to a rooftop swimming pool.",
       "slug": "2br-mtwapa-db3e29"
     },
     {

@@ -56,7 +56,10 @@ document.addEventListener('DOMContentLoaded', async () => {
       if (robots) robots.content = 'noindex,follow';
       return;
     }
-    property = data;
+    const titleElement = document.getElementById('propertyTitle');
+    const staticTitle = document.documentElement.dataset.propertyId && titleElement.textContent.trim();
+    const displayTitle = staticTitle || data.title || 'Coastal accommodation';
+    property = { ...data, title: displayTitle };
     const canonicalUrl = 'https://pwanistays.com' + canonicalPath;
     if (!document.documentElement.dataset.propertyId ||
         (window.PwaniPropertyRoutes && window.PwaniPropertyRoutes.enabled === true && location.pathname !== canonicalPath)) {
@@ -66,7 +69,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       dated.searchParams.delete('property');
       history.replaceState(null, '', dated.pathname + dated.search);
     }
-    const pageTitle = `${data.title || 'Coastal accommodation'} | PwaniStays`;
+    const pageTitle = `${displayTitle} | PwaniStays`;
     const pageDescription = (document.documentElement.dataset.propertyId && document.querySelector('meta[name="description"]')?.content) || `Explore ${data.title || 'this stay'} in ${data.location || 'coastal Kenya'}. View amenities and photos, then request current rates and availability from PwaniStays.`;
     document.title = pageTitle;
     const descMeta = document.querySelector('meta[name="description"]');
@@ -107,8 +110,8 @@ document.addEventListener('DOMContentLoaded', async () => {
       });
       document.head.appendChild(structured);
     }
-    document.getElementById('breadcrumbTitle').textContent = data.title || 'Property details';
-    document.getElementById('propertyTitle').textContent = data.title || 'Coastal accommodation';
+    document.getElementById('breadcrumbTitle').textContent = staticTitle || data.title || 'Property details';
+    titleElement.textContent = displayTitle;
     document.getElementById('propertyLocation').textContent = '📍 ' + (data.location || 'Coastal Kenya');
     const types = {'studio':'Studio','1br':'1 bedroom','2br':'2 bedrooms','3br':'3 bedrooms','4br':'4 bedrooms','5br':'5 bedrooms','villa':'Villa'};
     document.getElementById('propertyType').textContent = types[data.unit_type] || (data.unit_type || 'Holiday accommodation');
@@ -126,7 +129,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
     status.hidden = true;
     content.hidden = false;
-    loadGallery(u, db, data).catch(error => {
+    loadGallery(u, db, property).catch(error => {
       console.warn('Unable to render the property gallery:', error);
     });
   } catch (err) {

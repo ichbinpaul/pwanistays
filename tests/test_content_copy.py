@@ -38,8 +38,21 @@ class CopyTests(unittest.TestCase):
         self.source['properties'][0]['amenities'].append('New verified feature')
         self.assertEqual(apply_copy(self.source,self.doc)[1]['applied'],[self.id])
 
+    def test_reviewed_title_changes_display_without_changing_identity(self):
+        self.entry['display_title'] = 'Nyali Studio with a Shared Pool'
+        updated, status = apply_copy(self.source, self.doc)
+        row = updated['properties'][0]
+        self.assertEqual(status['applied'], [self.id])
+        self.assertEqual(row['title'], self.entry['display_title'])
+        self.assertEqual(row['id'], self.row['id'])
+        self.assertEqual(row['url'], self.row['url'])
+        html = render_property((ROOT/'property.html').read_text(), row)
+        self.assertIn('<title>Nyali Studio with a Shared Pool | PwaniStays</title>', html)
+        self.assertIn('id="propertyTitle">Nyali Studio with a Shared Pool</h1>', html)
+        self.assertIn(f'rel="canonical" href="{self.row["url"]}"', html)
+
     def test_malformed_copy_cannot_publish(self):
-        for field,value in [('summary',None),('summary','x'*181),('paragraphs',[]),('facts',{})]:
+        for field,value in [('summary',None),('summary','x'*181),('paragraphs',[]),('facts',{}),('display_title',' ')]:
             doc=deepcopy(self.doc);doc['properties'][self.id][field]=value
             with self.subTest(field=field,value=value),self.assertRaises(ValueError):apply_copy(self.source,doc)
 

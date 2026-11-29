@@ -63,8 +63,6 @@
     const maxSaved = 5;
     const storageKey = 'pwanistays.shortlist.v1';
     const saved = new Set();
-    let lastMessage = '';
-    let lastReference = '';
 
     try {
         const stored = JSON.parse(localStorage.getItem(storageKey));
@@ -161,13 +159,8 @@
         const message = ['Hello PwaniStays! Please check rates and availability for these stays:', '',
             ...stays, '', `Dates: ${checkin ? `${checkin} to ${checkout}` : 'To be confirmed'}`,
             `Guests: ${guests || 'To be confirmed'}`].join('\n');
-        if (message !== lastMessage) {
-            const bytes = crypto.getRandomValues(new Uint8Array(6));
-            lastReference = 'PSQ-' + Array.from(bytes, value => value.toString(16).padStart(2, '0')).join('').toUpperCase();
-            lastMessage = message;
-        }
         const whatsapp = new URL('https://wa.me/254738544784');
-        whatsapp.searchParams.set('text', `${message}\nEnquiry ref: ${lastReference}`);
+        whatsapp.searchParams.set('text', message);
         window.location.href = whatsapp.href;
     });
     updateShortlist();

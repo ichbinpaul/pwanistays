@@ -1,6 +1,5 @@
 import { amount, bookedAmounts, bookingLocation, bookingWrite, groupLabel, isoDay, stayNights, unitNameResolver } from './metrics.js?v=9';
 import { escapeHtml, money, number, saveCsv, setupReport } from './report.js?v=9';
-import { enquiriesPanel, setupEnquiries } from './enquiries.js?v=1';
 
 const SUPABASE_URL = "https://aanyrtsfeeynykskwxen.supabase.co";
 const SUPABASE_ANON_KEY = "sb_publishable_jda30uQX9ZzR_V8CzkeERw_nfx-QWkD";
@@ -14,7 +13,6 @@ const pageSize = 40;
 let dataReady = false;
 let loadRequest = 0;
 let drawReport;
-let showEnquiries;
 let originalForm;
 let activeTab = 'bookings';
 const statusOptions = ['Complete', 'In Progress', 'Pending'];
@@ -502,14 +500,12 @@ async function importCSVWithProgress() {
 function switchTab(tab) {
     activeTab = tab;
     for (const [name, button, panel] of [
-        ['bookings', 'tabBookings', 'contentBookings'], ['enquiries', 'tabEnquiries', 'contentEnquiries'],
-        ['analytics', 'tabAnalytics', 'contentAnalytics'],
+        ['bookings', 'tabBookings', 'contentBookings'], ['analytics', 'tabAnalytics', 'contentAnalytics'],
     ]) {
         document.getElementById(button).setAttribute('aria-pressed', String(tab === name));
         document.getElementById(panel).hidden = tab !== name;
     }
     if (tab === 'analytics') drawReport();
-    if (tab === 'enquiries') showEnquiries();
 }
 
 const field = (label, control) => `<label class="field"><span>${label}</span>${control}</label>`;
@@ -752,7 +748,6 @@ async function renderApp() {
             </div>
             <nav class="tab-bar" aria-label="Booking workspace">
                 <button type="button" id="tabBookings" aria-controls="contentBookings" aria-pressed="true">Bookings</button>
-                <button type="button" id="tabEnquiries" aria-controls="contentEnquiries" aria-pressed="false">Enquiries</button>
                 <button type="button" id="tabAnalytics" aria-controls="contentAnalytics" aria-pressed="false">Performance</button>
             </nav>
             <section id="contentBookings" class="panel" aria-labelledby="bookingsTitle">
@@ -771,20 +766,11 @@ async function renderApp() {
                 <p id="bookingsStatus" role="status"></p>
                 <div id="bookingsContainer"></div>
             </section>
-            <section id="contentEnquiries" class="panel" aria-labelledby="enquiriesTitle" hidden>${enquiriesPanel}</section>
             <section id="contentAnalytics" class="panel" aria-label="Booking performance" hidden>${reportPanel}</section>
         </div>
         ${bookingDialog}`;
     drawReport = setupReport(document.getElementById('contentAnalytics'), () => dataReady ? bookings : null, editBooking);
-    showEnquiries = setupEnquiries(document.getElementById('contentEnquiries'), supabaseClient, () => bookings, async id => {
-        if (!bookings.some(booking => String(booking.id) === id)) await loadBookings();
-        if (!dataReady || !bookings.some(booking => String(booking.id) === id)) return false;
-        switchTab('bookings');
-        editBooking(id);
-        return true;
-    });
     document.getElementById('tabBookings').addEventListener('click', () => switchTab('bookings'));
-    document.getElementById('tabEnquiries').addEventListener('click', () => switchTab('enquiries'));
     document.getElementById('tabAnalytics').addEventListener('click', () => switchTab('analytics'));
     document.getElementById('addBtn').addEventListener('click', () => openModal());
     document.getElementById('importBtn').addEventListener('click', importCSVWithProgress);

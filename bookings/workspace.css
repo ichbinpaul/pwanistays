@@ -111,6 +111,16 @@ small.mobile-dates { display: none; }
 .report-notes p { margin-top: .5rem; }
 .report-table { min-width: 54rem; }
 .report-table th:not(:first-child), .report-table td { text-align: right; }
+.demand-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: .7rem; align-items: start; }
+.demand-grid caption { padding: .65rem .85rem; text-align: left; font-weight: 680; }
+.demand-grid th:not(:first-child), .demand-grid td:not(:first-child) { text-align: right; }
+.demand-grid a, .listing-fields a { color: var(--green); }
+.demand-unlinked { list-style: none; padding: 0; margin: .5rem 0 0; }
+.demand-unlinked li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; align-items: center; padding: .35rem 0; }
+.demand-unlinked li + li { border-top: 1px solid var(--line); }
+.listing-fields { margin-top: .7rem; }
+.listing-fields > .form-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); margin-top: 0; }
+.listing-fields a { display: inline-block; margin-top: .4rem; font-size: .875rem; }
 .calculator { margin-top: 1.5rem; border-top: 1px solid var(--line); padding-top: 1.4rem; }
 .calculator form { margin: 1rem 0; }
 .evidence { background: #f4f7f2; border-radius: .6rem; padding: .75rem; margin-bottom: 1rem; }
@@ -171,6 +181,7 @@ summary { cursor: pointer; color: var(--ink); font-weight: 650; }
     .workspace { width: calc(100% - 1.5rem); }
     .workspace-intro { margin: 1.3rem 0 1rem; }
     .filter-bar, #reportFilters, .form-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .demand-grid, .listing-fields > .form-grid { grid-template-columns: minmax(0, 1fr); }
     input:not([type="checkbox"]), select, textarea { font-size: 1rem; padding-inline: .5rem; }
 }
 @media (max-width: 25rem) {

@@ -154,16 +154,6 @@ summary { cursor: pointer; color: var(--ink); font-weight: 650; }
 .progress-card { background: white; border-radius: .8rem; text-align: center; padding: 1.5rem; width: min(100%, 25rem); }
 .progress-bar { height: .6rem; background: var(--pale); overflow: hidden; border-radius: 1rem; margin: .9rem 0; }
 .progress-fill { width: 0; height: 100%; background: var(--green); }
-.filter-bar.enquiry-filters { grid-template-columns: repeat(3, minmax(0, 13rem)); }
-#enquiryResults { margin-top: 1rem; }
-.enquiry-list { list-style: none; padding: 0; margin: 0 0 .75rem; border: 1px solid var(--line); border-radius: .65rem; }
-.enquiry-record { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: .8rem 1rem; }
-.enquiry-record > div:first-child { min-width: 0; overflow-wrap: anywhere; }
-.enquiry-record + .enquiry-record { border-top: 1px solid var(--line); }
-.enquiry-record h3 { font-size: .95rem; }
-.enquiry-record p { font-size: .85rem; }
-.enquiry-properties a { color: var(--green); }
-#applyShortlist { margin-top: .65rem; }
 @media (max-width: 55rem) {
     .metric-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
@@ -182,13 +172,10 @@ summary { cursor: pointer; color: var(--ink); font-weight: 650; }
     .workspace-intro { margin: 1.3rem 0 1rem; }
     .filter-bar, #reportFilters, .form-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     input:not([type="checkbox"]), select, textarea { font-size: 1rem; padding-inline: .5rem; }
-    .tab-bar button { padding-inline: .7rem; }
-    .enquiry-record { align-items: flex-start; flex-direction: column; }
 }
 @media (max-width: 25rem) {
     .metric { padding: .7rem; }
     .filter-bar { grid-template-columns: 1fr; }
-    .filter-bar.enquiry-filters { grid-template-columns: 1fr; }
     .dialog-heading, .dialog-body, .dialog-footer { padding-inline: .8rem; }
     .entry-preview { gap: .12rem .6rem; }
 }

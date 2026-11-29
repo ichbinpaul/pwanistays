@@ -150,7 +150,7 @@ def render(snapshot, thumbnails=None):
   <link rel="icon" href="/favicon-32x32.png"><link rel="stylesheet" href="/header.css">
   <link rel="stylesheet" href="/about.css?v=1"><link rel="stylesheet" href="/stay-directory.css?v=4">
   <script src="/i18n.js" defer></script><script src="/header-loader.js" defer></script>
-  <script src="/listing-utils.js?v=5" defer></script><script src="/stay-directory.js?v=1" defer></script>
+  <script src="/listing-utils.js?v=5" defer></script><script src="/stay-directory.js?v=2" defer></script>
   <script type="application/ld+json">{structured}</script>
 </head>
 <body class="about-page directory-page">

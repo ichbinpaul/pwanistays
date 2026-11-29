@@ -60,7 +60,7 @@ BEGIN
         FROM public.bookings b
         JOIN active a ON a.id = b.property_id
         JOIN check_in_days d ON d.day = left(b.check_in::text, 10)
-        WHERE lower(btrim(regexp_replace(b.status, '[[:space:]]+', ' ', 'g'))) = 'complete'
+        WHERE lower(btrim(regexp_replace(b.status::text, '[[:space:]]+', ' ', 'g'))) = 'complete'
         GROUP BY b.property_id
     ), weighted AS (
         -- A deterministic daily weighted draw without replacement. Each stay

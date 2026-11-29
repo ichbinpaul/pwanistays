@@ -26,6 +26,14 @@
       "image": "/images/experiences/fort-jesus-mombasa-culture-720.webp",
       "alt": "The stone walls and lawn at Fort Jesus in Mombasa, Kenya",
       "source": "/images/Fort_Jesus,_2025_PwaniStays.jpg"
+    },
+    "visit-gedi-ruins-from-watamu-or-malindi": {
+      "image": "/images/blog/gedi-great-mosque.webp",
+      "alt": "Coral-stone walls and arched doorways of the Great Mosque at Gedi Ruins, Kenya",
+      "source": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Gede.jpg",
+      "credit": "Mgiganteus",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "Cropped, resized and converted to WebP"
     }
   }
 }

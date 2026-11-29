@@ -6,6 +6,7 @@ from hashlib import sha256
 from html import escape
 from io import BytesIO
 import json
+import re
 from pathlib import Path
 import sys
 
@@ -21,6 +22,27 @@ TYPES = {"studio": "Studio", "villa": "Villa", **{
 
 THUMBNAIL_WIDTHS = (360, 720)
 SOCIAL_IMAGE = SITE + "/images/experiences/watamu-turtle-bay-coast-960.webp"
+AMENITIES = {
+    "pool": ("Pool", r"\b(?:swimming|rooftop|private|shared|outdoor|indoor) pool\b|\bpool access\b|^pool$"),
+    "wifi": ("Wi-Fi", r"\bwi[- ]?fi\b"),
+    "ac": ("Air conditioning", r"\bair[- ]?condition(?:ing|er|ed)?\b|\ba/?c\b"),
+    "parking": ("Parking", r"\bparking\b"),
+}
+
+
+def amenity_filters(row):
+    lines = [re.sub(r"^[^\w]+", "", line.lower()).strip() for line in row.get("amenities", [])]
+    return " ".join(
+        key for key, (_, pattern) in AMENITIES.items()
+        if any(re.search(pattern, line) and not re.search(
+            r"\b(?:no|without|not|unavailable|on request|nearby|near|minutes? from)\b", line
+        ) for line in lines)
+    )
+
+
+def filter_options(choices):
+    return "".join(f'<option value="{escape(value, quote=True)}">{escape(label)}</option>'
+                   for value, label in choices)
 
 
 def build_thumbnails(snapshot):
@@ -64,6 +86,11 @@ def render(snapshot, thumbnails=None):
     groups = defaultdict(list)
     for row in rows:
         groups[row.get("location") or "Other locations"].append(row)
+    locations = filter_options((location, location) for location in sorted(groups))
+    unit_types = {row["unit_type"] for row in rows if row.get("unit_type")}
+    types = filter_options((unit_type, TYPES.get(unit_type, unit_type)) for unit_type in sorted(unit_types))
+    amenities = "".join(f'<label><input type="checkbox" name="amenity" value="{key}"> {label}</label>'
+                        for key, (label, _) in AMENITIES.items())
     links, sections, ordered_rows = [], [], []
     for location, items in sorted(groups.items()):
         anchor = "location-" + sha256(location.encode()).hexdigest()[:12]
@@ -81,12 +108,13 @@ def render(snapshot, thumbnails=None):
                               ' sizes="(max-width: 580px) calc(100vw - 40px), '
                               '(max-width: 900px) calc(50vw - 42px), '
                               '(max-width: 1312px) calc(33vw - 52px), 386px"')
-            cards.append(f'''<article class="directory-card">
+            cards.append(f'''<article class="directory-card" data-property-id="{row['id']}" data-unit-type="{escape(row.get('unit_type') or '', quote=True)}" data-amenities="{amenity_filters(row)}">
   <a href="{url}" tabindex="-1" aria-hidden="true"><img src="{escape(image_url, quote=True)}"{responsive} alt="{escape(row['title'], quote=True)} — property photo" loading="lazy" decoding="async" width="640" height="426"></a>
   <div class="directory-card-copy"><h3><a href="{url}">{escape(row['title'])}</a></h3>
-  <p>{escape(location)} · {escape(TYPES.get(row.get('unit_type'), row.get('unit_type') or 'Holiday accommodation'))}</p></div>
+  <p>{escape(location)} · {escape(TYPES.get(row.get('unit_type'), row.get('unit_type') or 'Holiday accommodation'))}</p>
+  <button type="button" class="directory-save" aria-pressed="false" aria-label="Save {escape(row['title'], quote=True)} to shortlist" hidden>Save to shortlist</button></div>
 </article>''')
-        sections.append(f'<section id="{anchor}" class="directory-section"><h2>Stays in {escape(location)}</h2><div class="directory-grid">' + "\n".join(cards) + '</div></section>')
+        sections.append(f'<section id="{anchor}" class="directory-section" data-location="{escape(location, quote=True)}"><h2>Stays in {escape(location)}</h2><div class="directory-grid">' + "\n".join(cards) + '</div></section>')
     schema = {"@context": "https://schema.org", "@type": "CollectionPage",
               "@id": SITE + "/stays", "url": SITE + "/stays",
               "name": "Coastal apartments, villas and holiday stays | PwaniStays",
@@ -120,8 +148,9 @@ def render(snapshot, thumbnails=None):
   <meta name="twitter:image:alt" content="The coastline at Turtle Bay in Watamu, Kenya">
   <meta name="theme-color" content="#0d7a5f">
   <link rel="icon" href="/favicon-32x32.png"><link rel="stylesheet" href="/header.css">
-  <link rel="stylesheet" href="/about.css?v=1"><link rel="stylesheet" href="/stay-directory.css?v=3">
+  <link rel="stylesheet" href="/about.css?v=1"><link rel="stylesheet" href="/stay-directory.css?v=4">
   <script src="/i18n.js" defer></script><script src="/header-loader.js" defer></script>
+  <script src="/listing-utils.js?v=5" defer></script><script src="/stay-directory.js?v=1" defer></script>
   <script type="application/ld+json">{structured}</script>
 </head>
 <body class="about-page directory-page">
@@ -137,11 +166,38 @@ def render(snapshot, thumbnails=None):
       </div>
     </div>
     <div class="about-wrap directory-list">
+      <form id="stay-filters" class="directory-filters" aria-label="Filter accommodation" hidden>
+        <div class="directory-filter-fields">
+          <label>Area <select name="area"><option value="">All areas</option>{locations}</select></label>
+          <label>Property type <select name="type"><option value="">All types</option>{types}</select></label>
+          <label>Search by name <input type="search" name="search" placeholder="e.g. Aqua Garden"></label>
+        </div>
+        <fieldset class="directory-amenities"><legend>Amenities</legend>{amenities}</fieldset>
+        <div class="directory-filter-footer"><p id="stay-result-count" role="status"></p><button type="reset" class="directory-quiet">Clear filters</button></div>
+      </form>
       <nav class="directory-locations" aria-label="Browse accommodation by location">{' '.join(links)}</nav>
+      <p id="stay-no-results" class="directory-empty" hidden>No stays match these filters. Try a different area or remove an amenity.</p>
       {''.join(sections)}
       <p class="directory-next"><a href="/how-it-works">How booking works</a> · <a href="/experiences">Explore experiences</a> · <a href="/#contact">Contact PwaniStays</a></p>
     </div>
   </main>
+  <button type="button" id="open-shortlist" class="directory-primary directory-shortlist-dock" aria-haspopup="dialog" hidden>View shortlist (<span id="shortlist-count">0</span>)</button>
+  <p id="shortlist-feedback" class="directory-feedback" role="status"></p>
+  <dialog id="stay-shortlist" class="directory-shortlist" aria-labelledby="shortlist-title">
+    <div class="directory-shortlist-head"><h2 id="shortlist-title">Your shortlist</h2><button type="button" id="close-shortlist" class="directory-quiet">Close</button></div>
+    <ol id="shortlist-items"></ol>
+    <p id="shortlist-empty" hidden>Your shortlist is empty. Save a stay to add it here.</p>
+    <form id="shortlist-form">
+      <p>Send your saved stays in one WhatsApp message. Our team will confirm rates and availability.</p>
+      <div class="directory-shortlist-fields">
+        <label>Check-in <input name="checkin" type="date"></label>
+        <label>Check-out <input name="checkout" type="date"></label>
+        <label>Guests <input name="guests" type="number" min="1" max="100" step="1" inputmode="numeric"></label>
+      </div>
+      <p id="shortlist-error" role="alert"></p>
+      <button type="submit" class="directory-primary">Request quotes on WhatsApp</button>
+    </form>
+  </dialog>
   {SITE_FOOTER}
 </body></html>
 '''

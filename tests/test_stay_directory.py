@@ -53,6 +53,17 @@ class DirectoryTests(unittest.TestCase):
         with self.assertRaises(PreviewError):
             mod.render({"version": 1, "properties": []})
 
+    def test_directory_filters_use_affirmative_listing_amenities(self):
+        source = self.source()
+        source["properties"][0]["amenities"] = [
+            "🏊 Shared swimming pool access", "🌐 High-speed Wi-Fi", "No air conditioning", "Parking nearby",
+        ]
+        html = mod.render(source)
+        self.assertIn('data-amenities="pool wifi"', html)
+        self.assertIn('<option value="Nyali">Nyali</option>', html)
+        self.assertIn('<option value="studio">Studio</option>', html)
+        self.assertIn('id="stay-shortlist"', html)
+
     def test_friendly_url_is_used_by_html_links_and_itemlist_schema(self):
         source = self.source()
         source["properties"][0].update(slug="nyali-studio", url="https://pwanistays.com/stays/nyali-studio/")

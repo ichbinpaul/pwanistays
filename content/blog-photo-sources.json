@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "covers": {
+    "half-day-kilifi-mnarani-ruins": {
+      "image": "/images/blog/kilifi-fishing-boats.webp",
+      "alt": "Wooden fishing boats pulled up on a sandy shoreline in Kilifi, Kenya",
+      "source": "https://unsplash.com/photos/wooden-boats-on-sandy-coastal-beach-QzRKBu8vnc4",
+      "credit": "Jessica Pamp",
+      "license": "https://unsplash.com/license"
+    },
+    "watamu-snorkelling-tides-mida-creek": {
+      "image": "/images/blog/watamu-beach-path.webp",
+      "alt": "A sandy path between thatched shelters leading toward the beach in Watamu, Kenya",
+      "source": "https://unsplash.com/photos/a-sandy-path-leading-to-a-beach-with-thatched-huts-VTZslVMnSP0",
+      "credit": "Isaac Mugwe",
+      "license": "https://unsplash.com/license"
+    },
+    "choose-a-coastal-villa-kenya-group-trip": {
+      "image": "/images/blog/kongo-river-beach-diani.webp",
+      "alt": "Waves washing onto the sandy shore at Kongo River Beach in Diani, Kenya",
+      "source": "https://unsplash.com/photos/a-beach-with-clear-blue-water-m_06_L3cKY0",
+      "credit": "ezek",
+      "license": "https://unsplash.com/license"
+    },
+    "furnished-holiday-apartment-mombasa-checklist": {
+      "image": "/images/experiences/fort-jesus-mombasa-culture-720.webp",
+      "alt": "The stone walls and lawn at Fort Jesus in Mombasa, Kenya",
+      "source": "/images/Fort_Jesus,_2025_PwaniStays.jpg"
+    }
+  }
+}

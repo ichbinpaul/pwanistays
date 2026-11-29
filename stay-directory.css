@@ -19,6 +19,104 @@
 .directory-intro .about-text-link { margin-top: .45rem; }
 
 .directory-list { padding-bottom: 3rem; }
+.directory-page [hidden] { display: none !important; }
+
+.directory-filters {
+  margin-top: 1.25rem;
+  padding: 1rem 1.2rem;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.directory-filter-fields, .directory-shortlist-fields {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .75rem;
+}
+
+.directory-filter-fields label, .directory-shortlist-fields label {
+  display: grid;
+  gap: .28rem;
+  font-size: .88rem;
+  font-weight: 650;
+}
+
+.directory-filter-fields :is(input, select), .directory-shortlist-fields input {
+  min-width: 0;
+  width: 100%;
+  min-height: 44px;
+  padding: .48rem .6rem;
+  border: 1px solid #a4b7ab;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 400;
+}
+
+.directory-amenities {
+  display: flex;
+  gap: .25rem .85rem;
+  flex-wrap: wrap;
+  margin-top: .9rem;
+  border: 0;
+}
+
+.directory-amenities legend { font-size: .88rem; font-weight: 650; }
+.directory-amenities label { display: inline-flex; align-items: center; gap: .35rem; min-height: 36px; font-size: .9rem; }
+.directory-amenities input { accent-color: var(--green); }
+.directory-filter-footer { display: flex; align-items: center; justify-content: space-between; gap: .6rem; margin-top: .35rem; }
+.directory-filter-footer p { color: var(--muted); font-size: .9rem; }
+.directory-empty { margin: 1rem 0; padding: .8rem 1rem; background: var(--sand); border-radius: 6px; }
+
+.directory-page :is(.directory-save, .directory-quiet, .directory-primary) {
+  min-height: 44px;
+  padding: .4rem .8rem;
+  border: 1px solid #b6c8bd;
+  border-radius: 6px;
+  color: var(--ink);
+  background: #fff;
+  cursor: pointer;
+  font-size: .88rem;
+  font-weight: 650;
+}
+
+.directory-page .directory-save { margin-top: .75rem; }
+.directory-page :is(.directory-save, .directory-quiet):hover, .directory-page .directory-save[aria-pressed="true"] { background: #edf4ef; }
+.directory-page .directory-primary { color: #fff; background: var(--green); border-color: var(--green); }
+.directory-page .directory-primary:hover { background: #09563f; }
+.directory-shortlist-dock { position: fixed; bottom: 1rem; left: 1rem; z-index: 120; box-shadow: 0 3px 16px #173d3540; }
+.directory-feedback { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.directory-feedback-visible {
+  position: fixed; inset: auto auto 4.5rem 1rem; z-index: 120;
+  width: min(19rem, calc(100vw - 2rem)); height: auto; clip-path: none;
+  padding: .65rem .8rem; border: 1px solid var(--line); border-radius: 6px;
+  background: #fff; box-shadow: 0 3px 16px #173d3533; font-size: .875rem;
+}
+
+.directory-shortlist {
+  margin: auto;
+  padding: clamp(1rem, 4vw, 1.6rem);
+  width: min(34rem, calc(100vw - 2rem));
+  max-height: 88dvh;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fffefa;
+  color: var(--ink);
+  box-shadow: 0 1rem 3rem #173d3550;
+}
+
+.directory-shortlist::backdrop { background: #132d2890; }
+.directory-shortlist-head { display: flex; justify-content: space-between; align-items: center; gap: .5rem; }
+.directory-shortlist-head h2 { font-family: Georgia, serif; font-size: 1.65rem; font-weight: 400; }
+.directory-shortlist ol { margin: .6rem 0 1rem; padding: 0; list-style: none; }
+.directory-shortlist li { display: flex; align-items: center; justify-content: space-between; gap: .6rem; padding: .55rem 0; border-bottom: 1px solid var(--line); }
+.directory-shortlist li a { overflow-wrap: anywhere; }
+.directory-shortlist li small { display: block; color: var(--muted); }
+.directory-shortlist form > p, #shortlist-empty { font-size: .9rem; color: var(--muted); }
+.directory-shortlist-fields { margin-block: .8rem; }
+#shortlist-error:not(:empty) { color: #9a2530; margin-bottom: .65rem; }
 .directory-locations {
   display: flex;
   flex-wrap: wrap;
@@ -104,4 +202,7 @@
   .directory-intro { padding-block: 22px 16px; }
   .directory-grid { grid-template-columns: 1fr; gap: 16px; }
   .directory-locations { gap: .4rem; }
+  .directory-filter-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .directory-filter-fields label:last-child { grid-column: 1 / -1; }
+  .directory-shortlist-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

@@ -1,5 +1,6 @@
 import { amount, bookedAmounts, bookingLocation, bookingWrite, groupLabel, isoDay, stayNights, unitNameResolver } from './metrics.js?v=9';
 import { escapeHtml, money, number, saveCsv, setupReport } from './report.js?v=9';
+import { drawWebsiteDemand, readWebsiteListings, setupWebsiteListingField } from './listing-demand.js?v=1';
 
 const SUPABASE_URL = "https://aanyrtsfeeynykskwxen.supabase.co";
 const SUPABASE_ANON_KEY = "sb_publishable_jda30uQX9ZzR_V8CzkeERw_nfx-QWkD";
@@ -13,6 +14,8 @@ const pageSize = 40;
 let dataReady = false;
 let loadRequest = 0;
 let drawReport;
+let websiteListings = { state: 'loading' };
+let openListingField;
 let originalForm;
 let activeTab = 'bookings';
 const statusOptions = ['Complete', 'In Progress', 'Pending'];
@@ -45,10 +48,11 @@ async function loadBookings() {
     const importer = document.getElementById('importBtn');
     const refresh = document.getElementById('refreshBtn');
     dataReady = false;
+    websiteListings = { state: 'loading' };
     add.disabled = importer.disabled = refresh.disabled = true;
     status.textContent = 'Loading bookings…';
     renderBookingsTable();
-    if (activeTab === 'analytics') drawReport();
+    if (activeTab === 'analytics') drawPerformance();
     const records = [];
     const size = 500;
     try {
@@ -69,15 +73,27 @@ async function loadBookings() {
     } catch {
         if (request !== loadRequest) return;
         bookings = [];
+        websiteListings = { state: 'unavailable' };
         unitName = unitNameResolver(bookings);
         status.textContent = 'Could not load bookings. Try Refresh.';
     } finally {
         if (request === loadRequest) {
             refresh.disabled = false;
             renderBookingsTable();
-            if (activeTab === 'analytics') drawReport();
+            if (activeTab === 'analytics') drawPerformance();
         }
     }
+    if (!dataReady || request !== loadRequest) return;
+    const listings = await readWebsiteListings(supabaseClient, records);
+    if (request !== loadRequest) return;
+    websiteListings = listings;
+    const form = document.getElementById('bookingForm');
+    if (document.getElementById('modal').open && form.elements.property_id.disabled) {
+        const linkedId = records.find(booking => String(booking.id) === form.dataset.id)?.property_id ?? null;
+        openListingField(linkedId);
+        if (!form.elements.property_id.disabled) originalForm.property_id = linkedId;
+    }
+    if (activeTab === 'analytics') drawPerformance();
 }
 
 function renderBookingsTable() {
@@ -189,7 +205,7 @@ function nextBookingId() {
 }
 
 function formValues(form) {
-    return Object.fromEntries(fields.filter(field => form.elements[field]).map(field =>
+    return Object.fromEntries([...fields, 'property_id'].filter(field => form.elements[field] && !form.elements[field].disabled).map(field =>
         [field, form.elements[field].value.trim() || null]));
 }
 
@@ -244,6 +260,7 @@ function openModal(booking = null) {
             input.add(new Option(booking[field], booking[field], false, true));
         }
     }
+    openListingField(booking?.property_id);
     originalForm = formValues(form);
     updatePreview();
     showUnitLocation(form);
@@ -505,7 +522,12 @@ function switchTab(tab) {
         document.getElementById(button).setAttribute('aria-pressed', String(tab === name));
         document.getElementById(panel).hidden = tab !== name;
     }
-    if (tab === 'analytics') drawReport();
+    if (tab === 'analytics') drawPerformance();
+}
+
+function drawPerformance() {
+    drawReport();
+    drawWebsiteDemand(document.getElementById('websiteDemandOutput'), dataReady ? bookings : null, websiteListings);
 }
 
 const field = (label, control) => `<label class="field"><span>${label}</span>${control}</label>`;
@@ -547,6 +569,14 @@ const bookingDialog = `
                     </div>
                     <p class="field-help">Use N/A when the unit name is unavailable.</p>
                     <p id="unitLocationNotice" class="field-help"></p>
+                    <div id="websiteListingFields" class="booking-details listing-fields" hidden>
+                        <div class="form-grid">
+                            ${input('listing_search', 'Find a website listing', 'type="search" autocomplete="off" placeholder="Area, name or listing URL slug"')}
+                            ${choice('property_id', 'Linked website unit (optional)', '<option value="">No website listing linked</option>')}
+                        </div>
+                        <p id="listingSearchStatus" class="field-help" role="status"></p>
+                        <a id="openWebsiteListing" target="_blank" rel="noopener" hidden>Open listing photos and details</a>
+                    </div>
                 </fieldset>
                 <fieldset>
                     <legend>Booking amounts (KES)</legend>
@@ -596,6 +626,11 @@ const reportPanel = `
         <summary>Review unit locations (all dates)</summary>
         <div id="unitLocationReview"></div>
     </details>
+    <section class="calculator" aria-labelledby="websiteDemandTitle">
+        <h2 id="websiteDemandTitle">Website listing demand</h2>
+        <p>Completed stays with check-ins in the last 90 days. Linked stays from active listings count toward homepage featuring.</p>
+        <div id="websiteDemandOutput" class="report-section"></div>
+    </section>
     <section class="calculator" aria-labelledby="furnishingTitle">
         <h2 id="furnishingTitle">Furnishing calculator</h2>
         <p>Estimate how long a unit would take to repay furnishing costs. Enter a typical month for the proposed operating model.</p>
@@ -620,6 +655,7 @@ const reportPanel = `
 function setupBookingForm() {
     const dialog = document.getElementById('modal');
     const form = document.getElementById('bookingForm');
+    openListingField = setupWebsiteListingField(form, () => websiteListings);
     document.getElementById('modalCancel').addEventListener('click', () => dialog.close());
     dialog.addEventListener('cancel', event => {
         if (document.getElementById('modalSave').disabled) event.preventDefault();
@@ -770,6 +806,13 @@ async function renderApp() {
         </div>
         ${bookingDialog}`;
     drawReport = setupReport(document.getElementById('contentAnalytics'), () => dataReady ? bookings : null, editBooking);
+    document.getElementById('websiteDemandOutput').addEventListener('click', event => {
+        const button = event.target.closest('button[data-booking-id]');
+        if (button) {
+            editBooking(button.dataset.bookingId);
+            document.getElementById('bookingForm').elements.listing_search.focus();
+        }
+    });
     document.getElementById('tabBookings').addEventListener('click', () => switchTab('bookings'));
     document.getElementById('tabAnalytics').addEventListener('click', () => switchTab('analytics'));
     document.getElementById('addBtn').addEventListener('click', () => openModal());

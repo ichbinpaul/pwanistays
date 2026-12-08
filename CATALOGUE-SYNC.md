@@ -105,6 +105,17 @@ No Meta token, Supabase service-role key, ad account, or database write access i
 needed for this export. The publishable source configuration already exists in
 `listing-utils.js`. Do not add private credentials to generated files or Git.
 
+## Hosted CSV for Commerce Manager
+
+The inventory feed is published at `https://pwanistays.com/catalogue/meta-listings.csv`. The hourly source refresh builds it from the public catalogue and cover manifest before committing and requesting a Pages build.
+
+- Import it in Commerce Manager using the existing catalogue and **Use a URL or Google Sheets**. Keep a single primary source for the same listing IDs. Start with a daily **Update** schedule. Decide separately when a full **Replace** should remove withdrawn listings.
+- The feed preserves the existing raw property UUIDs, uses up to ten photos with the cover first, labels location and unit size, and leaves price fields empty. The location configuration preserves confirmed complex pins and marks fallback pins as general areas in descriptions. Add a pin to `catalogue/meta-location-pins.json` before publishing inventory from a new area.
+- Known oversized photos can be excluded in the location configuration while retaining the source gallery on the website.
+- This URL updates Commerce Manager inventory. WhatsApp customer visibility depends on the connected catalogue and channel eligibility.
+
+To regenerate locally from the checked-in source, run `python3 scripts/build_meta_listings.py`.
+
 ## Scheduled refresh
 
 `.github/workflows/refresh-whatsapp-catalogue.yml` refreshes source and property

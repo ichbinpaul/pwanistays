@@ -1,0 +1,295 @@
+{
+  "version": 1,
+  "fields": [
+    "id",
+    "brand",
+    "description",
+    "title",
+    "link",
+    "address.addr1",
+    "address.city",
+    "address.region",
+    "address.country",
+    "latitude",
+    "longitude",
+    "neighborhood[0]",
+    "custom_label_0",
+    "custom_label_1",
+    "custom_label_2",
+    "custom_label_3",
+    "custom_label_4",
+    "custom_number_0",
+    "custom_number_1",
+    "custom_number_2",
+    "custom_number_3",
+    "custom_number_4",
+    "price",
+    "sale_price",
+    "sale_price_effective_date",
+    "video[0].url",
+    "video[0].tag[0]",
+    "hotel_category",
+    "address.addr2",
+    "address.addr3",
+    "address.city_id",
+    "address.postal_code",
+    "address.unit_number",
+    "star_rating",
+    "loyalty_program",
+    "number_of_rooms",
+    "priority",
+    "margin_level",
+    "guest_rating[0].rating_system",
+    "guest_rating[0].max_score",
+    "guest_rating[0].score",
+    "guest_rating[0].number_of_reviewers",
+    "image[0].url",
+    "image[1].url",
+    "image[2].url",
+    "image[3].url",
+    "image[4].url",
+    "image[5].url",
+    "image[6].url",
+    "image[7].url",
+    "image[8].url",
+    "image[9].url"
+  ],
+  "area_pins": {
+    "Kikambala": [
+      "Kikambala",
+      "Kikambala",
+      "Kilifi County",
+      "-3.81668",
+      "39.81417"
+    ],
+    "Bamburi": [
+      "Bamburi",
+      "Mombasa",
+      "Mombasa County",
+      "-4.0000",
+      "39.7166"
+    ],
+    "Nyali": [
+      "Nyali",
+      "Mombasa",
+      "Mombasa County",
+      "-4.04653",
+      "39.70352"
+    ],
+    "Shanzu": [
+      "Shanzu",
+      "Mombasa",
+      "Mombasa County",
+      "-3.97503",
+      "39.7435"
+    ],
+    "Kilifi": [
+      "Kilifi",
+      "Kilifi",
+      "Kilifi County",
+      "-3.6333",
+      "39.8500"
+    ],
+    "Diani": [
+      "Diani",
+      "Diani Beach",
+      "Kwale County",
+      "-4.2906",
+      "39.5858"
+    ],
+    "Mtwapa": [
+      "Mtwapa",
+      "Mtwapa",
+      "Kilifi County",
+      "-3.9474",
+      "39.7424"
+    ],
+    "Malindi": [
+      "Malindi",
+      "Malindi",
+      "Kilifi County",
+      "-3.21799",
+      "40.11692"
+    ],
+    "Mombasa": [
+      "Mombasa",
+      "Mombasa",
+      "Mombasa County",
+      "-4.05466",
+      "39.66359"
+    ],
+    "Vipingo": [
+      "Vipingo",
+      "Vipingo",
+      "Kilifi County",
+      "-3.81987",
+      "39.79823"
+    ],
+    "Watamu": [
+      "Watamu",
+      "Watamu",
+      "Kilifi County",
+      "-3.35335",
+      "40.02095"
+    ]
+  },
+  "property_pins": {
+    "11680760-81be-408a-bfbd-d6459f170357": [
+      "Aqua Gardens Apartments, Baobab Road",
+      "Mombasa",
+      "Mombasa County",
+      "-4.013028",
+      "39.724082"
+    ],
+    "1487ffbf-71ae-4b36-ae3f-5d91bd9acd8e": [
+      "Pavilion Suites, Links Road",
+      "Mombasa",
+      "Mombasa County",
+      "-4.028487",
+      "39.713795"
+    ],
+    "1863f60b-9d1b-40d6-af7a-3a3f9a665d48": [
+      "Baobab Waves Apartments, Baobab Road",
+      "Mombasa",
+      "Mombasa County",
+      "-4.017917",
+      "39.727572"
+    ],
+    "1b268d2a-0496-4621-8a9e-39c69620e953": [
+      "Sunrise Resort Apartments & Spa, Mwamba Drive",
+      "Mombasa",
+      "Mombasa County",
+      "-4.0259",
+      "39.7208"
+    ],
+    "233f5f0b-5a10-4a35-a0da-9d88e1c6cbaf": [
+      "Aqua Gardens Apartments, Baobab Road",
+      "Mombasa",
+      "Mombasa County",
+      "-4.013028",
+      "39.724082"
+    ],
+    "2e57c491-c131-4ff5-a728-262a45704194": [
+      "Aqua Gardens Apartments, Baobab Road",
+      "Mombasa",
+      "Mombasa County",
+      "-4.013028",
+      "39.724082"
+    ],
+    "572b8b9f-96d5-4d90-bdae-f259426f9d67": [
+      "Sultan Palace Beach Retreat, Sultan Palace Road",
+      "Kikambala",
+      "Kilifi County",
+      "-3.883485",
+      "39.798693"
+    ],
+    "5bea5386-dab0-452e-bead-466072c4ed2b": [
+      "Pavilion Suites, Links Road",
+      "Mombasa",
+      "Mombasa County",
+      "-4.028487",
+      "39.713795"
+    ],
+    "6a68bf32-3eab-49a4-9497-edd7dccf7c29": [
+      "Coral Sands Residence, 1st Avenue",
+      "Mombasa",
+      "Mombasa County",
+      "-4.023944",
+      "39.723043"
+    ],
+    "6ce23148-46c4-4d6c-9dce-7bbf4a5b8bbf": [
+      "Morning Star Diani Beach Resort, Diani Beach Road",
+      "Diani Beach",
+      "Kwale County",
+      "-4.277188",
+      "39.59151"
+    ],
+    "70fd6df5-47da-42ca-b3b5-5995bfc5a380": [
+      "Buxton Point, Abdel Nasser Road",
+      "Mombasa",
+      "Mombasa County",
+      "-4.04578",
+      "39.66857"
+    ],
+    "905465fe-d39d-490b-b83f-56c39b8cbcf2": [
+      "Aqua Gardens Apartments, Baobab Road",
+      "Mombasa",
+      "Mombasa County",
+      "-4.013028",
+      "39.724082"
+    ],
+    "9cd74743-98f0-4304-b496-5f0fc132e4da": [
+      "Aqua Gardens Apartments, Baobab Road",
+      "Mombasa",
+      "Mombasa County",
+      "-4.013028",
+      "39.724082"
+    ],
+    "a0fb0297-2533-4f66-a65e-8ef8172d510e": [
+      "Baobab Waves Apartments, Baobab Road",
+      "Mombasa",
+      "Mombasa County",
+      "-4.017917",
+      "39.727572"
+    ],
+    "ae8d0460-f3be-4af0-9540-b30979da3577": [
+      "Aqua Gardens Apartments, Baobab Road",
+      "Mombasa",
+      "Mombasa County",
+      "-4.013028",
+      "39.724082"
+    ],
+    "b02d3bb4-a37b-49ab-b971-ce1eacc5593a": [
+      "Sunrise Resort Apartments & Spa, Mwamba Drive",
+      "Mombasa",
+      "Mombasa County",
+      "-4.0259",
+      "39.7208"
+    ],
+    "b77ff8c4-5d70-43fb-933b-28cfad0d9f56": [
+      "Sunset Paradise, Serena Road",
+      "Mombasa",
+      "Mombasa County",
+      "-3.96566",
+      "39.74686"
+    ],
+    "d0914b42-af52-45c6-8bcf-d8cd66b601c6": [
+      "Pavilion Suites, Links Road",
+      "Mombasa",
+      "Mombasa County",
+      "-4.028487",
+      "39.713795"
+    ],
+    "d6202e4e-964f-47d9-8eab-aaadd2ed09fd": [
+      "Aqua Gardens Apartments, Baobab Road",
+      "Mombasa",
+      "Mombasa County",
+      "-4.013028",
+      "39.724082"
+    ],
+    "eefec3e2-86b4-4166-b28e-4def468e2689": [
+      "Aqua Gardens Apartments, Baobab Road",
+      "Mombasa",
+      "Mombasa County",
+      "-4.013028",
+      "39.724082"
+    ],
+    "f6478be3-65ff-4c71-95da-d48116efb2c4": [
+      "Jumeirah Palms Resort, Mount Kenya Road",
+      "Mombasa",
+      "Mombasa County",
+      "-4.029774",
+      "39.719776"
+    ],
+    "f85d6c35-703e-452b-8e28-457ebed96f16": [
+      "Coral Sands Residence, 1st Avenue",
+      "Mombasa",
+      "Mombasa County",
+      "-4.023944",
+      "39.723043"
+    ]
+  },
+  "excluded_image_urls": [
+    "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1b268d2a-0496-4621-8a9e-39c69620e953/_pwani_v6_4d15c2e2c95d4ca5/06.jpeg"
+  ]
+}

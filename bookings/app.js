@@ -1,5 +1,5 @@
 import { amount, bookedAmounts, bookingLocation, bookingWrite, groupLabel, isoDay, stayNights, unitNameResolver } from './metrics.js?v=9';
-import { escapeHtml, money, number, saveCsv, setupReport } from './report.js?v=9';
+import { escapeHtml, money, number, saveCsv, setupReport, today } from './report.js?v=9';
 import { drawWebsiteDemand, readWebsiteListings, setupWebsiteListingField } from './listing-demand.js?v=2';
 
 const SUPABASE_URL = "https://aanyrtsfeeynykskwxen.supabase.co";
@@ -100,6 +100,7 @@ function renderBookingsTable() {
     const container = document.getElementById('bookingsContainer');
     if (!dataReady) { container.replaceChildren(); return; }
     const statusOrder = new Map([['Pending', 0], ['In Progress', 1], ['Complete', 2]]);
+    const currentDay = today();
     const filtered = bookings.filter(booking =>
         (!filteredStatus || (filteredStatus === 'needs-review'
             ? booking.status?.trim().toLowerCase() === 'complete' && (
@@ -109,7 +110,19 @@ function renderBookingsTable() {
         (!filterText || [booking.id, booking.guest_name, booking.unit_name, bookingLocation(booking.unit_name, booking.location), booking.phone]
             .some(value => String(value ?? '').toLowerCase().includes(filterText)) ||
             unitName(booking.unit_name, booking.location).toLowerCase().includes(unitName(filterText, booking.location).toLowerCase()))
-    ).sort((a, b) => (statusOrder.get(a.status) ?? 3) - (statusOrder.get(b.status) ?? 3));
+    ).sort((a, b) => {
+        const statusDifference = (statusOrder.get(a.status) ?? 3) - (statusOrder.get(b.status) ?? 3);
+        if (statusDifference || a.status !== 'Pending') return statusDifference;
+
+        const first = isoDay(a.check_in);
+        const second = isoDay(b.check_in);
+        if (!first || !second) return Number(!first) - Number(!second);
+
+        const firstIsPast = first < currentDay;
+        const secondIsPast = second < currentDay;
+        return Number(firstIsPast) - Number(secondIsPast)
+            || (firstIsPast ? second.localeCompare(first) : first.localeCompare(second));
+    });
 
     if (!filtered.length) {
         container.innerHTML = `<p class="empty">${bookings.length ? 'No matches. Try another search or status.' : 'Add your first booking to get started.'}</p>`;

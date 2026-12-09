@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex,nofollow">
+    <title>Property uploads | PwaniStays</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/bookings/workspace.css?v=6">
+    <link rel="stylesheet" href="./uploads.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script type="module" src="./uploads.js"></script>
+</head>
+<body>
+    <main class="workspace uploader">
+        <header class="masthead">
+            <a href="/"><img class="brand" src="/logo-header.png" alt="PwaniStays home"></a>
+            <button id="signOut" class="secondary" type="button" hidden>Sign out</button>
+        </header>
+        <div class="workspace-intro">
+            <h1>Property uploads</h1>
+            <p>Save full-resolution photos and a caption together in your private inbox.</p>
+        </div>
+        <p id="notice" role="status">Checking access…</p>
+        <form id="signIn" class="panel upload-sign-in" hidden>
+            <label class="field">Booking Manager email <input name="email" type="email" autocomplete="username" required></label>
+            <label class="field">Password <input name="password" type="password" autocomplete="current-password" required></label>
+            <button type="submit">Sign in</button>
+        </form>
+        <div id="workspace" hidden>
+            <section class="panel" aria-labelledby="editorTitle">
+                <div class="section-heading">
+                    <h2 id="editorTitle">New upload</h2>
+                    <button id="newDraft" class="secondary" type="button" hidden>New upload</button>
+                </div>
+                <form id="editor">
+                    <fieldset id="editorFields">
+                        <div class="upload-details">
+                            <label class="field">Unit name or type <input name="title" maxlength="120" placeholder="2-bedroom apartment" required></label>
+                            <label class="field">Area <input name="area" maxlength="80" placeholder="Nyali" required></label>
+                        </div>
+                        <label class="field">Short description <textarea name="notes" rows="3" maxlength="2000" placeholder="Shared pool, balcony, two queen beds, five-minute walk to the beach" required></textarea></label>
+                        <div id="picker">
+                            <label for="photos" class="photo-picker">
+                                <strong id="pickerText">Choose photos</strong>
+                                <small>JPEG, PNG, WebP, AVIF, GIF or iPhone HEIC/HEIF. Up to 50 MiB per photo.</small>
+                            </label>
+                            <input id="photos" class="photo-input" type="file" accept="image/jpeg,image/png,image/webp,image/avif,image/gif,image/heic,image/heif,.heic,.heif" multiple>
+                        </div>
+                        <p id="photoCount" class="field-help" aria-live="polite"></p>
+                        <ol id="photoList" class="photo-list" aria-label="Gallery photos"></ol>
+                        <div class="caption-field">
+                            <div class="section-heading">
+                                <label for="caption" class="field">Caption</label>
+                                <button id="generate" class="secondary" type="button">Generate caption</button>
+                            </div>
+                            <textarea id="caption" name="caption" rows="8" maxlength="3500" required placeholder="Generate a caption, then edit it here."></textarea>
+                        </div>
+                        <div class="upload-actions">
+                            <button id="save" type="submit">Save to Supabase</button>
+                            <button id="copyCaption" class="secondary" type="button">Copy caption</button>
+                        </div>
+                    </fieldset>
+                </form>
+                <progress id="progress" hidden aria-label="Photo upload progress"></progress>
+                <p id="progressText" role="status"></p>
+            </section>
+            <section class="panel" aria-labelledby="savedTitle">
+                <h2 id="savedTitle">Saved uploads</h2>
+                <ul id="draftList" class="draft-list"></ul>
+                <button id="more" type="button" class="secondary" hidden>Show older uploads</button>
+            </section>
+        </div>
+    </main>
+    <noscript><p class="loading">Enable JavaScript to upload photos.</p></noscript>
+</body>
+</html>

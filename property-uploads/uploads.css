@@ -1,0 +1,29 @@
+.uploader { width: min(100% - 2rem, 45rem); }
+.upload-sign-in { max-width: 27rem; }
+#signIn, #editorFields { display: grid; gap: 1rem; }
+#editorFields { margin: 1rem 0 0; }
+.upload-details { display: grid; gap: .75rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.uploader :is(input, textarea) { font-size: 1rem; }
+.uploader textarea { resize: vertical; }
+.photo-picker { display: grid; gap: .3rem; padding: 1.15rem; border: 1px dashed #749888; border-radius: .65rem; background: var(--pale); cursor: pointer; color: var(--green); }
+.photo-picker small { color: var(--muted); }
+.photo-input { position: absolute; width: 1px !important; height: 1px; min-height: 0 !important; padding: 0 !important; opacity: 0; }
+#picker:focus-within .photo-picker { outline: 3px solid #9c541a; outline-offset: 3px; }
+#photoCount { margin: -.35rem 0 0; }
+.photo-list, .draft-list { padding: 0; margin: 0; list-style: none; }
+.photo-list li, .draft-list li { display: flex; gap: .65rem; align-items: center; min-width: 0; padding: .5rem 0; }
+.photo-list li + li, .draft-list li + li { border-top: 1px solid var(--line); }
+.photo-thumb { width: 3rem; height: 3rem; border-radius: .4rem; object-fit: cover; flex-shrink: 0; }
+.photo-name { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.photo-name small { display: block; color: var(--muted); }
+.photo-list button { flex-shrink: 0; padding-inline: .65rem; }
+.caption-field { display: grid; gap: .35rem; }
+.upload-actions { display: flex; flex-wrap: wrap; gap: .65rem; }
+#progress { display: block; width: 100%; margin: 1rem 0 .35rem; accent-color: var(--green); }
+#progressText:not(:empty) { margin-top: .8rem; }
+.draft-list li button { text-align: left; width: 100%; }
+.draft-list li button small { display: block; color: var(--muted); font-weight: normal; }
+@media (max-width: 420px) {
+    .upload-details { grid-template-columns: 1fr; }
+    .upload-actions button { flex: 1 1 8rem; }
+}

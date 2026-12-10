@@ -146,6 +146,18 @@ output { color: var(--ink); font-weight: 700; }
 fieldset { margin: 0 0 1rem; padding: 0; border: 0; min-inline-size: 0; }
 legend { padding: 0; margin-bottom: .5rem; color: var(--ink); font-weight: 700; }
 .form-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .65rem; }
+#bookingForm .form-grid { align-items: start; }
+.field-suggestions {
+    max-height: 9rem; overflow: auto; overscroll-behavior: contain;
+    border: 1px solid #a9bfb2; border-radius: .5rem; background: var(--paper);
+}
+.field-suggestions [role="option"] {
+    display: flex; align-items: center; min-height: 2.75rem; padding: .45rem .65rem;
+    font-weight: 400; overflow-wrap: anywhere; cursor: pointer;
+}
+.field-suggestions [role="option"] + [role="option"] { border-top: 1px solid var(--line); }
+.field-suggestions [role="option"]:hover,
+.field-suggestions [aria-selected="true"] { background: var(--pale); color: var(--ink); }
 .form-grid .wide { grid-column: 1 / -1; }
 .required { color: #8f411d; }
 summary { cursor: pointer; color: var(--ink); font-weight: 650; }
@@ -181,6 +193,7 @@ summary { cursor: pointer; color: var(--ink); font-weight: 650; }
     .workspace { width: calc(100% - 1.5rem); }
     .workspace-intro { margin: 1.3rem 0 1rem; }
     .filter-bar, #reportFilters, .form-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .suggestion-field { grid-column: 1 / -1; }
     .demand-grid, .listing-fields > .form-grid { grid-template-columns: minmax(0, 1fr); }
     input:not([type="checkbox"]), select, textarea { font-size: 1rem; padding-inline: .5rem; }
 }

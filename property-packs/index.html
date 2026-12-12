@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="robots" content="noindex,nofollow">
+    <title>Prepare a property for Windows | PwaniStays</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/bookings/workspace.css?v=6">
+    <link rel="stylesheet" href="/property-uploads/uploads.css">
+    <link rel="stylesheet" href="./packs.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/@zip.js/zip.js@2.8.11/dist/zip.min.js" integrity="sha384-PxO7sObAb0YkCV/NZ8jn+VbF29IsoOD+8c35oqWl4KBhDS/qzvh9DtaSX5lpyrPc" crossorigin="anonymous"></script>
+    <script type="module" src="./packs.js"></script>
+</head>
+<body>
+    <main class="workspace uploader">
+        <header class="masthead"><a href="/"><img class="brand" src="/logo-header.png" alt="PwaniStays home"></a></header>
+        <div class="workspace-intro">
+            <h1>Prepare a property</h1>
+            <p>Create a caption and a set of numbered photos for your Windows uploader.</p>
+        </div>
+        <form id="packForm" class="panel">
+            <fieldset id="packFields">
+                <div class="upload-details">
+                    <label class="field">Unit name or title <input name="title" maxlength="120" required placeholder="Two-bedroom apartment"></label>
+                    <label class="field">Host name <input name="host" maxlength="100" required placeholder="Habib"></label>
+                    <label class="field"><span id="areaLabel">Area</span><select name="area" aria-labelledby="areaLabel" required><option value="">Choose area</option></select></label>
+                    <label class="field"><span id="categoryLabel">Computer folder category</span><select name="category" aria-labelledby="categoryLabel" required><option value="">Choose category</option></select></label>
+                </div>
+                <p id="folderHint" class="field-help">The host name goes in the Windows folder name.</p>
+                <label class="field">Short description <textarea name="notes" rows="4" maxlength="2000" required placeholder="Shared pool, sea-facing balcony, two queen beds"></textarea></label>
+                <div id="picker">
+                    <label for="photos" class="photo-picker"><strong>Choose photos</strong><small>Pick multiple photos. Choose one to go first as the cover.</small></label>
+                    <input id="photos" class="photo-input" type="file" accept="image/jpeg,image/png,image/webp,image/avif,image/gif,image/heic,image/heif,.heic,.heif" multiple>
+                </div>
+                <p id="photoCount" role="status"></p>
+                <ol id="photoList" class="photo-list" aria-label="Photos in file order"></ol>
+                <div class="caption-field">
+                    <div class="section-heading">
+                        <label class="field" for="caption">Caption</label>
+                        <button id="generate" class="secondary" type="button">Generate caption</button>
+                    </div>
+                    <textarea id="caption" name="caption" rows="8" maxlength="5000" required placeholder="Generate a caption and edit it here. Keep the listing title on the first line."></textarea>
+                </div>
+                <button type="submit" id="createPack">Prepare ZIP for Windows</button>
+            </fieldset>
+            <p id="packStatus" role="status"></p>
+            <div id="delivery" class="upload-actions" hidden>
+                <a id="download" class="pack-download" download>Download ZIP</a>
+                <button type="button" id="share" class="secondary" hidden>Share ZIP</button>
+            </div>
+        </form>
+        <section class="panel pack-guide" aria-labelledby="transferTitle">
+            <h2 id="transferTitle">Send it to your computer</h2>
+            <p>Save or share the ZIP to a folder you can open in Windows. Run the PwaniStays Windows importer on that ZIP to add the new property folder.</p>
+            <p><a href="./pwanistays-windows-importer.zip" download>Download the Windows importer kit</a></p>
+        </section>
+    </main>
+    <noscript><p class="loading">Enable JavaScript to create a property ZIP.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,9 @@
+#packFields { display: grid; gap: .9rem; margin-bottom: 0; }
+#packFields .field-help { margin: -.45rem 0 0; overflow-wrap: anywhere; }
+#packStatus:not(:empty), #delivery { margin-top: .8rem; }
+.pack-guide p { margin-top: .45rem; }
+.pack-download { display: inline-flex; align-items: center; justify-content: center; background: var(--green); color: white; min-height: 2.75rem; padding: .5rem .95rem; text-decoration: none; border-radius: .55rem; font-size: .875rem; font-weight: 650; }
+.pack-download:hover { background: #104536; }
+#photoList .photo-actions { display: flex; flex-wrap: wrap; gap: .35rem; }
+#photoList button { padding-inline: .5rem; }
+@media (max-width: 410px) { #photoList li { flex-wrap: wrap; } }

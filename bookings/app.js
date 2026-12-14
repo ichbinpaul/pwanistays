@@ -20,6 +20,7 @@ let originalForm;
 let activeTab = 'bookings';
 const statusOptions = ['Complete', 'In Progress', 'Pending'];
 const fieldOptions = ['location', 'unit_type', 'source', 'sub_source', 'unit_name', 'host'];
+const fieldSuggestions = new Map();
 
 const fields = [
     'id', 'guest_name', 'gender', 'phone', 'unit_name', 'location', 'unit_type', 'check_in',
@@ -30,14 +31,13 @@ const moneyFields = ['guest_paid', 'host_cost', 'charges'];
 
 function addSuggestions() {
     for (const field of fieldOptions) {
-        const list = document.getElementById(`${field}_options`);
         const values = new Set(bookings.map(booking => {
             if (field === 'unit_name') return unitName(booking.unit_name, booking.location);
             if (field === 'location') return bookingLocation(booking.unit_name, booking.location);
             return booking[field]?.trim();
         }).filter(Boolean));
         if (field === 'unit_name') values.add('N/A');
-        list.replaceChildren(...Array.from(values).sort((a, b) => a.localeCompare(b)).map(value => new Option(value)));
+        fieldSuggestions.set(field, [...values].sort((a, b) => a.localeCompare(b)));
     }
 }
 
@@ -75,6 +75,7 @@ async function loadBookings() {
         bookings = [];
         websiteListings = { state: 'unavailable' };
         unitName = unitNameResolver(bookings);
+        fieldSuggestions.clear();
         status.textContent = 'Could not load bookings. Try Refresh.';
     } finally {
         if (request === loadRequest) {
@@ -258,8 +259,6 @@ function openModal(booking = null) {
     returning.hidden = Boolean(booking);
     returning.open = false;
     document.getElementById('returningGuestSearch').value = '';
-    document.getElementById('bookingDetails').open = Boolean(booking && ['source', 'sub_source', 'host', 'notes']
-        .some(key => booking[key]));
     document.getElementById('returningGuestResults').replaceChildren();
     document.getElementById('bookingError').textContent = '';
     for (const field of fields) {
@@ -546,7 +545,13 @@ function drawPerformance() {
 const field = (label, control) => `<label class="field"><span>${label}</span>${control}</label>`;
 const input = (id, label, attributes = '') => field(label, `<input id="${id}" name="${id}" ${attributes}>`);
 const choice = (id, label, options) => field(label, `<select id="${id}" name="${id}">${options}</select>`);
-const suggest = (id, label) => input(id, label, `list="${id}_options" autocomplete="off"`);
+const suggest = (id, label) => `
+    <div class="field suggestion-field">
+        <label for="${id}">${label}</label>
+        <input id="${id}" name="${id}" role="combobox" aria-autocomplete="list" aria-expanded="false"
+            aria-controls="${id}_options" autocomplete="off" autocorrect="off" spellcheck="false">
+        <div id="${id}_options" class="field-suggestions" role="listbox" aria-label="${label} suggestions" hidden></div>
+    </div>`;
 const cost = (id, label) => input(id, label, 'type="number" step="0.01" inputmode="decimal"');
 
 const bookingDialog = `
@@ -600,16 +605,15 @@ const bookingDialog = `
                         ${cost('charges', 'Direct charges')}
                     </div>
                 </fieldset>
-                <details id="bookingDetails" class="booking-details">
-                    <summary>Source, host and notes</summary>
+                <fieldset>
+                    <legend>Source, host and notes</legend>
                     <div class="form-grid">
                         ${suggest('source', 'Booking source')}
                         ${suggest('sub_source', 'Sub-source')}
                         ${suggest('host', 'Host')}
                         <label class="field wide"><span>Notes</span><textarea id="notes" name="notes" rows="3"></textarea></label>
                     </div>
-                </details>
-                ${fieldOptions.map(id => `<datalist id="${id}_options"></datalist>`).join('')}
+                </fieldset>
             </form>
         </div>
         <div class="dialog-footer">
@@ -665,10 +669,87 @@ const reportPanel = `
         <div id="furnishingResult" role="status"></div>
     </section>`;
 
+function setupSuggestionField(input) {
+    const list = document.getElementById(`${input.id}_options`);
+    let active = null;
+
+    function clearActive() {
+        active?.setAttribute('aria-selected', 'false');
+        active = null;
+        input.removeAttribute('aria-activedescendant');
+    }
+
+    function setExpanded(expanded) {
+        list.hidden = !expanded;
+        input.setAttribute('aria-expanded', String(expanded));
+        clearActive();
+    }
+
+    function showMatches() {
+        const query = input.value.trim().toLowerCase();
+        const matches = (fieldSuggestions.get(input.name) ?? []).filter(value => value.toLowerCase().includes(query));
+        const options = matches.map((value, index) => {
+            const option = document.createElement('div');
+            option.id = `${list.id}-${index}`;
+            option.setAttribute('role', 'option');
+            option.setAttribute('aria-selected', 'false');
+            option.textContent = value;
+            return option;
+        });
+        list.replaceChildren(...options);
+        setExpanded(options.length > 0);
+        list.scrollTop = 0;
+    }
+
+    function choose(option) {
+        input.value = option.textContent;
+        input.dispatchEvent(new Event('input', { bubbles: true }));
+        input.dispatchEvent(new Event('change', { bubbles: true }));
+        setExpanded(false);
+    }
+
+    input.addEventListener('focus', showMatches);
+    input.addEventListener('click', () => {
+        if (list.hidden) showMatches();
+    });
+    input.addEventListener('input', showMatches);
+    input.addEventListener('blur', () => setExpanded(false));
+    list.addEventListener('mousedown', event => {
+        if (event.target.closest('[role="option"]')) event.preventDefault();
+    });
+    list.addEventListener('click', event => {
+        const option = event.target.closest('[role="option"]');
+        if (option) choose(option);
+    });
+    input.addEventListener('keydown', event => {
+        if (event.isComposing) return;
+        if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+            if (list.hidden) showMatches();
+            if (list.hidden) return;
+            event.preventDefault();
+            const next = event.key === 'ArrowDown'
+                ? active?.nextElementSibling ?? list.firstElementChild
+                : active?.previousElementSibling ?? list.lastElementChild;
+            clearActive();
+            active = next;
+            active.setAttribute('aria-selected', 'true');
+            input.setAttribute('aria-activedescendant', active.id);
+            active.scrollIntoView({ block: 'nearest' });
+        } else if (!list.hidden && event.key === 'Escape') {
+            event.preventDefault();
+            setExpanded(false);
+        } else if (!list.hidden && active && event.key === 'Enter') {
+            event.preventDefault();
+            choose(active);
+        }
+    });
+}
+
 function setupBookingForm() {
     const dialog = document.getElementById('modal');
     const form = document.getElementById('bookingForm');
     openListingField = setupWebsiteListingField(form, () => websiteListings);
+    fieldOptions.forEach(field => setupSuggestionField(form.elements[field]));
     document.getElementById('modalCancel').addEventListener('click', () => dialog.close());
     dialog.addEventListener('cancel', event => {
         if (document.getElementById('modalSave').disabled) event.preventDefault();

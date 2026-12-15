@@ -298,6 +298,10 @@ def prerender_body(template, row):
         position = element("propertyTitle")["end"]
         edits.append((position, position, "\n      " + summary))
     contact = "https://wa.me/254738544784?" + urlencode({"text": "Hello PwaniStays! Please confirm current rates and availability for " + title + ".\n" + canonical_url(row)})
+    share = "https://wa.me/?" + urlencode({"text": title + "\n" + canonical_url(row)})
+    share_node = element("propertyShareLink")
+    edits.append((share_node["start"], share_node["open_end"], opening_tag(
+        share_node, {"href": share, "aria-label": "Share " + title + " on WhatsApp"})))
     fallback = ('<noscript id="propertyNoScript"><p>To request current rates and availability without JavaScript, '
                 f'<a href="{escape(contact, quote=True)}">contact PwaniStays on WhatsApp about this property</a>.</p></noscript>')
     if "propertyNoScript" in parsed.elements:

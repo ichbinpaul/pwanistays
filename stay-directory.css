@@ -83,6 +83,22 @@
 }
 
 .directory-page .directory-save { margin-top: .75rem; }
+.directory-page .directory-share {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  margin-top: .55rem;
+  padding: .35rem .65rem;
+  border: 1px solid #16845b;
+  border-radius: 6px;
+  color: #087348;
+  background: #fff;
+  font-size: .82rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+.directory-page .directory-share:hover { background: #edf8f1; }
+.directory-page .directory-share:focus-visible { outline: 3px solid #16845b; outline-offset: 2px; }
 .directory-page :is(.directory-save, .directory-quiet):hover, .directory-page .directory-save[aria-pressed="true"] { background: #edf4ef; }
 .directory-page .directory-primary { color: #fff; background: var(--green); border-color: var(--green); }
 .directory-page .directory-primary:hover { background: #09563f; }

@@ -9,6 +9,7 @@ import json
 import re
 from pathlib import Path
 import sys
+from urllib.parse import urlencode
 
 from build_property_previews import ROOT, SITE, cover_path, validate_source, load_cover_images
 from build_whatsapp_catalogue import atomic_write
@@ -112,6 +113,7 @@ def render(snapshot, thumbnails=None):
   <a href="{url}" tabindex="-1" aria-hidden="true"><img src="{escape(image_url, quote=True)}"{responsive} alt="{escape(row['title'], quote=True)} — property photo" loading="lazy" decoding="async" width="640" height="426"></a>
   <div class="directory-card-copy"><h3><a href="{url}">{escape(row['title'])}</a></h3>
   <p>{escape(location)} · {escape(TYPES.get(row.get('unit_type'), row.get('unit_type') or 'Holiday accommodation'))}</p>
+  <a class="directory-share" href="{escape('https://wa.me/?' + urlencode({'text': row['title'] + chr(10) + urls[row['id']]}), quote=True)}" target="_blank" rel="noopener noreferrer" aria-label="Share {escape(row['title'], quote=True)} on WhatsApp">Share on WhatsApp</a>
   <button type="button" class="directory-save" aria-pressed="false" aria-label="Save {escape(row['title'], quote=True)} to shortlist" hidden>Save to shortlist</button></div>
 </article>''')
         sections.append(f'<section id="{anchor}" class="directory-section" data-location="{escape(location, quote=True)}"><h2>Stays in {escape(location)}</h2><div class="directory-grid">' + "\n".join(cards) + '</div></section>')

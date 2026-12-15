@@ -6,3 +6,4 @@ a{color:var(--pw-green)}a:focus-visible,button:focus-visible,input:focus-visible
 @media(max-width:850px){.pw-grid{grid-template-columns:1fr}.pw-quote-box{position:static}.pw-feature-grid{grid-template-columns:1fr 1fr}}@media(max-width:530px){.pw-main{padding-top:95px}.pw-two,.pw-feature-grid{grid-template-columns:1fr}.pw-pad{padding:20px}.pw-main-photo{aspect-ratio:4/3}.pw-title{font-size:2rem}.pw-footer-inner{display:block}}
 /* Long host-provided titles and locations must fit narrow screens. */
 .pw-title,.pw-details,.pw-breadcrumbs{overflow-wrap:anywhere}.pw-grid>*{min-width:0}
+.pw-share-btn{justify-self:start;padding:9px 14px;font-size:.92rem}

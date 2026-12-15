@@ -139,6 +139,11 @@ document.addEventListener('DOMContentLoaded', async () => {
     return;
   }
   const propertyLink = 'https://pwanistays.com' + canonicalPath;
+  const shareLink = document.getElementById('propertyShareLink');
+  if (shareLink) {
+    shareLink.href = `https://wa.me/?text=${encodeURIComponent(property.title + '\n' + propertyLink)}`;
+    shareLink.setAttribute('aria-label', `Share ${property.title} on WhatsApp`);
+  }
   document.getElementById('emailInquiry').addEventListener('click', (e) => {
     e.currentTarget.href = `mailto:bookings@pwanistays.com?subject=${encodeURIComponent('PwaniStays quotation — '+property.title)}&body=${encodeURIComponent('Hello PwaniStays,\n\nPlease send me the current rate and availability for:\nProperty: '+property.title+'\nLink: '+propertyLink+'\nCheck-in: '+(checkin.value || 'To be confirmed')+'\nCheck-out: '+(checkout.value || 'To be confirmed')+'\nGuests: '+guests.value+'\n\nThank you.')}`;
   });

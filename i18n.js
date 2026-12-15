@@ -115,7 +115,7 @@ const TRANSLATIONS = {
     feedback_title: "Share Your Experience",
     feedback_submit: "Submit Review",
     // Footer
-    footer_desc: "Your trusted partner for curated coastal stays and guided experiences across Kenya's stunning coastline.",
+    footer_desc: "Your Coastal Escape: find coastal stays and guided experiences along Kenya's stunning coastline.",
     footer_links: "Quick Links",
     footer_services: "Our Services",
     footer_contact: "Contact Us",

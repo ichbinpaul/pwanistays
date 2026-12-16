@@ -116,7 +116,11 @@ def render(snapshot, thumbnails=None):
   <a class="directory-share" href="{escape('https://wa.me/?' + urlencode({'text': row['title'] + chr(10) + urls[row['id']]}), quote=True)}" target="_blank" rel="noopener noreferrer" aria-label="Share {escape(row['title'], quote=True)} on WhatsApp">Share on WhatsApp</a>
   <button type="button" class="directory-save" aria-pressed="false" aria-label="Save {escape(row['title'], quote=True)} to shortlist" hidden>Save to shortlist</button></div>
 </article>''')
-        sections.append(f'<section id="{anchor}" class="directory-section" data-location="{escape(location, quote=True)}"><h2>Stays in {escape(location)}</h2><div class="directory-grid">' + "\n".join(cards) + '</div></section>')
+        visible_cards = cards[:4]
+        overflow = cards[4:]
+        more = (f'<details class="directory-more"><summary>View all {escape(location)} stays ({len(items)})</summary>'
+                '<div class="directory-grid directory-grid-more">' + "\n".join(overflow) + '</div></details>') if overflow else ''
+        sections.append(f'<section id="{anchor}" class="directory-section" data-location="{escape(location, quote=True)}"><h2>Stays in {escape(location)}</h2><div class="directory-grid">' + "\n".join(visible_cards) + '</div>' + more + '</section>')
     schema = {"@context": "https://schema.org", "@type": "CollectionPage",
               "@id": SITE + "/stays", "url": SITE + "/stays",
               "name": "Coastal apartments, villas and holiday stays | PwaniStays",

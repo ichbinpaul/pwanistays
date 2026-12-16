@@ -40,7 +40,12 @@
                 count += 1;
             }
         }
-        for (const section of sections) section.hidden = !visibleSections.has(section);
+        const hasFilters = Boolean(area || type || search || amenities.length);
+        for (const section of sections) {
+            section.hidden = !visibleSections.has(section);
+            const more = section.querySelector('.directory-more');
+            if (more) more.open = hasFilters && visibleSections.has(section);
+        }
         locations.hidden = Boolean(area || type || search || amenities.length);
         noResults.hidden = count !== 0;
         results.textContent = `${count} ${count === 1 ? 'stay' : 'stays'} found`;

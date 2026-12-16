@@ -154,6 +154,16 @@
 
 .directory-locations a:hover { background: var(--sand); }
 .directory-section { margin-block: 1.5rem 2.5rem; }
+.directory-more { margin-top: 1rem; }
+.directory-more summary {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 42px;
+  padding: .55rem 1rem; border: 1px solid #0d5b50; border-radius: 8px;
+  color: #0d5b50; font-weight: 700; cursor: pointer; list-style: none;
+}
+.directory-more summary::-webkit-details-marker { display: none; }
+.directory-more summary::after { content: "＋"; margin-left: .55rem; }
+.directory-more[open] summary::after { content: "−"; }
+.directory-grid-more { margin-top: 1rem; }
 .directory-page .directory-section h2 {
   font-size: clamp(1.8rem, 3.5vw, 2.65rem);
   margin-bottom: .85rem;

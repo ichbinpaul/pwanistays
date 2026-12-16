@@ -747,7 +747,7 @@ async function renderApp() {
         dataReady = false;
         app.innerHTML = `
             <section class="sign-in">
-                <img src="/logo-header.png" alt="PwaniStays" class="brand">
+                <img src="/images/pwani-stays-logo-horizontal-navy-gold-teal-your-coastal-escape.png" alt="PwaniStays" class="brand">
                 <h1>Booking Manager</h1>
                 <p>Sign in to manage your bookings.</p>
                 <form id="loginForm">
@@ -788,7 +788,7 @@ async function renderApp() {
     app.innerHTML = `
         <div class="workspace">
             <header class="masthead">
-                <img src="/logo-header.png" alt="PwaniStays" class="brand">
+                <img src="/images/pwani-stays-logo-horizontal-navy-gold-teal-your-coastal-escape.png" alt="PwaniStays" class="brand">
                 <button type="button" id="logoutBtn" class="secondary">Sign out</button>
             </header>
             <div class="workspace-intro">

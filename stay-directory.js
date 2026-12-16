@@ -4,6 +4,7 @@
     const filters = document.getElementById('stay-filters');
     if (!filters) return;
 
+    document.body.classList.add('directory-enhanced');
     const sections = [...document.querySelectorAll('.directory-section')];
     const listings = new Map();
     const results = document.getElementById('stay-result-count');
@@ -43,12 +44,29 @@
         const hasFilters = Boolean(area || type || search || amenities.length);
         for (const section of sections) {
             section.hidden = !visibleSections.has(section);
-            const more = section.querySelector('.directory-more');
-            if (more) more.open = hasFilters && visibleSections.has(section);
+            if (hasFilters) {
+                section.dataset.filtered = 'true';
+                section.dataset.expanded = 'true';
+            } else {
+                delete section.dataset.filtered;
+                delete section.dataset.expanded;
+            }
         }
         locations.hidden = Boolean(area || type || search || amenities.length);
         noResults.hidden = count !== 0;
         results.textContent = `${count} ${count === 1 ? 'stay' : 'stays'} found`;
+    }
+
+    for (const button of document.querySelectorAll('.directory-view-all')) {
+        button.addEventListener('click', () => {
+            const section = button.closest('.directory-section');
+            const expanded = section.dataset.expanded !== 'true';
+            section.dataset.expanded = String(expanded);
+            for (const control of section.querySelectorAll('.directory-view-all')) {
+                control.setAttribute('aria-expanded', String(expanded));
+                control.textContent = expanded ? `Show fewer stays in ${section.dataset.location}` : control.dataset.label;
+            }
+        });
     }
 
     filters.addEventListener('input', filterListings);

@@ -151,3 +151,17 @@ body.home-page{--primary:#0d7058;--primary-light:#0d7a5f;--dark:#173f35;--gray:#
     column-gap: 8px;
   }
 }
+
+/* Match the About page footer logo size so the tagline remains legible. */
+.home-page .footer-logo img {
+  width: 210px !important;
+  height: auto !important;
+  max-width: 100%;
+  margin-bottom: 18px !important;
+}
+
+@media (max-width: 760px) {
+  .home-page .footer-logo img {
+    width: 190px !important;
+  }
+}

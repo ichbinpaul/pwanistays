@@ -131,7 +131,14 @@ class RenderingTests(unittest.TestCase):
         self.assertIn("https://wa.me/254738544784?", content("propertyNoScript"))
         self.assertIn('href="/stays"', html)
         original = mod.TemplateElements(self.template).elements["quoteForm"]
-        self.assertEqual(content("quoteForm"), self.template[original["open_end"]:original["close_start"]])
+        rendered_share = mod.TemplateElements(html).elements["propertyShareLink"]
+        rendered_share = html[rendered_share["start"]:rendered_share["end"]]
+        self.assertIn('href="https://wa.me/?text=', rendered_share)
+        original_share = mod.TemplateElements(self.template).elements["propertyShareLink"]
+        original_share = self.template[original_share["start"]:original_share["end"]]
+        # Only the property-specific WhatsApp share control changes during rendering.
+        rendered_form = content("quoteForm").replace(rendered_share, original_share, 1)
+        self.assertEqual(rendered_form, self.template[original["open_end"]:original["close_start"]])
 
     def test_optional_public_metadata_defaults_and_invalid_values(self):
         default = mod.render_property(self.template, property_row())

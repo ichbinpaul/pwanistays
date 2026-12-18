@@ -2,7 +2,7 @@
   "version": 1,
   "status": "source_export_only",
   "meta_connected": false,
-  "generated_at": "2026-12-18T10:29:52+00:00",
+  "generated_at": "2026-12-18T10:35:07+00:00",
   "properties": [
     {
       "id": "067f53e8-cac5-4556-a4ed-775ba8425583",
@@ -3858,6 +3858,7 @@
       "url": "https://pwanistays.com/stays/elegant-3br-villa-watamu/",
       "description": "Elegant 3 Bedroom Fully Furnished Villa – Watamu. Holiday accommodation in Watamu. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/a581a875-c7bf-4a2c-8f78-612ffcc574a0/_pwani_v6_8ca2b3a33d1a457e/11.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/a581a875-c7bf-4a2c-8f78-612ffcc574a0/_pwani_v6_8ca2b3a33d1a457e/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/a581a875-c7bf-4a2c-8f78-612ffcc574a0/_pwani_v6_8ca2b3a33d1a457e/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/a581a875-c7bf-4a2c-8f78-612ffcc574a0/_pwani_v6_8ca2b3a33d1a457e/03.jpeg",
@@ -3868,7 +3869,6 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/a581a875-c7bf-4a2c-8f78-612ffcc574a0/_pwani_v6_8ca2b3a33d1a457e/08.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/a581a875-c7bf-4a2c-8f78-612ffcc574a0/_pwani_v6_8ca2b3a33d1a457e/09.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/a581a875-c7bf-4a2c-8f78-612ffcc574a0/_pwani_v6_8ca2b3a33d1a457e/10.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/a581a875-c7bf-4a2c-8f78-612ffcc574a0/_pwani_v6_8ca2b3a33d1a457e/11.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/a581a875-c7bf-4a2c-8f78-612ffcc574a0/_pwani_v6_8ca2b3a33d1a457e/12.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/a581a875-c7bf-4a2c-8f78-612ffcc574a0/_pwani_v6_8ca2b3a33d1a457e/13.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/a581a875-c7bf-4a2c-8f78-612ffcc574a0/_pwani_v6_8ca2b3a33d1a457e/14.jpeg",

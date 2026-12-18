@@ -303,8 +303,10 @@ def collect(folder, files):
     return list(unique.values())
 
 
-def order_cover(row, photos):
+def order_cover(row, photos, reset_cover=False):
     current = row.get("image_url") or ""
+    if reset_cover or not current:
+        return
     root = f"/storage/v1/object/public/{BUCKET}/{row['id']}/"
     parsed = urlsplit(current)
     if parsed.scheme == "https" and parsed.netloc == urlsplit(PROJECT).netloc and parsed.path.startswith(root):
@@ -314,13 +316,21 @@ def order_cover(row, photos):
             for index, photo in enumerate(photos):
                 if photo.digest == digest:
                     photos.insert(0, photos.pop(index))
-                    break
-        elif status not in (400, 404):
-            raise GalleryError(f"Could not check the current cover (HTTP {status}).")
+                    return
+            raise GalleryError(
+                "The current cover is missing from this folder. It was not replaced. "
+                "Restore that photo or, if you intend to reset the cover to the first "
+                "filename, rerun this listing with --reset-cover."
+            )
+        raise GalleryError(f"Could not read the current cover (HTTP {status}); it was not replaced.")
+    raise GalleryError(
+        "The current cover URL is outside this listing's active photo gallery. "
+        "It was not replaced. Review the listing or use --reset-cover intentionally."
+    )
 
 
-def publish(row, folder, files, photos, headers):
-    order_cover(row, photos)
+def publish(row, folder, files, photos, headers, reset_cover=False):
+    order_cover(row, photos, reset_cover=reset_cover)
     identity = row["id"]
     contents = "full-gallery-1:" + "".join(photo.digest for photo in photos)
     checksum = hashlib.sha256(contents.encode("ascii")).hexdigest()[:16]
@@ -351,7 +361,7 @@ def publish(row, folder, files, photos, headers):
     return cover
 
 
-def run_scan(root, selected, headers, apply, last_seen, completed, watch, report):
+def run_scan(root, selected, headers, apply, last_seen, completed, watch, report, reset_cover=False):
     rows = list_properties(headers)
     folders, problems = mapped_folders(root, rows)
     matched = set()
@@ -380,7 +390,7 @@ def run_scan(root, selected, headers, apply, last_seen, completed, watch, report
             print(f"{row['title']} [{registered}]: {len(photos)} unique photos"
                   f" ({len(files) - len(photos)} identical copies)", flush=True)
             if apply:
-                cover = publish(row, folder, files, photos, headers)
+                cover = publish(row, folder, files, photos, headers, reset_cover=reset_cover)
                 changes += int(cover != row.get("image_url"))
             completed[identity] = fingerprint
             checked += 1
@@ -405,6 +415,8 @@ def main():
                         help="Limit a run to this registered folder. Repeat to choose multiple folders.")
     parser.add_argument("--apply", action="store_true", help="Upload and activate complete gallery revisions.")
     parser.add_argument("--watch", action="store_true", help="Scan for changed folders until Ctrl+C.")
+    parser.add_argument("--reset-cover", action="store_true",
+                        help="Intentionally choose the first filename as cover for selected folders.")
     parser.add_argument("--interval", type=int, default=60, help="Seconds between watch scans (default 60).")
     args = parser.parse_args()
     if args.interval < 10:
@@ -420,7 +432,8 @@ def main():
             print(f"Watching {root} every {args.interval} seconds. Press Ctrl+C to stop.", flush=True)
         while True:
             try:
-                changes, failures = run_scan(root, selected, headers, args.apply, last_seen, completed, args.watch, report)
+                changes, failures = run_scan(root, selected, headers, args.apply, last_seen, completed,
+                                             args.watch, report, reset_cover=args.reset_cover)
                 if changes:
                     refresh_website()
                 if not args.watch:

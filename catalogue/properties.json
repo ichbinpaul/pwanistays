@@ -2,7 +2,7 @@
   "version": 1,
   "status": "source_export_only",
   "meta_connected": false,
-  "generated_at": "2026-12-18T09:31:01+00:00",
+  "generated_at": "2026-12-18T10:29:52+00:00",
   "properties": [
     {
       "id": "067f53e8-cac5-4556-a4ed-775ba8425583",
@@ -37,11 +37,11 @@
       "url": "https://pwanistays.com/stays/luxurious-3br-kikambala/",
       "description": "Luxurious 3 Bedroom Beachfront Apartment – Kikambala, Mombasa. Holiday accommodation in Kikambala. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/067f53e8-cac5-4556-a4ed-775ba8425583/_pwani_v6_db26a1d207864cc5/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/067f53e8-cac5-4556-a4ed-775ba8425583/_pwani_v6_db26a1d207864cc5/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/067f53e8-cac5-4556-a4ed-775ba8425583/_pwani_v6_db26a1d207864cc5/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/067f53e8-cac5-4556-a4ed-775ba8425583/_pwani_v6_db26a1d207864cc5/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/067f53e8-cac5-4556-a4ed-775ba8425583/_pwani_v6_db26a1d207864cc5/04.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/067f53e8-cac5-4556-a4ed-775ba8425583/_pwani_v6_db26a1d207864cc5/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/067f53e8-cac5-4556-a4ed-775ba8425583/_pwani_v6_db26a1d207864cc5/06.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/067f53e8-cac5-4556-a4ed-775ba8425583/_pwani_v6_db26a1d207864cc5/07.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/067f53e8-cac5-4556-a4ed-775ba8425583/_pwani_v6_db26a1d207864cc5/08.jpeg",
@@ -884,12 +884,12 @@
       "url": "https://pwanistays.com/stays/comfortable-1br-bamburi/",
       "description": "Comfortable 1 Bedroom Apartment – Bamburi. Holiday accommodation in Bamburi. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/23fed633-7ef4-4e24-847c-59e178eec1b4/_pwani_v6_5333c20afd3d48d2/02.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/23fed633-7ef4-4e24-847c-59e178eec1b4/_pwani_v6_5333c20afd3d48d2/06.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/23fed633-7ef4-4e24-847c-59e178eec1b4/_pwani_v6_5333c20afd3d48d2/01.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/23fed633-7ef4-4e24-847c-59e178eec1b4/_pwani_v6_5333c20afd3d48d2/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/23fed633-7ef4-4e24-847c-59e178eec1b4/_pwani_v6_5333c20afd3d48d2/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/23fed633-7ef4-4e24-847c-59e178eec1b4/_pwani_v6_5333c20afd3d48d2/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/23fed633-7ef4-4e24-847c-59e178eec1b4/_pwani_v6_5333c20afd3d48d2/05.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/23fed633-7ef4-4e24-847c-59e178eec1b4/_pwani_v6_5333c20afd3d48d2/06.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/23fed633-7ef4-4e24-847c-59e178eec1b4/_pwani_v6_5333c20afd3d48d2/07.jpeg"
       ],
       "slug": "comfortable-1br-bamburi"
@@ -927,6 +927,7 @@
       "url": "https://pwanistays.com/stays/luxury-2br-beachfront-kikambala/",
       "description": "Luxury 2 Bedroom Beachfront Apartment – Kikambala, Mombasa. Holiday accommodation in Kikambala. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/2a0efb61-1b0e-489c-82ba-379943dbb9b1/_pwani_v6_b83d72fddc324a77/22.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/2a0efb61-1b0e-489c-82ba-379943dbb9b1/_pwani_v6_b83d72fddc324a77/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/2a0efb61-1b0e-489c-82ba-379943dbb9b1/_pwani_v6_b83d72fddc324a77/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/2a0efb61-1b0e-489c-82ba-379943dbb9b1/_pwani_v6_b83d72fddc324a77/03.jpeg",
@@ -948,7 +949,6 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/2a0efb61-1b0e-489c-82ba-379943dbb9b1/_pwani_v6_b83d72fddc324a77/19.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/2a0efb61-1b0e-489c-82ba-379943dbb9b1/_pwani_v6_b83d72fddc324a77/20.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/2a0efb61-1b0e-489c-82ba-379943dbb9b1/_pwani_v6_b83d72fddc324a77/21.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/2a0efb61-1b0e-489c-82ba-379943dbb9b1/_pwani_v6_b83d72fddc324a77/22.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/2a0efb61-1b0e-489c-82ba-379943dbb9b1/_pwani_v6_b83d72fddc324a77/23.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/2a0efb61-1b0e-489c-82ba-379943dbb9b1/_pwani_v6_b83d72fddc324a77/24.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/2a0efb61-1b0e-489c-82ba-379943dbb9b1/_pwani_v6_b83d72fddc324a77/25.jpeg",
@@ -1991,13 +1991,13 @@
       "url": "https://pwanistays.com/stays/exquisite-2br-kikambala/",
       "description": "Exquisite 2 Bedroom Beachfront Apartment – Sultan Palace, Kikambala. Holiday accommodation in Kikambala. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/572b8b9f-96d5-4d90-bdae-f259426f9d67/_pwani_v6_7a87d32ac2114a94/08.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/572b8b9f-96d5-4d90-bdae-f259426f9d67/_pwani_v6_7a87d32ac2114a94/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/572b8b9f-96d5-4d90-bdae-f259426f9d67/_pwani_v6_7a87d32ac2114a94/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/572b8b9f-96d5-4d90-bdae-f259426f9d67/_pwani_v6_7a87d32ac2114a94/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/572b8b9f-96d5-4d90-bdae-f259426f9d67/_pwani_v6_7a87d32ac2114a94/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/572b8b9f-96d5-4d90-bdae-f259426f9d67/_pwani_v6_7a87d32ac2114a94/06.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/572b8b9f-96d5-4d90-bdae-f259426f9d67/_pwani_v6_7a87d32ac2114a94/07.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/572b8b9f-96d5-4d90-bdae-f259426f9d67/_pwani_v6_7a87d32ac2114a94/08.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/572b8b9f-96d5-4d90-bdae-f259426f9d67/_pwani_v6_7a87d32ac2114a94/09.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/572b8b9f-96d5-4d90-bdae-f259426f9d67/_pwani_v6_7a87d32ac2114a94/10.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/572b8b9f-96d5-4d90-bdae-f259426f9d67/_pwani_v6_7a87d32ac2114a94/11.jpeg",

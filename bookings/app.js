@@ -18,12 +18,13 @@ let websiteListings = { state: 'loading' };
 let openListingField;
 let originalForm;
 let activeTab = 'bookings';
-const statusOptions = ['Complete', 'In Progress', 'Pending'];
+const statusOptions = ['Complete', 'In Progress', 'Pending', 'Cancelled'];
 const fieldOptions = ['location', 'unit_type', 'source', 'sub_source', 'unit_name', 'host'];
 
 const fields = [
     'id', 'guest_name', 'gender', 'phone', 'unit_name', 'location', 'unit_type', 'check_in',
     'check_out', 'nights', 'guest_paid', 'host_cost', 'charges', 'profit', 'status',
+    'cancelled_at', 'cancellation_reason', 'refund_status', 'refund_amount', 'refund_date',
     'source', 'sub_source', 'month', 'host', 'notes',
 ];
 const moneyFields = ['guest_paid', 'host_cost', 'charges'];
@@ -99,7 +100,7 @@ async function loadBookings() {
 function renderBookingsTable() {
     const container = document.getElementById('bookingsContainer');
     if (!dataReady) { container.replaceChildren(); return; }
-    const statusOrder = new Map([['Pending', 0], ['In Progress', 1], ['Complete', 2]]);
+    const statusOrder = new Map([['Pending', 0], ['In Progress', 1], ['Complete', 2], ['Cancelled', 3]]);
     const currentDay = today();
     const filtered = bookings.filter(booking =>
         (!filteredStatus || (filteredStatus === 'needs-review'
@@ -149,7 +150,7 @@ function renderBookingsTable() {
         <table class="bookings-table"><thead><tr>
             <th scope="col"><input type="checkbox" id="selectAllCheckbox" aria-label="Select bookings on this page"></th>
             <th scope="col">Guest and booking</th><th scope="col">Unit</th><th scope="col">Stay dates</th>
-            <th scope="col">Status</th><th scope="col">Guest paid</th><th scope="col">Contribution</th><th scope="col">Actions</th>
+            <th scope="col">Status / refund</th><th scope="col">Guest paid</th><th scope="col">Contribution</th><th scope="col">Actions</th>
         </tr></thead><tbody>${visible.map(booking => {
             const id = escapeHtml(booking.id);
             const status = escapeHtml(booking.status || 'Unspecified');
@@ -162,7 +163,7 @@ function renderBookingsTable() {
                 <td>${escapeHtml(unitName(booking.unit_name, booking.location) || 'N/A')}<small>${escapeHtml(bookingLocation(booking.unit_name, booking.location))}</small>
                     <small class="mobile-dates">${dates.join(' → ')}</small></td>
                 <td>${dates.join(' → ') || '—'}<small>${nights ? `${number(nights)} nights` : ''}</small></td>
-                <td><span class="badge badge-${statusOrder.get(booking.status) ?? 3}">${status}</span></td>
+                <td><span class="badge badge-${statusOrder.get(booking.status) ?? 4}">${status}</span>${booking.status === 'Cancelled' ? `<small>${escapeHtml(booking.refund_status || 'Refund not recorded')}${booking.refund_amount ? ` · ${money(booking.refund_amount)}` : ''}</small>` : ''}</td>
                 <td>${money(paid)}</td>
                 <td>${money(contribution)}</td>
                 <td><button class="secondary editBtn" type="button" data-id="${id}" aria-label="Edit booking ${id}">Edit</button></td>
@@ -249,7 +250,7 @@ function openModal(booking = null) {
     const form = document.getElementById('bookingForm');
     for (const field of ['status', 'gender']) {
         const select = form.elements[field];
-        while (select.options.length > (field === 'status' ? 3 : 4)) select.remove(select.options.length - 1);
+        while (select.options.length > (field === 'status' ? statusOptions.length : 4)) select.remove(select.options.length - 1);
     }
     form.reset();
     form.dataset.id = booking?.id ?? '';
@@ -578,7 +579,7 @@ const bookingDialog = `
                         ${suggest('unit_type', 'Unit type')}
                         ${input('check_in', 'Check-in', 'type="date"')}
                         ${input('check_out', 'Check-out', 'type="date"')}
-                        ${choice('status', 'Status', '<option>Pending</option><option>In Progress</option><option>Complete</option>')}
+                        ${choice('status', 'Status', '<option>Pending</option><option>In Progress</option><option>Complete</option><option>Cancelled</option>')}
                     </div>
                     <p class="field-help">Use N/A when the unit name is unavailable.</p>
                     <p id="unitLocationNotice" class="field-help"></p>
@@ -590,6 +591,17 @@ const bookingDialog = `
                         <p id="listingSearchStatus" class="field-help" role="status"></p>
                         <a id="openWebsiteListing" target="_blank" rel="noopener" hidden>Open listing photos and details</a>
                     </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Cancellation and refund</legend>
+                    <div class="form-grid">
+                        ${input('cancelled_at', 'Cancelled on', 'type="date"')}
+                        ${choice('refund_status', 'Refund status', '<option value="">Not recorded</option><option>Not due</option><option>Pending</option><option>Partial</option><option>Issued</option><option>No refund</option>')}
+                        ${input('cancellation_reason', 'Cancellation reason', 'autocomplete="off"')}
+                        ${cost('refund_amount', 'Refund amount (KES)')}
+                        ${input('refund_date', 'Refund issued on', 'type="date"')}
+                    </div>
+                    <p class="field-help">Record a refund only after confirming it; enter the amount and date when issued.</p>
                 </fieldset>
                 <fieldset>
                     <legend>Booking amounts (KES)</legend>
@@ -810,7 +822,7 @@ async function renderApp() {
                 </div>
                 <div class="filter-bar">
                     ${input('searchInput', 'Search bookings', 'type="search" placeholder="Guest, phone, unit or booking ID"')}
-                    ${choice('statusFilter', 'Status or review', '<option value="">All statuses</option><option>Pending</option><option>In Progress</option><option>Complete</option><option value="needs-review">Completed · missing data</option>')}
+                    ${choice('statusFilter', 'Status or review', '<option value="">All statuses</option><option>Pending</option><option>In Progress</option><option>Complete</option><option>Cancelled</option><option value="needs-review">Completed · missing data</option>')}
                 </div>
                 <p id="bookingsStatus" role="status"></p>
                 <div id="bookingsContainer"></div>

@@ -70,10 +70,13 @@ including subfolders, and skips identical copies and hidden entries. It supports
 JPEG, PNG, WebP, AVIF and GIF up to 50 MiB per file, subject to the Supabase
 bucket's upload settings. Convert other image formats before syncing. Check the
 preview for missing, empty or overlapping folders. The script leaves those
-galleries live and reports the issue. Use the original cover again if its bytes
-are still present, otherwise the first filename in natural order becomes the
-cover. Each new revision becomes active after all files are verified against
-Supabase, and past revisions remain in storage.
+galleries live and reports the issue. The uploader keeps the current cover when
+its bytes are still present in the folder. If the selected cover is missing, it
+leaves the live gallery untouched and reports the problem instead of silently
+choosing another cover. To intentionally reset a cover to the first filename in
+natural order, use `--reset-cover` with the specific `--folder` selection. Each
+new revision becomes active after all files are verified against Supabase, and
+past revisions remain in storage.
 
 Visitors who reload a property page see the new gallery after activation.
 The website-owned cover and sharing metadata refresh on the existing GitHub

@@ -2,7 +2,7 @@
   "version": 1,
   "status": "source_export_only",
   "meta_connected": false,
-  "generated_at": "2026-12-19T06:14:39+00:00",
+  "generated_at": "2026-12-19T08:33:05+00:00",
   "properties": [
     {
       "id": "067f53e8-cac5-4556-a4ed-775ba8425583",
@@ -255,6 +255,7 @@
       "url": "https://pwanistays.com/stays/spacious-pavilion-3br-nyali/",
       "description": "This three-bedroom apartment at Pavilion Suites in Nyali lists both a fully equipped kitchen and an on-site restaurant. A supermarket within the residence adds another option for organising meals, which may help a group planning a stay with different daily schedules.\n\nAir conditioning throughout, ceiling fans, Wi-Fi, a Smart TV and hot showers are listed. The residence also has a swimming pool and secure parking. Review the photographs for the room layout, then ask us to confirm the actual bed arrangement rather than assuming a maximum occupancy from the bedroom count.\n\nFor a longer visit, request the housekeeping schedule and any additional charges in your written quotation. If beach access or nearby shops are important, ask for the precise location and route before booking; walking conditions and timings can vary.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1487ffbf-71ae-4b36-ae3f-5d91bd9acd8e/_pwani_v6_c451e49fe23748d5/10.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1487ffbf-71ae-4b36-ae3f-5d91bd9acd8e/_pwani_v6_c451e49fe23748d5/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1487ffbf-71ae-4b36-ae3f-5d91bd9acd8e/_pwani_v6_c451e49fe23748d5/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1487ffbf-71ae-4b36-ae3f-5d91bd9acd8e/_pwani_v6_c451e49fe23748d5/03.jpeg",
@@ -264,7 +265,6 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1487ffbf-71ae-4b36-ae3f-5d91bd9acd8e/_pwani_v6_c451e49fe23748d5/07.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1487ffbf-71ae-4b36-ae3f-5d91bd9acd8e/_pwani_v6_c451e49fe23748d5/08.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1487ffbf-71ae-4b36-ae3f-5d91bd9acd8e/_pwani_v6_c451e49fe23748d5/09.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1487ffbf-71ae-4b36-ae3f-5d91bd9acd8e/_pwani_v6_c451e49fe23748d5/10.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1487ffbf-71ae-4b36-ae3f-5d91bd9acd8e/_pwani_v6_c451e49fe23748d5/11.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1487ffbf-71ae-4b36-ae3f-5d91bd9acd8e/_pwani_v6_c451e49fe23748d5/12.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1487ffbf-71ae-4b36-ae3f-5d91bd9acd8e/_pwani_v6_c451e49fe23748d5/13.jpeg",
@@ -301,6 +301,7 @@
       "url": "https://pwanistays.com/stays/cozy-1br-shanzu/",
       "description": "This one-bedroom Shanzu apartment lists an ensuite bedroom, an equipped kitchenette, air conditioning and ceiling fans. Fresh drinking water is provided according to the listing, alongside a hot shower, Wi-Fi and a Smart TV with Netflix.\n\nThe host describes the apartment as suitable for two guests and lists secure parking. Before a stay involving remote work, confirm a workspace and the current internet connection. If streaming access matters, ask whether a guest login is needed.\n\nThe listing mentions Serena Beach nearby. Request the location pin and beach access route rather than relying on a fixed walking time. Send your dates so we can confirm availability, total charges and check-in arrangements.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/15525bad-87ad-4fe7-9691-a71690480c6d/_pwani_v6_2a8537c188c04ed0/08.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/15525bad-87ad-4fe7-9691-a71690480c6d/_pwani_v6_2a8537c188c04ed0/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/15525bad-87ad-4fe7-9691-a71690480c6d/_pwani_v6_2a8537c188c04ed0/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/15525bad-87ad-4fe7-9691-a71690480c6d/_pwani_v6_2a8537c188c04ed0/03.jpeg",
@@ -308,7 +309,6 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/15525bad-87ad-4fe7-9691-a71690480c6d/_pwani_v6_2a8537c188c04ed0/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/15525bad-87ad-4fe7-9691-a71690480c6d/_pwani_v6_2a8537c188c04ed0/06.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/15525bad-87ad-4fe7-9691-a71690480c6d/_pwani_v6_2a8537c188c04ed0/07.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/15525bad-87ad-4fe7-9691-a71690480c6d/_pwani_v6_2a8537c188c04ed0/08.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/15525bad-87ad-4fe7-9691-a71690480c6d/_pwani_v6_2a8537c188c04ed0/09.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/15525bad-87ad-4fe7-9691-a71690480c6d/_pwani_v6_2a8537c188c04ed0/10.jpeg"
       ],
@@ -339,8 +339,8 @@
       "url": "https://pwanistays.com/stays/charming-1br-bamburi-156578/",
       "description": "Charming 1 Bedroom Apartment – Bamburi, Mombasa. Holiday accommodation in Bamburi. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/156578dc-8510-4209-9106-a23dcc518d1f/_pwani_v6_24a3ac8324a54d8e/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/156578dc-8510-4209-9106-a23dcc518d1f/_pwani_v6_24a3ac8324a54d8e/02.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/156578dc-8510-4209-9106-a23dcc518d1f/_pwani_v6_24a3ac8324a54d8e/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/156578dc-8510-4209-9106-a23dcc518d1f/_pwani_v6_24a3ac8324a54d8e/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/156578dc-8510-4209-9106-a23dcc518d1f/_pwani_v6_24a3ac8324a54d8e/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/156578dc-8510-4209-9106-a23dcc518d1f/_pwani_v6_24a3ac8324a54d8e/05.jpeg",
@@ -380,6 +380,7 @@
       "url": "https://pwanistays.com/stays/charming-studio-bofa-road-kilifi/",
       "description": "Charming Studio Apartment – Bofa Road, Kilifi. Holiday accommodation in Kilifi. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/_pwani_v6_e09a442a95e74d19/10.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/_pwani_v6_e09a442a95e74d19/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/_pwani_v6_e09a442a95e74d19/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/_pwani_v6_e09a442a95e74d19/03.jpeg",
@@ -389,7 +390,6 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/_pwani_v6_e09a442a95e74d19/07.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/_pwani_v6_e09a442a95e74d19/08.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/_pwani_v6_e09a442a95e74d19/09.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/_pwani_v6_e09a442a95e74d19/10.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/_pwani_v6_e09a442a95e74d19/11.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/_pwani_v6_e09a442a95e74d19/12.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/168d3289-7fdf-4b87-8797-428862d0dcb9/_pwani_v6_e09a442a95e74d19/13.jpeg",
@@ -454,8 +454,8 @@
       "url": "https://pwanistays.com/stays/comfortable-2br-stay-diani/",
       "description": "This two-bedroom stay in Diani brings together a living area, fully equipped kitchen and washing machine. Those listed facilities make it worth comparing for a trip where you expect to prepare meals or handle laundry between outings, rather than using the apartment only for sleeping.\n\nA swimming pool, Wi-Fi, Smart TV and secure parking are also listed. The host describes the beach as a walk away; ask for the location pin and current access route if that is central to your plans. This page does not establish a guaranteed walking time.\n\nTell us your dates, guest count and any children’s ages. We will check availability, the sleeping arrangement and current charges. For a longer stay, also ask about laundry use and housekeeping frequency.",
       "images": [
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/17c9b604-09ea-487e-8961-dcab0982151e/_pwani_v6_960bf30e83b64be5/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/17c9b604-09ea-487e-8961-dcab0982151e/_pwani_v6_960bf30e83b64be5/02.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/17c9b604-09ea-487e-8961-dcab0982151e/_pwani_v6_960bf30e83b64be5/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/17c9b604-09ea-487e-8961-dcab0982151e/_pwani_v6_960bf30e83b64be5/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/17c9b604-09ea-487e-8961-dcab0982151e/_pwani_v6_960bf30e83b64be5/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/17c9b604-09ea-487e-8961-dcab0982151e/_pwani_v6_960bf30e83b64be5/05.jpeg",
@@ -503,9 +503,9 @@
       "url": "https://pwanistays.com/stays/luxury-beachfront-1br-nyali/",
       "description": "Luxury 1 Bedroom Beachfront Escape – Baobab Waves, Nyali. Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1863f60b-9d1b-40d6-af7a-3a3f9a665d48/_pwani_v6_8576b89df6cc4bb4/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1863f60b-9d1b-40d6-af7a-3a3f9a665d48/_pwani_v6_8576b89df6cc4bb4/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1863f60b-9d1b-40d6-af7a-3a3f9a665d48/_pwani_v6_8576b89df6cc4bb4/02.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1863f60b-9d1b-40d6-af7a-3a3f9a665d48/_pwani_v6_8576b89df6cc4bb4/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1863f60b-9d1b-40d6-af7a-3a3f9a665d48/_pwani_v6_8576b89df6cc4bb4/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1863f60b-9d1b-40d6-af7a-3a3f9a665d48/_pwani_v6_8576b89df6cc4bb4/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1863f60b-9d1b-40d6-af7a-3a3f9a665d48/_pwani_v6_8576b89df6cc4bb4/06.jpeg",
@@ -644,9 +644,9 @@
       "url": "https://pwanistays.com/stays/modern-coastal-studio-bamburi/",
       "description": "Modern Coastal Studio Escape – Bamburi, Mombasa. Holiday accommodation in Bamburi. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1cb21d28-4685-4414-a2b5-3dd5ae0c65fe/_pwani_v6_0d178b862bb344ff/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1cb21d28-4685-4414-a2b5-3dd5ae0c65fe/_pwani_v6_0d178b862bb344ff/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1cb21d28-4685-4414-a2b5-3dd5ae0c65fe/_pwani_v6_0d178b862bb344ff/02.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1cb21d28-4685-4414-a2b5-3dd5ae0c65fe/_pwani_v6_0d178b862bb344ff/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1cb21d28-4685-4414-a2b5-3dd5ae0c65fe/_pwani_v6_0d178b862bb344ff/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1cb21d28-4685-4414-a2b5-3dd5ae0c65fe/_pwani_v6_0d178b862bb344ff/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1cb21d28-4685-4414-a2b5-3dd5ae0c65fe/_pwani_v6_0d178b862bb344ff/06.jpeg",
@@ -717,11 +717,11 @@
       "url": "https://pwanistays.com/stays/modern-studio-3rd-avenue-nyali/",
       "description": "Modern Studio Apartment – Nyali (3rd Avenue). Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1f409d43-7529-49c7-a3ca-3b207c0c4807/_pwani_v6_69ce524db3154036/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1f409d43-7529-49c7-a3ca-3b207c0c4807/_pwani_v6_69ce524db3154036/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1f409d43-7529-49c7-a3ca-3b207c0c4807/_pwani_v6_69ce524db3154036/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1f409d43-7529-49c7-a3ca-3b207c0c4807/_pwani_v6_69ce524db3154036/03.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1f409d43-7529-49c7-a3ca-3b207c0c4807/_pwani_v6_69ce524db3154036/04.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1f409d43-7529-49c7-a3ca-3b207c0c4807/_pwani_v6_69ce524db3154036/05.jpeg"
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/1f409d43-7529-49c7-a3ca-3b207c0c4807/_pwani_v6_69ce524db3154036/04.jpeg"
       ],
       "slug": "modern-studio-3rd-avenue-nyali"
     },
@@ -884,8 +884,8 @@
       "url": "https://pwanistays.com/stays/comfortable-1br-bamburi/",
       "description": "Comfortable 1 Bedroom Apartment – Bamburi. Holiday accommodation in Bamburi. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/23fed633-7ef4-4e24-847c-59e178eec1b4/_pwani_v6_cb1eac5d925e44b9/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/23fed633-7ef4-4e24-847c-59e178eec1b4/_pwani_v6_cb1eac5d925e44b9/02.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/23fed633-7ef4-4e24-847c-59e178eec1b4/_pwani_v6_cb1eac5d925e44b9/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/23fed633-7ef4-4e24-847c-59e178eec1b4/_pwani_v6_cb1eac5d925e44b9/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/23fed633-7ef4-4e24-847c-59e178eec1b4/_pwani_v6_cb1eac5d925e44b9/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/23fed633-7ef4-4e24-847c-59e178eec1b4/_pwani_v6_cb1eac5d925e44b9/05.jpeg",
@@ -1138,10 +1138,10 @@
       "url": "https://pwanistays.com/stays/cozy-studio-shanzu/",
       "description": "Cozy Studio Apartment – Shanzu, Mombasa. Holiday accommodation in Shanzu. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/31468393-a2e1-4b95-af53-fad215516419/_pwani_v6_b1b451e259264b8b/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/31468393-a2e1-4b95-af53-fad215516419/_pwani_v6_b1b451e259264b8b/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/31468393-a2e1-4b95-af53-fad215516419/_pwani_v6_b1b451e259264b8b/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/31468393-a2e1-4b95-af53-fad215516419/_pwani_v6_b1b451e259264b8b/03.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/31468393-a2e1-4b95-af53-fad215516419/_pwani_v6_b1b451e259264b8b/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/31468393-a2e1-4b95-af53-fad215516419/_pwani_v6_b1b451e259264b8b/05.jpeg"
       ],
       "slug": "cozy-studio-shanzu"
@@ -1172,6 +1172,7 @@
       "url": "https://pwanistays.com/stays/exclusive-penthouse-1br-shanzu/",
       "description": "This one-bedroom penthouse suite in Shanzu is listed with panoramic sea views and a private balcony with ocean views. Its rooftop swimming pool offers another feature to compare with the area’s standard apartment listings. The host also lists an equipped kitchen, air conditioning and a hot shower.\n\nA Smart TV, Wi-Fi, secure parking and CCTV are listed. Because this is described as a penthouse, confirm the floor, lift provision and any stairs between parking, the apartment and shared facilities. The listing does not establish step-free access.\n\nFor a trip centred on the view, ask us to confirm which rooms face the ocean and review the property photographs. Send your dates for availability and a written quotation covering accommodation and any additional charges.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/331679ff-a1cd-4872-b2ae-3910944ea373/_pwani_v6_58c668440ff34bc6/10.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/331679ff-a1cd-4872-b2ae-3910944ea373/_pwani_v6_58c668440ff34bc6/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/331679ff-a1cd-4872-b2ae-3910944ea373/_pwani_v6_58c668440ff34bc6/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/331679ff-a1cd-4872-b2ae-3910944ea373/_pwani_v6_58c668440ff34bc6/03.jpeg",
@@ -1180,8 +1181,7 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/331679ff-a1cd-4872-b2ae-3910944ea373/_pwani_v6_58c668440ff34bc6/06.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/331679ff-a1cd-4872-b2ae-3910944ea373/_pwani_v6_58c668440ff34bc6/07.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/331679ff-a1cd-4872-b2ae-3910944ea373/_pwani_v6_58c668440ff34bc6/08.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/331679ff-a1cd-4872-b2ae-3910944ea373/_pwani_v6_58c668440ff34bc6/09.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/331679ff-a1cd-4872-b2ae-3910944ea373/_pwani_v6_58c668440ff34bc6/10.jpeg"
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/331679ff-a1cd-4872-b2ae-3910944ea373/_pwani_v6_58c668440ff34bc6/09.jpeg"
       ],
       "seo_summary": "A one-bedroom Shanzu penthouse listing panoramic sea views, a private balcony, rooftop pool, AC and a kitchen. Check access details and rates.",
       "slug": "exclusive-penthouse-1br-shanzu"
@@ -1340,6 +1340,7 @@
       "url": "https://pwanistays.com/stays/elegant-1br-shanzu/",
       "description": "Elegant 1 Bedroom Apartment – Shanzu, Mombasa. Holiday accommodation in Shanzu. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/367fb74e-a916-40da-8041-e0fd12a0fed9/_pwani_v6_bdc1e03b5a3143b1/10.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/367fb74e-a916-40da-8041-e0fd12a0fed9/_pwani_v6_bdc1e03b5a3143b1/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/367fb74e-a916-40da-8041-e0fd12a0fed9/_pwani_v6_bdc1e03b5a3143b1/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/367fb74e-a916-40da-8041-e0fd12a0fed9/_pwani_v6_bdc1e03b5a3143b1/03.jpeg",
@@ -1348,8 +1349,7 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/367fb74e-a916-40da-8041-e0fd12a0fed9/_pwani_v6_bdc1e03b5a3143b1/06.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/367fb74e-a916-40da-8041-e0fd12a0fed9/_pwani_v6_bdc1e03b5a3143b1/07.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/367fb74e-a916-40da-8041-e0fd12a0fed9/_pwani_v6_bdc1e03b5a3143b1/08.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/367fb74e-a916-40da-8041-e0fd12a0fed9/_pwani_v6_bdc1e03b5a3143b1/09.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/367fb74e-a916-40da-8041-e0fd12a0fed9/_pwani_v6_bdc1e03b5a3143b1/10.jpeg"
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/367fb74e-a916-40da-8041-e0fd12a0fed9/_pwani_v6_bdc1e03b5a3143b1/09.jpeg"
       ],
       "slug": "elegant-1br-shanzu"
     },
@@ -1418,6 +1418,7 @@
       "url": "https://pwanistays.com/stays/beachfront-escape-4br-malindi/",
       "description": "4 Bedroom Beachfront Escape – Silversand Beach, Malindi. Holiday accommodation in Malindi. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/38849db1-36ff-4b1f-9acf-686410e7a14f/_pwani_v6_4f964e7029c74673/18.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/38849db1-36ff-4b1f-9acf-686410e7a14f/_pwani_v6_4f964e7029c74673/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/38849db1-36ff-4b1f-9acf-686410e7a14f/_pwani_v6_4f964e7029c74673/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/38849db1-36ff-4b1f-9acf-686410e7a14f/_pwani_v6_4f964e7029c74673/03.jpeg",
@@ -1435,7 +1436,6 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/38849db1-36ff-4b1f-9acf-686410e7a14f/_pwani_v6_4f964e7029c74673/15.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/38849db1-36ff-4b1f-9acf-686410e7a14f/_pwani_v6_4f964e7029c74673/16.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/38849db1-36ff-4b1f-9acf-686410e7a14f/_pwani_v6_4f964e7029c74673/17.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/38849db1-36ff-4b1f-9acf-686410e7a14f/_pwani_v6_4f964e7029c74673/18.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/38849db1-36ff-4b1f-9acf-686410e7a14f/_pwani_v6_4f964e7029c74673/19.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/38849db1-36ff-4b1f-9acf-686410e7a14f/_pwani_v6_4f964e7029c74673/20.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/38849db1-36ff-4b1f-9acf-686410e7a14f/_pwani_v6_4f964e7029c74673/21.jpeg",
@@ -1465,10 +1465,10 @@
       "url": "https://pwanistays.com/stays/sleek-studio-bamburi/",
       "description": "Sleek Studio Apartment – Bamburi. Holiday accommodation in Bamburi. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/3c2e04e4-486c-4efc-a984-37b98c3bffdd/_pwani_v6_5734173d01294a95/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/3c2e04e4-486c-4efc-a984-37b98c3bffdd/_pwani_v6_5734173d01294a95/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/3c2e04e4-486c-4efc-a984-37b98c3bffdd/_pwani_v6_5734173d01294a95/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/3c2e04e4-486c-4efc-a984-37b98c3bffdd/_pwani_v6_5734173d01294a95/03.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/3c2e04e4-486c-4efc-a984-37b98c3bffdd/_pwani_v6_5734173d01294a95/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/3c2e04e4-486c-4efc-a984-37b98c3bffdd/_pwani_v6_5734173d01294a95/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/3c2e04e4-486c-4efc-a984-37b98c3bffdd/_pwani_v6_5734173d01294a95/06.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/3c2e04e4-486c-4efc-a984-37b98c3bffdd/_pwani_v6_5734173d01294a95/07.jpeg",
@@ -1573,6 +1573,7 @@
       "url": "https://pwanistays.com/stays/stylish-1br-seaview-shanzu/",
       "description": "Stylish 1 Bedroom Seaview Apartment – Shanzu, Mombasa. Holiday accommodation in Shanzu. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/400c4393-7d02-4221-9358-29385986e5e8/_pwani_v6_32bd153849564709/10.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/400c4393-7d02-4221-9358-29385986e5e8/_pwani_v6_32bd153849564709/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/400c4393-7d02-4221-9358-29385986e5e8/_pwani_v6_32bd153849564709/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/400c4393-7d02-4221-9358-29385986e5e8/_pwani_v6_32bd153849564709/03.jpeg",
@@ -1582,7 +1583,6 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/400c4393-7d02-4221-9358-29385986e5e8/_pwani_v6_32bd153849564709/07.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/400c4393-7d02-4221-9358-29385986e5e8/_pwani_v6_32bd153849564709/08.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/400c4393-7d02-4221-9358-29385986e5e8/_pwani_v6_32bd153849564709/09.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/400c4393-7d02-4221-9358-29385986e5e8/_pwani_v6_32bd153849564709/10.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/400c4393-7d02-4221-9358-29385986e5e8/_pwani_v6_32bd153849564709/11.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/400c4393-7d02-4221-9358-29385986e5e8/_pwani_v6_32bd153849564709/12.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/400c4393-7d02-4221-9358-29385986e5e8/_pwani_v6_32bd153849564709/13.jpeg",
@@ -1859,12 +1859,12 @@
       "url": "https://pwanistays.com/stays/cozy-affordable-studio-bamburi/",
       "description": "Cozy & Affordable Studio Retreat – Bamburi, Mombasa. Holiday accommodation in Bamburi. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/4daa0199-13fe-4843-92a3-55000ed88973/_pwani_v6_8a2dd97f1e2844d3/06.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/4daa0199-13fe-4843-92a3-55000ed88973/_pwani_v6_8a2dd97f1e2844d3/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/4daa0199-13fe-4843-92a3-55000ed88973/_pwani_v6_8a2dd97f1e2844d3/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/4daa0199-13fe-4843-92a3-55000ed88973/_pwani_v6_8a2dd97f1e2844d3/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/4daa0199-13fe-4843-92a3-55000ed88973/_pwani_v6_8a2dd97f1e2844d3/04.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/4daa0199-13fe-4843-92a3-55000ed88973/_pwani_v6_8a2dd97f1e2844d3/05.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/4daa0199-13fe-4843-92a3-55000ed88973/_pwani_v6_8a2dd97f1e2844d3/06.jpeg"
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/4daa0199-13fe-4843-92a3-55000ed88973/_pwani_v6_8a2dd97f1e2844d3/05.jpeg"
       ],
       "slug": "cozy-affordable-studio-bamburi"
     },
@@ -2031,10 +2031,10 @@
       "url": "https://pwanistays.com/stays/elegant-budget-studio-bamburi/",
       "description": "Elegant Budget Studio Stay – Bamburi, Mombasa. Holiday accommodation in Bamburi. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/5ad4f6c9-d936-41e6-8261-ab0ba7188899/_pwani_v6_638b9a84ef1f418e/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/5ad4f6c9-d936-41e6-8261-ab0ba7188899/_pwani_v6_638b9a84ef1f418e/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/5ad4f6c9-d936-41e6-8261-ab0ba7188899/_pwani_v6_638b9a84ef1f418e/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/5ad4f6c9-d936-41e6-8261-ab0ba7188899/_pwani_v6_638b9a84ef1f418e/03.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/5ad4f6c9-d936-41e6-8261-ab0ba7188899/_pwani_v6_638b9a84ef1f418e/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/5ad4f6c9-d936-41e6-8261-ab0ba7188899/_pwani_v6_638b9a84ef1f418e/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/5ad4f6c9-d936-41e6-8261-ab0ba7188899/_pwani_v6_638b9a84ef1f418e/06.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/5ad4f6c9-d936-41e6-8261-ab0ba7188899/_pwani_v6_638b9a84ef1f418e/07.jpeg",
@@ -2226,8 +2226,8 @@
       "url": "https://pwanistays.com/stays/spacious-2br-nyali/",
       "description": "Spacious 2 Bedroom Apartment – Nyali. Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/62bb6f1e-07eb-4e8b-8d63-e6ce1d2ba1d8/_pwani_v6_c5054fd2018f4a7f/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/62bb6f1e-07eb-4e8b-8d63-e6ce1d2ba1d8/_pwani_v6_c5054fd2018f4a7f/02.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/62bb6f1e-07eb-4e8b-8d63-e6ce1d2ba1d8/_pwani_v6_c5054fd2018f4a7f/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/62bb6f1e-07eb-4e8b-8d63-e6ce1d2ba1d8/_pwani_v6_c5054fd2018f4a7f/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/62bb6f1e-07eb-4e8b-8d63-e6ce1d2ba1d8/_pwani_v6_c5054fd2018f4a7f/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/62bb6f1e-07eb-4e8b-8d63-e6ce1d2ba1d8/_pwani_v6_c5054fd2018f4a7f/05.jpeg",
@@ -2314,11 +2314,11 @@
       "url": "https://pwanistays.com/stays/modern-3br-nyali/",
       "description": "Modern 3 Bedroom Apartment – Nyali. Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/633009f8-f63c-4ffc-adfd-83446c0e3f8e/_pwani_v6_4e6da0140f9c4ca2/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/633009f8-f63c-4ffc-adfd-83446c0e3f8e/_pwani_v6_4e6da0140f9c4ca2/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/633009f8-f63c-4ffc-adfd-83446c0e3f8e/_pwani_v6_4e6da0140f9c4ca2/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/633009f8-f63c-4ffc-adfd-83446c0e3f8e/_pwani_v6_4e6da0140f9c4ca2/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/633009f8-f63c-4ffc-adfd-83446c0e3f8e/_pwani_v6_4e6da0140f9c4ca2/04.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/633009f8-f63c-4ffc-adfd-83446c0e3f8e/_pwani_v6_4e6da0140f9c4ca2/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/633009f8-f63c-4ffc-adfd-83446c0e3f8e/_pwani_v6_4e6da0140f9c4ca2/06.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/633009f8-f63c-4ffc-adfd-83446c0e3f8e/_pwani_v6_4e6da0140f9c4ca2/07.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/633009f8-f63c-4ffc-adfd-83446c0e3f8e/_pwani_v6_4e6da0140f9c4ca2/08.jpeg",
@@ -2363,9 +2363,9 @@
       "url": "https://pwanistays.com/stays/comfortable-stay-1br-kilifi/",
       "description": "Comfortable 1 Bedroom Stay – Seahorse Road, Kilifi. Holiday accommodation in Kilifi. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/679ab65b-e813-4752-8c43-225c553b2c42/_pwani_v6_5543646aff104468/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/679ab65b-e813-4752-8c43-225c553b2c42/_pwani_v6_5543646aff104468/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/679ab65b-e813-4752-8c43-225c553b2c42/_pwani_v6_5543646aff104468/02.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/679ab65b-e813-4752-8c43-225c553b2c42/_pwani_v6_5543646aff104468/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/679ab65b-e813-4752-8c43-225c553b2c42/_pwani_v6_5543646aff104468/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/679ab65b-e813-4752-8c43-225c553b2c42/_pwani_v6_5543646aff104468/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/679ab65b-e813-4752-8c43-225c553b2c42/_pwani_v6_5543646aff104468/06.jpeg",
@@ -2569,10 +2569,10 @@
       "url": "https://pwanistays.com/stays/luxury-seaview-1br-shanzu/",
       "description": "Luxury 1 Bedroom Seaview Residence – Shanzu, Mombasa. Holiday accommodation in Shanzu. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/6c343e54-89e5-425b-8398-4c02cab7f4b6/_pwani_v6_73805f086a1544a9/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/6c343e54-89e5-425b-8398-4c02cab7f4b6/_pwani_v6_73805f086a1544a9/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/6c343e54-89e5-425b-8398-4c02cab7f4b6/_pwani_v6_73805f086a1544a9/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/6c343e54-89e5-425b-8398-4c02cab7f4b6/_pwani_v6_73805f086a1544a9/03.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/6c343e54-89e5-425b-8398-4c02cab7f4b6/_pwani_v6_73805f086a1544a9/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/6c343e54-89e5-425b-8398-4c02cab7f4b6/_pwani_v6_73805f086a1544a9/05.jpeg"
       ],
       "slug": "luxury-seaview-1br-shanzu"
@@ -2672,9 +2672,9 @@
       "url": "https://pwanistays.com/stays/charming-1br-bamburi/",
       "description": "Charming 1 Bedroom Apartment – Bamburi. Holiday accommodation in Bamburi. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/6fbfcbfe-fa5e-4ca4-97ba-1ce20e342dc4/_pwani_v6_4f3865f50331411c/WhatsApp%20Image%202026-08-09%20at%2022.10.31.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/6fbfcbfe-fa5e-4ca4-97ba-1ce20e342dc4/_pwani_v6_4f3865f50331411c/WhatsApp%20Image%202026-08-09%20at%2022.10.31%20%281%29.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/6fbfcbfe-fa5e-4ca4-97ba-1ce20e342dc4/_pwani_v6_4f3865f50331411c/WhatsApp%20Image%202026-08-09%20at%2022.10.31%20%282%29.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/6fbfcbfe-fa5e-4ca4-97ba-1ce20e342dc4/_pwani_v6_4f3865f50331411c/WhatsApp%20Image%202026-08-09%20at%2022.10.31.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/6fbfcbfe-fa5e-4ca4-97ba-1ce20e342dc4/_pwani_v6_4f3865f50331411c/WhatsApp%20Image%202026-08-09%20at%2022.10.32.jpeg"
       ],
       "slug": "charming-1br-bamburi"
@@ -2830,6 +2830,7 @@
       "url": "https://pwanistays.com/stays/luxurious-seaview-1br-nyali/",
       "description": "Luxurious 1 Bedroom Seaview Apartment – Nyali (3rd Avenue). Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/7c7974ce-1952-4af0-beb9-867395a5d920/_pwani_v6_2c3e8d0dfd424847/08.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/7c7974ce-1952-4af0-beb9-867395a5d920/_pwani_v6_2c3e8d0dfd424847/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/7c7974ce-1952-4af0-beb9-867395a5d920/_pwani_v6_2c3e8d0dfd424847/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/7c7974ce-1952-4af0-beb9-867395a5d920/_pwani_v6_2c3e8d0dfd424847/03.jpeg",
@@ -2837,7 +2838,6 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/7c7974ce-1952-4af0-beb9-867395a5d920/_pwani_v6_2c3e8d0dfd424847/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/7c7974ce-1952-4af0-beb9-867395a5d920/_pwani_v6_2c3e8d0dfd424847/06.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/7c7974ce-1952-4af0-beb9-867395a5d920/_pwani_v6_2c3e8d0dfd424847/07.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/7c7974ce-1952-4af0-beb9-867395a5d920/_pwani_v6_2c3e8d0dfd424847/08.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/7c7974ce-1952-4af0-beb9-867395a5d920/_pwani_v6_2c3e8d0dfd424847/09.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/7c7974ce-1952-4af0-beb9-867395a5d920/_pwani_v6_2c3e8d0dfd424847/10.jpeg"
       ],
@@ -2914,6 +2914,7 @@
       "url": "https://pwanistays.com/stays/beachfront-with-studio-nyali/",
       "description": "Beachfront Studio with Stunning Seaviews – Nauras Towers, Nyali. Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8248a64c-7312-494a-be08-285cc8a2c90b/_pwani_v6_29acb2391662478e/21.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8248a64c-7312-494a-be08-285cc8a2c90b/_pwani_v6_29acb2391662478e/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8248a64c-7312-494a-be08-285cc8a2c90b/_pwani_v6_29acb2391662478e/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8248a64c-7312-494a-be08-285cc8a2c90b/_pwani_v6_29acb2391662478e/03.jpeg",
@@ -2931,7 +2932,6 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8248a64c-7312-494a-be08-285cc8a2c90b/_pwani_v6_29acb2391662478e/17.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8248a64c-7312-494a-be08-285cc8a2c90b/_pwani_v6_29acb2391662478e/18.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8248a64c-7312-494a-be08-285cc8a2c90b/_pwani_v6_29acb2391662478e/20.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8248a64c-7312-494a-be08-285cc8a2c90b/_pwani_v6_29acb2391662478e/21.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8248a64c-7312-494a-be08-285cc8a2c90b/_pwani_v6_29acb2391662478e/22.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8248a64c-7312-494a-be08-285cc8a2c90b/_pwani_v6_29acb2391662478e/23.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8248a64c-7312-494a-be08-285cc8a2c90b/_pwani_v6_29acb2391662478e/24.jpeg",
@@ -3031,14 +3031,14 @@
       "url": "https://pwanistays.com/stays/cozy-1br-coastal-escape-shanzu/",
       "description": "Cozy 1 Bedroom Coastal Escape – Shanzu, Mombasa. Holiday accommodation in Shanzu. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/88d50233-7713-4726-9d7e-cf442c743fec/_pwani_v6_3d350f4def93432a/08.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/88d50233-7713-4726-9d7e-cf442c743fec/_pwani_v6_3d350f4def93432a/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/88d50233-7713-4726-9d7e-cf442c743fec/_pwani_v6_3d350f4def93432a/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/88d50233-7713-4726-9d7e-cf442c743fec/_pwani_v6_3d350f4def93432a/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/88d50233-7713-4726-9d7e-cf442c743fec/_pwani_v6_3d350f4def93432a/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/88d50233-7713-4726-9d7e-cf442c743fec/_pwani_v6_3d350f4def93432a/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/88d50233-7713-4726-9d7e-cf442c743fec/_pwani_v6_3d350f4def93432a/06.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/88d50233-7713-4726-9d7e-cf442c743fec/_pwani_v6_3d350f4def93432a/07.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/88d50233-7713-4726-9d7e-cf442c743fec/_pwani_v6_3d350f4def93432a/08.jpeg"
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/88d50233-7713-4726-9d7e-cf442c743fec/_pwani_v6_3d350f4def93432a/07.jpeg"
       ],
       "slug": "cozy-1br-coastal-escape-shanzu"
     },
@@ -3062,11 +3062,11 @@
       "url": "https://pwanistays.com/stays/cozy-studio-nyali/",
       "description": "Cozy Studio Apartment – Nyali. Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8b09dd39-6465-46a4-9e9c-1215a2ab8089/_pwani_v6_dff551ee70cc4e8e/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8b09dd39-6465-46a4-9e9c-1215a2ab8089/_pwani_v6_dff551ee70cc4e8e/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8b09dd39-6465-46a4-9e9c-1215a2ab8089/_pwani_v6_dff551ee70cc4e8e/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8b09dd39-6465-46a4-9e9c-1215a2ab8089/_pwani_v6_dff551ee70cc4e8e/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8b09dd39-6465-46a4-9e9c-1215a2ab8089/_pwani_v6_dff551ee70cc4e8e/04.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8b09dd39-6465-46a4-9e9c-1215a2ab8089/_pwani_v6_dff551ee70cc4e8e/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8b09dd39-6465-46a4-9e9c-1215a2ab8089/_pwani_v6_dff551ee70cc4e8e/06.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8b09dd39-6465-46a4-9e9c-1215a2ab8089/_pwani_v6_dff551ee70cc4e8e/07.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8b09dd39-6465-46a4-9e9c-1215a2ab8089/_pwani_v6_dff551ee70cc4e8e/08.jpeg",
@@ -3166,9 +3166,9 @@
       "url": "https://pwanistays.com/stays/3br-nyali/",
       "description": "Fully Furnished 3 Bedroom Airbnb – Nyali. Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8f096777-3e0e-4bb9-b660-15b6c3a7b78d/_pwani_v6_83d875176b314ed1/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8f096777-3e0e-4bb9-b660-15b6c3a7b78d/_pwani_v6_83d875176b314ed1/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8f096777-3e0e-4bb9-b660-15b6c3a7b78d/_pwani_v6_83d875176b314ed1/02.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8f096777-3e0e-4bb9-b660-15b6c3a7b78d/_pwani_v6_83d875176b314ed1/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8f096777-3e0e-4bb9-b660-15b6c3a7b78d/_pwani_v6_83d875176b314ed1/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8f096777-3e0e-4bb9-b660-15b6c3a7b78d/_pwani_v6_83d875176b314ed1/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/8f096777-3e0e-4bb9-b660-15b6c3a7b78d/_pwani_v6_83d875176b314ed1/06.jpeg",
@@ -3694,6 +3694,7 @@
       "url": "https://pwanistays.com/stays/spacious-coastal-2br-diani/",
       "description": "Spacious 2 Bedroom Coastal Escape – Diani. Holiday accommodation in Diani. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/9fbea57e-1fc4-4708-b513-fa1d5edd1a06/_pwani_v6_a02ab266c767490e/11.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/9fbea57e-1fc4-4708-b513-fa1d5edd1a06/_pwani_v6_a02ab266c767490e/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/9fbea57e-1fc4-4708-b513-fa1d5edd1a06/_pwani_v6_a02ab266c767490e/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/9fbea57e-1fc4-4708-b513-fa1d5edd1a06/_pwani_v6_a02ab266c767490e/03.jpeg",
@@ -3704,7 +3705,6 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/9fbea57e-1fc4-4708-b513-fa1d5edd1a06/_pwani_v6_a02ab266c767490e/08.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/9fbea57e-1fc4-4708-b513-fa1d5edd1a06/_pwani_v6_a02ab266c767490e/09.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/9fbea57e-1fc4-4708-b513-fa1d5edd1a06/_pwani_v6_a02ab266c767490e/10.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/9fbea57e-1fc4-4708-b513-fa1d5edd1a06/_pwani_v6_a02ab266c767490e/11.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/9fbea57e-1fc4-4708-b513-fa1d5edd1a06/_pwani_v6_a02ab266c767490e/12.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/9fbea57e-1fc4-4708-b513-fa1d5edd1a06/_pwani_v6_a02ab266c767490e/13.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/9fbea57e-1fc4-4708-b513-fa1d5edd1a06/_pwani_v6_a02ab266c767490e/14.jpeg",
@@ -3783,9 +3783,9 @@
       "url": "https://pwanistays.com/stays/cozy-escape-near-2br-malindi/",
       "description": "Cozy 2 Bedroom Malindi Escape – Near the Beach. Holiday accommodation in Malindi. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/a199ec11-fd3b-40a0-9302-18f657f6802a/_pwani_v6_f4a9faecb83a43bc/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/a199ec11-fd3b-40a0-9302-18f657f6802a/_pwani_v6_f4a9faecb83a43bc/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/a199ec11-fd3b-40a0-9302-18f657f6802a/_pwani_v6_f4a9faecb83a43bc/02.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/a199ec11-fd3b-40a0-9302-18f657f6802a/_pwani_v6_f4a9faecb83a43bc/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/a199ec11-fd3b-40a0-9302-18f657f6802a/_pwani_v6_f4a9faecb83a43bc/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/a199ec11-fd3b-40a0-9302-18f657f6802a/_pwani_v6_f4a9faecb83a43bc/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/a199ec11-fd3b-40a0-9302-18f657f6802a/_pwani_v6_f4a9faecb83a43bc/06.jpeg",
@@ -3911,8 +3911,8 @@
       "url": "https://pwanistays.com/stays/cozy-studio-nyali-a61663/",
       "description": "Cozy Studio Apartment – Nyali, Mombasa. Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/a6166303-218f-412a-a398-f58c2fc82eee/_pwani_v6_7e0ad5dae1cb469b/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/a6166303-218f-412a-a398-f58c2fc82eee/_pwani_v6_7e0ad5dae1cb469b/02.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/a6166303-218f-412a-a398-f58c2fc82eee/_pwani_v6_7e0ad5dae1cb469b/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/a6166303-218f-412a-a398-f58c2fc82eee/_pwani_v6_7e0ad5dae1cb469b/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/a6166303-218f-412a-a398-f58c2fc82eee/_pwani_v6_7e0ad5dae1cb469b/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/a6166303-218f-412a-a398-f58c2fc82eee/_pwani_v6_7e0ad5dae1cb469b/05.jpeg",
@@ -4149,9 +4149,9 @@
       "url": "https://pwanistays.com/stays/stylish-2br-mt-kenya-road-nyali/",
       "description": "Stylish 2 Bedroom Apartment – Mt. Kenya Road, Nyali. Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ab59b3c8-4fb8-470d-8447-b23b73d9a3b0/_pwani_v6_7d582137164947d4/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ab59b3c8-4fb8-470d-8447-b23b73d9a3b0/_pwani_v6_7d582137164947d4/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ab59b3c8-4fb8-470d-8447-b23b73d9a3b0/_pwani_v6_7d582137164947d4/02.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ab59b3c8-4fb8-470d-8447-b23b73d9a3b0/_pwani_v6_7d582137164947d4/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ab59b3c8-4fb8-470d-8447-b23b73d9a3b0/_pwani_v6_7d582137164947d4/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ab59b3c8-4fb8-470d-8447-b23b73d9a3b0/_pwani_v6_7d582137164947d4/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ab59b3c8-4fb8-470d-8447-b23b73d9a3b0/_pwani_v6_7d582137164947d4/06.jpeg",
@@ -4183,11 +4183,11 @@
       "url": "https://pwanistays.com/stays/elegant-getaway-studio-mtwapa/",
       "description": "Elegant Studio Getaway with Rooftop Pool – Mtwapa. Holiday accommodation in Mtwapa. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/abe663af-b427-4163-aa93-5eb8c0e6d3a3/_pwani_v6_e410d5360f9d43dc/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/abe663af-b427-4163-aa93-5eb8c0e6d3a3/_pwani_v6_e410d5360f9d43dc/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/abe663af-b427-4163-aa93-5eb8c0e6d3a3/_pwani_v6_e410d5360f9d43dc/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/abe663af-b427-4163-aa93-5eb8c0e6d3a3/_pwani_v6_e410d5360f9d43dc/03.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/abe663af-b427-4163-aa93-5eb8c0e6d3a3/_pwani_v6_e410d5360f9d43dc/04.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/abe663af-b427-4163-aa93-5eb8c0e6d3a3/_pwani_v6_e410d5360f9d43dc/05.jpeg"
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/abe663af-b427-4163-aa93-5eb8c0e6d3a3/_pwani_v6_e410d5360f9d43dc/04.jpeg"
       ],
       "slug": "elegant-getaway-studio-mtwapa"
     },
@@ -4302,10 +4302,10 @@
       "url": "https://pwanistays.com/stays/luxurious-seaview-4br-nyali/",
       "description": "Luxurious 4 Bedroom Seaview Apartment – Sunrise Resort Apartments & Spa, Nyali. Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b02d3bb4-a37b-49ab-b971-ce1eacc5593a/_pwani_v6_aa94c207fc2542e2/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b02d3bb4-a37b-49ab-b971-ce1eacc5593a/_pwani_v6_aa94c207fc2542e2/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b02d3bb4-a37b-49ab-b971-ce1eacc5593a/_pwani_v6_aa94c207fc2542e2/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b02d3bb4-a37b-49ab-b971-ce1eacc5593a/_pwani_v6_aa94c207fc2542e2/03.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b02d3bb4-a37b-49ab-b971-ce1eacc5593a/_pwani_v6_aa94c207fc2542e2/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b02d3bb4-a37b-49ab-b971-ce1eacc5593a/_pwani_v6_aa94c207fc2542e2/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b02d3bb4-a37b-49ab-b971-ce1eacc5593a/_pwani_v6_aa94c207fc2542e2/06.jpeg"
       ],
@@ -4373,6 +4373,7 @@
       "url": "https://pwanistays.com/stays/elegant-2br-3rd-avenue-nyali/",
       "description": "Elegant 2 Bedroom Apartment – Nyali (3rd Avenue). Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b1ec2c41-7f0d-4eb5-bd21-3f721e507935/_pwani_v6_6fd79bd861de4083/14.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b1ec2c41-7f0d-4eb5-bd21-3f721e507935/_pwani_v6_6fd79bd861de4083/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b1ec2c41-7f0d-4eb5-bd21-3f721e507935/_pwani_v6_6fd79bd861de4083/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b1ec2c41-7f0d-4eb5-bd21-3f721e507935/_pwani_v6_6fd79bd861de4083/03.jpeg",
@@ -4386,7 +4387,6 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b1ec2c41-7f0d-4eb5-bd21-3f721e507935/_pwani_v6_6fd79bd861de4083/11.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b1ec2c41-7f0d-4eb5-bd21-3f721e507935/_pwani_v6_6fd79bd861de4083/12.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b1ec2c41-7f0d-4eb5-bd21-3f721e507935/_pwani_v6_6fd79bd861de4083/13.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b1ec2c41-7f0d-4eb5-bd21-3f721e507935/_pwani_v6_6fd79bd861de4083/14.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b1ec2c41-7f0d-4eb5-bd21-3f721e507935/_pwani_v6_6fd79bd861de4083/15.jpeg"
       ],
       "slug": "elegant-2br-3rd-avenue-nyali"
@@ -4416,6 +4416,7 @@
       "url": "https://pwanistays.com/stays/cozy-1br-sunset-paradise-shanzu/",
       "description": "Cozy 1 Bedroom Apartment – Shanzu (Sunset Paradise). Holiday accommodation in Shanzu. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b77ff8c4-5d70-43fb-933b-28cfad0d9f56/_pwani_v6_b5a9645d4bcb4779/15.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b77ff8c4-5d70-43fb-933b-28cfad0d9f56/_pwani_v6_b5a9645d4bcb4779/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b77ff8c4-5d70-43fb-933b-28cfad0d9f56/_pwani_v6_b5a9645d4bcb4779/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b77ff8c4-5d70-43fb-933b-28cfad0d9f56/_pwani_v6_b5a9645d4bcb4779/03.jpeg",
@@ -4430,7 +4431,6 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b77ff8c4-5d70-43fb-933b-28cfad0d9f56/_pwani_v6_b5a9645d4bcb4779/12.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b77ff8c4-5d70-43fb-933b-28cfad0d9f56/_pwani_v6_b5a9645d4bcb4779/13.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b77ff8c4-5d70-43fb-933b-28cfad0d9f56/_pwani_v6_b5a9645d4bcb4779/14.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b77ff8c4-5d70-43fb-933b-28cfad0d9f56/_pwani_v6_b5a9645d4bcb4779/15.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b77ff8c4-5d70-43fb-933b-28cfad0d9f56/_pwani_v6_b5a9645d4bcb4779/16.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b77ff8c4-5d70-43fb-933b-28cfad0d9f56/_pwani_v6_b5a9645d4bcb4779/17.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b77ff8c4-5d70-43fb-933b-28cfad0d9f56/_pwani_v6_b5a9645d4bcb4779/18.jpeg",
@@ -4504,8 +4504,8 @@
       "url": "https://pwanistays.com/stays/luxurious-3rd-avenue-1br-nyali/",
       "description": "Luxurious 1 Bedroom Apartment – Nyali (3rd Avenue, Behind Citymall). Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/bbabc2d3-feb4-4fad-9f81-8ee9e4f9bba9/_pwani_v6_5d29923658914ab2/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/bbabc2d3-feb4-4fad-9f81-8ee9e4f9bba9/_pwani_v6_5d29923658914ab2/02.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/bbabc2d3-feb4-4fad-9f81-8ee9e4f9bba9/_pwani_v6_5d29923658914ab2/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/bbabc2d3-feb4-4fad-9f81-8ee9e4f9bba9/_pwani_v6_5d29923658914ab2/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/bbabc2d3-feb4-4fad-9f81-8ee9e4f9bba9/_pwani_v6_5d29923658914ab2/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/bbabc2d3-feb4-4fad-9f81-8ee9e4f9bba9/_pwani_v6_5d29923658914ab2/05.jpeg",
@@ -4584,6 +4584,7 @@
       "url": "https://pwanistays.com/stays/luxurious-1br-nyali/",
       "description": "Luxurious 1 Bedroom Fully Furnished Apartment – Nyali. Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c144a5d8-ef62-4ace-a580-686f3f7da4b6/_pwani_v6_2738add53db944d6/10.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c144a5d8-ef62-4ace-a580-686f3f7da4b6/_pwani_v6_2738add53db944d6/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c144a5d8-ef62-4ace-a580-686f3f7da4b6/_pwani_v6_2738add53db944d6/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c144a5d8-ef62-4ace-a580-686f3f7da4b6/_pwani_v6_2738add53db944d6/03.jpeg",
@@ -4593,7 +4594,6 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c144a5d8-ef62-4ace-a580-686f3f7da4b6/_pwani_v6_2738add53db944d6/07.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c144a5d8-ef62-4ace-a580-686f3f7da4b6/_pwani_v6_2738add53db944d6/08.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c144a5d8-ef62-4ace-a580-686f3f7da4b6/_pwani_v6_2738add53db944d6/09.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c144a5d8-ef62-4ace-a580-686f3f7da4b6/_pwani_v6_2738add53db944d6/10.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c144a5d8-ef62-4ace-a580-686f3f7da4b6/_pwani_v6_2738add53db944d6/11.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c144a5d8-ef62-4ace-a580-686f3f7da4b6/_pwani_v6_2738add53db944d6/12.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c144a5d8-ef62-4ace-a580-686f3f7da4b6/_pwani_v6_2738add53db944d6/13.jpeg",
@@ -4713,13 +4713,13 @@
       "url": "https://pwanistays.com/stays/stylish-studio-kilifi/",
       "description": "Stylish & Comfortable Studio Stay – Bofa Road, Kilifi. Holiday accommodation in Kilifi. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c67198f8-d8c8-4254-a236-e0d45b7acee9/_pwani_v6_91d88b7411bc4fec/07.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c67198f8-d8c8-4254-a236-e0d45b7acee9/_pwani_v6_91d88b7411bc4fec/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c67198f8-d8c8-4254-a236-e0d45b7acee9/_pwani_v6_91d88b7411bc4fec/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c67198f8-d8c8-4254-a236-e0d45b7acee9/_pwani_v6_91d88b7411bc4fec/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c67198f8-d8c8-4254-a236-e0d45b7acee9/_pwani_v6_91d88b7411bc4fec/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c67198f8-d8c8-4254-a236-e0d45b7acee9/_pwani_v6_91d88b7411bc4fec/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c67198f8-d8c8-4254-a236-e0d45b7acee9/_pwani_v6_91d88b7411bc4fec/06.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c67198f8-d8c8-4254-a236-e0d45b7acee9/_pwani_v6_91d88b7411bc4fec/07.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c67198f8-d8c8-4254-a236-e0d45b7acee9/_pwani_v6_91d88b7411bc4fec/08.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c67198f8-d8c8-4254-a236-e0d45b7acee9/_pwani_v6_91d88b7411bc4fec/09.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c67198f8-d8c8-4254-a236-e0d45b7acee9/_pwani_v6_91d88b7411bc4fec/10.jpeg"
@@ -4747,11 +4747,11 @@
       "url": "https://pwanistays.com/stays/cozy-35m2-pool-studio-nyali/",
       "description": "Cozy Nyali Studio – 35m² | Pool | Aircon | Wi-Fi. Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c6f6564f-c2e4-44af-95aa-f326825c22c0/_pwani_v6_d91051426c024ae2/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c6f6564f-c2e4-44af-95aa-f326825c22c0/_pwani_v6_d91051426c024ae2/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c6f6564f-c2e4-44af-95aa-f326825c22c0/_pwani_v6_d91051426c024ae2/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c6f6564f-c2e4-44af-95aa-f326825c22c0/_pwani_v6_d91051426c024ae2/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c6f6564f-c2e4-44af-95aa-f326825c22c0/_pwani_v6_d91051426c024ae2/04.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c6f6564f-c2e4-44af-95aa-f326825c22c0/_pwani_v6_d91051426c024ae2/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c6f6564f-c2e4-44af-95aa-f326825c22c0/_pwani_v6_d91051426c024ae2/06.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c6f6564f-c2e4-44af-95aa-f326825c22c0/_pwani_v6_d91051426c024ae2/07.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c6f6564f-c2e4-44af-95aa-f326825c22c0/_pwani_v6_d91051426c024ae2/08.jpeg",
@@ -4784,10 +4784,10 @@
       "url": "https://pwanistays.com/stays/stylish-2br-3rd-avenue-nyali/",
       "description": "Stylish 2 Bedroom Apartment – Nyali (3rd Avenue). Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c7640a16-708f-4610-9275-946a823c337e/_pwani_v6_08af6e9da61046aa/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c7640a16-708f-4610-9275-946a823c337e/_pwani_v6_08af6e9da61046aa/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c7640a16-708f-4610-9275-946a823c337e/_pwani_v6_08af6e9da61046aa/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c7640a16-708f-4610-9275-946a823c337e/_pwani_v6_08af6e9da61046aa/03.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c7640a16-708f-4610-9275-946a823c337e/_pwani_v6_08af6e9da61046aa/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c7640a16-708f-4610-9275-946a823c337e/_pwani_v6_08af6e9da61046aa/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c7640a16-708f-4610-9275-946a823c337e/_pwani_v6_08af6e9da61046aa/06.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/c7640a16-708f-4610-9275-946a823c337e/_pwani_v6_08af6e9da61046aa/07.jpeg",
@@ -4821,6 +4821,7 @@
       "url": "https://pwanistays.com/stays/cozy-stay-green-studio-kilifi/",
       "description": "Cozy Studio Stay – Green Estate, Kilifi. Holiday accommodation in Kilifi. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ca45d311-a220-434e-90c2-5f4d223f3769/_pwani_v6_7bae16b61865415d/09.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ca45d311-a220-434e-90c2-5f4d223f3769/_pwani_v6_7bae16b61865415d/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ca45d311-a220-434e-90c2-5f4d223f3769/_pwani_v6_7bae16b61865415d/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ca45d311-a220-434e-90c2-5f4d223f3769/_pwani_v6_7bae16b61865415d/03.jpeg",
@@ -4829,7 +4830,6 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ca45d311-a220-434e-90c2-5f4d223f3769/_pwani_v6_7bae16b61865415d/06.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ca45d311-a220-434e-90c2-5f4d223f3769/_pwani_v6_7bae16b61865415d/07.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ca45d311-a220-434e-90c2-5f4d223f3769/_pwani_v6_7bae16b61865415d/08.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ca45d311-a220-434e-90c2-5f4d223f3769/_pwani_v6_7bae16b61865415d/09.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ca45d311-a220-434e-90c2-5f4d223f3769/_pwani_v6_7bae16b61865415d/10.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ca45d311-a220-434e-90c2-5f4d223f3769/_pwani_v6_7bae16b61865415d/11.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ca45d311-a220-434e-90c2-5f4d223f3769/_pwani_v6_7bae16b61865415d/12.jpeg"
@@ -4936,13 +4936,13 @@
       "url": "https://pwanistays.com/stays/classic-executive-1br-nyali/",
       "description": "Classic 1 Bedroom Executive Suite – Nyali. Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ce44811c-1b04-4277-8484-b112d4c86888/_pwani_v6_fd9f3a43f1c242e2/07.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ce44811c-1b04-4277-8484-b112d4c86888/_pwani_v6_fd9f3a43f1c242e2/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ce44811c-1b04-4277-8484-b112d4c86888/_pwani_v6_fd9f3a43f1c242e2/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ce44811c-1b04-4277-8484-b112d4c86888/_pwani_v6_fd9f3a43f1c242e2/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ce44811c-1b04-4277-8484-b112d4c86888/_pwani_v6_fd9f3a43f1c242e2/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ce44811c-1b04-4277-8484-b112d4c86888/_pwani_v6_fd9f3a43f1c242e2/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ce44811c-1b04-4277-8484-b112d4c86888/_pwani_v6_fd9f3a43f1c242e2/06.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ce44811c-1b04-4277-8484-b112d4c86888/_pwani_v6_fd9f3a43f1c242e2/07.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ce44811c-1b04-4277-8484-b112d4c86888/_pwani_v6_fd9f3a43f1c242e2/08.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ce44811c-1b04-4277-8484-b112d4c86888/_pwani_v6_fd9f3a43f1c242e2/09.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/ce44811c-1b04-4277-8484-b112d4c86888/_pwani_v6_fd9f3a43f1c242e2/10.jpeg",
@@ -5031,6 +5031,7 @@
       "url": "https://pwanistays.com/stays/elegant-pavilion-3br-nyali/",
       "description": "Elegant 3 Bedroom Apartment – Pavilion Suites, Nyali. Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d0914b42-af52-45c6-8bcf-d8cd66b601c6/_pwani_v6_958a9f3e8ebf41e9/10.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d0914b42-af52-45c6-8bcf-d8cd66b601c6/_pwani_v6_958a9f3e8ebf41e9/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d0914b42-af52-45c6-8bcf-d8cd66b601c6/_pwani_v6_958a9f3e8ebf41e9/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d0914b42-af52-45c6-8bcf-d8cd66b601c6/_pwani_v6_958a9f3e8ebf41e9/03.jpeg",
@@ -5039,7 +5040,6 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d0914b42-af52-45c6-8bcf-d8cd66b601c6/_pwani_v6_958a9f3e8ebf41e9/07.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d0914b42-af52-45c6-8bcf-d8cd66b601c6/_pwani_v6_958a9f3e8ebf41e9/08.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d0914b42-af52-45c6-8bcf-d8cd66b601c6/_pwani_v6_958a9f3e8ebf41e9/09.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d0914b42-af52-45c6-8bcf-d8cd66b601c6/_pwani_v6_958a9f3e8ebf41e9/10.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d0914b42-af52-45c6-8bcf-d8cd66b601c6/_pwani_v6_958a9f3e8ebf41e9/11.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d0914b42-af52-45c6-8bcf-d8cd66b601c6/_pwani_v6_958a9f3e8ebf41e9/12.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d0914b42-af52-45c6-8bcf-d8cd66b601c6/_pwani_v6_958a9f3e8ebf41e9/13.jpeg"
@@ -5111,6 +5111,7 @@
       "url": "https://pwanistays.com/stays/beachfront-3br-luxury-nyali/",
       "description": "Beachfront 3 Bedroom Luxury Apartment – Nyali. Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d2a14ccc-9238-491a-9783-bf82f8e69db7/_pwani_v6_6fad65293865401e/10.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d2a14ccc-9238-491a-9783-bf82f8e69db7/_pwani_v6_6fad65293865401e/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d2a14ccc-9238-491a-9783-bf82f8e69db7/_pwani_v6_6fad65293865401e/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d2a14ccc-9238-491a-9783-bf82f8e69db7/_pwani_v6_6fad65293865401e/03.jpeg",
@@ -5120,7 +5121,6 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d2a14ccc-9238-491a-9783-bf82f8e69db7/_pwani_v6_6fad65293865401e/07.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d2a14ccc-9238-491a-9783-bf82f8e69db7/_pwani_v6_6fad65293865401e/08.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d2a14ccc-9238-491a-9783-bf82f8e69db7/_pwani_v6_6fad65293865401e/09.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d2a14ccc-9238-491a-9783-bf82f8e69db7/_pwani_v6_6fad65293865401e/10.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d2a14ccc-9238-491a-9783-bf82f8e69db7/_pwani_v6_6fad65293865401e/11.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d2a14ccc-9238-491a-9783-bf82f8e69db7/_pwani_v6_6fad65293865401e/12.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d2a14ccc-9238-491a-9783-bf82f8e69db7/_pwani_v6_6fad65293865401e/13.jpeg",
@@ -5157,6 +5157,7 @@
       "url": "https://pwanistays.com/stays/modern-studio-links-road-nyali/",
       "description": "Modern Furnished Studio – Links Road, Nyali. Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d36c5119-4862-44c7-9eb1-8c4dfb6302ba/_pwani_v6_f925ed8b22ba479d/12.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d36c5119-4862-44c7-9eb1-8c4dfb6302ba/_pwani_v6_f925ed8b22ba479d/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d36c5119-4862-44c7-9eb1-8c4dfb6302ba/_pwani_v6_f925ed8b22ba479d/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d36c5119-4862-44c7-9eb1-8c4dfb6302ba/_pwani_v6_f925ed8b22ba479d/03.jpeg",
@@ -5167,8 +5168,7 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d36c5119-4862-44c7-9eb1-8c4dfb6302ba/_pwani_v6_f925ed8b22ba479d/08.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d36c5119-4862-44c7-9eb1-8c4dfb6302ba/_pwani_v6_f925ed8b22ba479d/09.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d36c5119-4862-44c7-9eb1-8c4dfb6302ba/_pwani_v6_f925ed8b22ba479d/10.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d36c5119-4862-44c7-9eb1-8c4dfb6302ba/_pwani_v6_f925ed8b22ba479d/11.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d36c5119-4862-44c7-9eb1-8c4dfb6302ba/_pwani_v6_f925ed8b22ba479d/12.jpeg"
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d36c5119-4862-44c7-9eb1-8c4dfb6302ba/_pwani_v6_f925ed8b22ba479d/11.jpeg"
       ],
       "slug": "modern-studio-links-road-nyali"
     },
@@ -5285,6 +5285,7 @@
       "url": "https://pwanistays.com/stays/premium-beachfront-1br-nyali/",
       "description": "Premium 1 Bedroom Beachfront Villa - Nyali. Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d7bc430f-12ca-46c6-bde9-5b3892f7fd98/_pwani_v6_8c8aebeb7eea4a0c/08.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d7bc430f-12ca-46c6-bde9-5b3892f7fd98/_pwani_v6_8c8aebeb7eea4a0c/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d7bc430f-12ca-46c6-bde9-5b3892f7fd98/_pwani_v6_8c8aebeb7eea4a0c/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d7bc430f-12ca-46c6-bde9-5b3892f7fd98/_pwani_v6_8c8aebeb7eea4a0c/03.jpeg",
@@ -5292,7 +5293,6 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d7bc430f-12ca-46c6-bde9-5b3892f7fd98/_pwani_v6_8c8aebeb7eea4a0c/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d7bc430f-12ca-46c6-bde9-5b3892f7fd98/_pwani_v6_8c8aebeb7eea4a0c/06.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d7bc430f-12ca-46c6-bde9-5b3892f7fd98/_pwani_v6_8c8aebeb7eea4a0c/07.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d7bc430f-12ca-46c6-bde9-5b3892f7fd98/_pwani_v6_8c8aebeb7eea4a0c/08.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d7bc430f-12ca-46c6-bde9-5b3892f7fd98/_pwani_v6_8c8aebeb7eea4a0c/09.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d7bc430f-12ca-46c6-bde9-5b3892f7fd98/_pwani_v6_8c8aebeb7eea4a0c/10.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/d7bc430f-12ca-46c6-bde9-5b3892f7fd98/_pwani_v6_8c8aebeb7eea4a0c/11.jpeg",
@@ -5563,6 +5563,7 @@
       "url": "https://pwanistays.com/stays/luxurious-4br-oceanview-nyali/",
       "description": "Luxurious 4 Bedroom Oceanview Apartment – Nyali, Mombasa. Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/e51cd2f9-f1ec-44f9-9df2-1c1ebad3ba87/_pwani_v6_6579612d17c14e6b/10.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/e51cd2f9-f1ec-44f9-9df2-1c1ebad3ba87/_pwani_v6_6579612d17c14e6b/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/e51cd2f9-f1ec-44f9-9df2-1c1ebad3ba87/_pwani_v6_6579612d17c14e6b/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/e51cd2f9-f1ec-44f9-9df2-1c1ebad3ba87/_pwani_v6_6579612d17c14e6b/03.jpeg",
@@ -5572,7 +5573,6 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/e51cd2f9-f1ec-44f9-9df2-1c1ebad3ba87/_pwani_v6_6579612d17c14e6b/07.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/e51cd2f9-f1ec-44f9-9df2-1c1ebad3ba87/_pwani_v6_6579612d17c14e6b/08.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/e51cd2f9-f1ec-44f9-9df2-1c1ebad3ba87/_pwani_v6_6579612d17c14e6b/09.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/e51cd2f9-f1ec-44f9-9df2-1c1ebad3ba87/_pwani_v6_6579612d17c14e6b/10.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/e51cd2f9-f1ec-44f9-9df2-1c1ebad3ba87/_pwani_v6_6579612d17c14e6b/11.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/e51cd2f9-f1ec-44f9-9df2-1c1ebad3ba87/_pwani_v6_6579612d17c14e6b/12.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/e51cd2f9-f1ec-44f9-9df2-1c1ebad3ba87/_pwani_v6_6579612d17c14e6b/13.jpeg",
@@ -5725,6 +5725,7 @@
       "url": "https://pwanistays.com/stays/beachfront-escape-2br-malindi/",
       "description": "2 Bedroom Beachfront Escape – Casuarina Beach, Malindi. Holiday accommodation in Malindi. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/e8578102-5149-4833-8a40-a412b5989f5e/_pwani_v6_91cd7a19f27c4e2e/08.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/e8578102-5149-4833-8a40-a412b5989f5e/_pwani_v6_91cd7a19f27c4e2e/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/e8578102-5149-4833-8a40-a412b5989f5e/_pwani_v6_91cd7a19f27c4e2e/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/e8578102-5149-4833-8a40-a412b5989f5e/_pwani_v6_91cd7a19f27c4e2e/03.jpeg",
@@ -5732,7 +5733,6 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/e8578102-5149-4833-8a40-a412b5989f5e/_pwani_v6_91cd7a19f27c4e2e/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/e8578102-5149-4833-8a40-a412b5989f5e/_pwani_v6_91cd7a19f27c4e2e/06.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/e8578102-5149-4833-8a40-a412b5989f5e/_pwani_v6_91cd7a19f27c4e2e/07.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/e8578102-5149-4833-8a40-a412b5989f5e/_pwani_v6_91cd7a19f27c4e2e/08.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/e8578102-5149-4833-8a40-a412b5989f5e/_pwani_v6_91cd7a19f27c4e2e/09.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/e8578102-5149-4833-8a40-a412b5989f5e/_pwani_v6_91cd7a19f27c4e2e/10.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/e8578102-5149-4833-8a40-a412b5989f5e/_pwani_v6_91cd7a19f27c4e2e/11.jpeg",
@@ -5897,6 +5897,7 @@
       "url": "https://pwanistays.com/stays/stylish-3br-aqua-gardens-nyali/",
       "description": "Stylish 3 Bedroom Apartment – Aqua Gardens, Nyali. Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/eefec3e2-86b4-4166-b28e-4def468e2689/_pwani_v6_263cb73070404f84/19.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/eefec3e2-86b4-4166-b28e-4def468e2689/_pwani_v6_263cb73070404f84/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/eefec3e2-86b4-4166-b28e-4def468e2689/_pwani_v6_263cb73070404f84/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/eefec3e2-86b4-4166-b28e-4def468e2689/_pwani_v6_263cb73070404f84/03.jpeg",
@@ -5915,7 +5916,6 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/eefec3e2-86b4-4166-b28e-4def468e2689/_pwani_v6_263cb73070404f84/16.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/eefec3e2-86b4-4166-b28e-4def468e2689/_pwani_v6_263cb73070404f84/17.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/eefec3e2-86b4-4166-b28e-4def468e2689/_pwani_v6_263cb73070404f84/18.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/eefec3e2-86b4-4166-b28e-4def468e2689/_pwani_v6_263cb73070404f84/19.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/eefec3e2-86b4-4166-b28e-4def468e2689/_pwani_v6_263cb73070404f84/20.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/eefec3e2-86b4-4166-b28e-4def468e2689/_pwani_v6_263cb73070404f84/21.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/eefec3e2-86b4-4166-b28e-4def468e2689/_pwani_v6_263cb73070404f84/22.jpeg",
@@ -5951,13 +5951,13 @@
       "url": "https://pwanistays.com/stays/modern-coastal-1br-shanzu/",
       "description": "Modern 1 Bedroom Coastal Retreat – Shanzu, Mombasa. Holiday accommodation in Shanzu. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f1c8dd32-d52a-4a9f-9821-71b3ba2fe2fe/_pwani_v6_3ddf929507ee4fe2/07.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f1c8dd32-d52a-4a9f-9821-71b3ba2fe2fe/_pwani_v6_3ddf929507ee4fe2/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f1c8dd32-d52a-4a9f-9821-71b3ba2fe2fe/_pwani_v6_3ddf929507ee4fe2/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f1c8dd32-d52a-4a9f-9821-71b3ba2fe2fe/_pwani_v6_3ddf929507ee4fe2/03.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f1c8dd32-d52a-4a9f-9821-71b3ba2fe2fe/_pwani_v6_3ddf929507ee4fe2/04.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f1c8dd32-d52a-4a9f-9821-71b3ba2fe2fe/_pwani_v6_3ddf929507ee4fe2/05.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f1c8dd32-d52a-4a9f-9821-71b3ba2fe2fe/_pwani_v6_3ddf929507ee4fe2/06.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f1c8dd32-d52a-4a9f-9821-71b3ba2fe2fe/_pwani_v6_3ddf929507ee4fe2/07.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f1c8dd32-d52a-4a9f-9821-71b3ba2fe2fe/_pwani_v6_3ddf929507ee4fe2/08.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f1c8dd32-d52a-4a9f-9821-71b3ba2fe2fe/_pwani_v6_3ddf929507ee4fe2/09.jpeg"
       ],
@@ -6025,6 +6025,7 @@
       "url": "https://pwanistays.com/stays/luxurious-3br-nyali-f6478b/",
       "description": "Luxurious 3 Bedroom Beachfront Escape – Jumeirah Palms Resort, Nyali. Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f6478be3-65ff-4c71-95da-d48116efb2c4/_pwani_v6_2a52c9e8ebed461c/18.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f6478be3-65ff-4c71-95da-d48116efb2c4/_pwani_v6_2a52c9e8ebed461c/01.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f6478be3-65ff-4c71-95da-d48116efb2c4/_pwani_v6_2a52c9e8ebed461c/02.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f6478be3-65ff-4c71-95da-d48116efb2c4/_pwani_v6_2a52c9e8ebed461c/03.jpeg",
@@ -6042,7 +6043,6 @@
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f6478be3-65ff-4c71-95da-d48116efb2c4/_pwani_v6_2a52c9e8ebed461c/15.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f6478be3-65ff-4c71-95da-d48116efb2c4/_pwani_v6_2a52c9e8ebed461c/16.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f6478be3-65ff-4c71-95da-d48116efb2c4/_pwani_v6_2a52c9e8ebed461c/17.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f6478be3-65ff-4c71-95da-d48116efb2c4/_pwani_v6_2a52c9e8ebed461c/18.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f6478be3-65ff-4c71-95da-d48116efb2c4/_pwani_v6_2a52c9e8ebed461c/19.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f6478be3-65ff-4c71-95da-d48116efb2c4/_pwani_v6_2a52c9e8ebed461c/20.jpeg",
         "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/f6478be3-65ff-4c71-95da-d48116efb2c4/_pwani_v6_2a52c9e8ebed461c/21.jpeg",

@@ -2,7 +2,7 @@
   "version": 1,
   "status": "source_export_only",
   "meta_connected": false,
-  "generated_at": "2026-12-20T06:22:19+00:00",
+  "generated_at": "2026-12-26T10:03:06+00:00",
   "properties": [
     {
       "id": "067f53e8-cac5-4556-a4ed-775ba8425583",
@@ -4277,7 +4277,7 @@
     },
     {
       "id": "b02d3bb4-a37b-49ab-b971-ce1eacc5593a",
-      "title": "Luxurious 4 Bedroom Seaview Apartment – Sunrise Resort Apartments & Spa, Nyali",
+      "title": "Luxurious 4 Bedroom Seaview Apartment – 3rd Avenue, Nyali",
       "location": "Nyali",
       "unit_type": "4br",
       "beds": null,
@@ -4300,14 +4300,14 @@
         "👥 Ideal for families, groups & long stays"
       ],
       "url": "https://pwanistays.com/stays/luxurious-seaview-4br-nyali/",
-      "description": "Luxurious 4 Bedroom Seaview Apartment – Sunrise Resort Apartments & Spa, Nyali. Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
+      "description": "Luxurious 4 Bedroom Seaview Apartment – 3rd Avenue, Nyali. Holiday accommodation in Nyali. View photos and property details; contact PwaniStays for current rates and availability.",
       "images": [
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b02d3bb4-a37b-49ab-b971-ce1eacc5593a/_pwani_v6_9fffe831ce814ed3/01.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b02d3bb4-a37b-49ab-b971-ce1eacc5593a/_pwani_v6_9fffe831ce814ed3/02.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b02d3bb4-a37b-49ab-b971-ce1eacc5593a/_pwani_v6_9fffe831ce814ed3/03.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b02d3bb4-a37b-49ab-b971-ce1eacc5593a/_pwani_v6_9fffe831ce814ed3/04.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b02d3bb4-a37b-49ab-b971-ce1eacc5593a/_pwani_v6_9fffe831ce814ed3/05.jpeg",
-        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b02d3bb4-a37b-49ab-b971-ce1eacc5593a/_pwani_v6_9fffe831ce814ed3/06.jpeg"
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b02d3bb4-a37b-49ab-b971-ce1eacc5593a/_pwani_v6_4fc1f506809741c5/01.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b02d3bb4-a37b-49ab-b971-ce1eacc5593a/_pwani_v6_4fc1f506809741c5/02.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b02d3bb4-a37b-49ab-b971-ce1eacc5593a/_pwani_v6_4fc1f506809741c5/03.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b02d3bb4-a37b-49ab-b971-ce1eacc5593a/_pwani_v6_4fc1f506809741c5/04.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b02d3bb4-a37b-49ab-b971-ce1eacc5593a/_pwani_v6_4fc1f506809741c5/05.jpeg",
+        "https://aanyrtsfeeynykskwxen.supabase.co/storage/v1/object/public/property_images/b02d3bb4-a37b-49ab-b971-ce1eacc5593a/_pwani_v6_4fc1f506809741c5/06.jpeg"
       ],
       "slug": "luxurious-seaview-4br-nyali"
     },
